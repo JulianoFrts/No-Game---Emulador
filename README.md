@@ -129,5 +129,7 @@ Bot headless para validar dungeons (`Tools/DungeonBot/`). Os scripts em `scripts
 
 ## Créditos
 
-Partes dos dados/arquivos trazem avisos de copyright de terceiros (veja
-`ServerData/*.NOTICE.txt`). Mantenha esses avisos ao redistribuir.
+Partes dos dados são derivadas do projeto [breaklee](https://github.com/notestsoft/breaklee)
+(MIT, © 2021 Notestsoft). A lista completa de atribuições está em [NOTICE.txt](NOTICE.txt), e
+os textos de licença ficam em `ServerData/dungeon_timer.NOTICE.txt` e
+`ServerData/server_lottery_item_pool.NOTICE.txt`. Mantenha esses avisos ao redistribuir.

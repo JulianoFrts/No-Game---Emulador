@@ -1,0 +1,33 @@
+NOTICE - Atribuicoes e licencas de terceiros
+=============================================
+
+Este projeto contem material de terceiros. Os avisos abaixo devem ser mantidos
+em qualquer copia ou redistribuicao.
+
+1. breaklee (Notestsoft) - Licenca MIT
+--------------------------------------
+Fonte:      https://github.com/notestsoft/breaklee
+Copyright:  (c) 2021 Notestsoft
+
+Arquivos deste projeto derivados de breaklee (convertidos para os nomes de
+atributos usados aqui):
+
+  - ServerData/dungeon_timer.xml
+      Blocos TimerControl de Dungeon_4276.xml e Dungeon_4338.xml
+      (ServerData/World/Dungeon/ do breaklee). Uso: RuntimeLib/Dungeon.c.
+      Detalhes e texto da licenca: ServerData/dungeon_timer.NOTICE.txt
+
+  - ServerData/server_lottery_item_pool.xml
+      Derivado de ServerData/Loot/LotteryItemPool.xml do breaklee.
+      Uso: WorldSvr/ItemLotto.c.
+      Detalhes e texto da licenca: ServerData/server_lottery_item_pool.NOTICE.txt
+
+Os arquivos *.NOTICE.txt acima contem o texto completo da licenca MIT e NAO
+devem ser removidos.
+
+2. CABAL Online
+---------------
+"CABAL Online" e marca/propriedade de seus respectivos donos. Este projeto e
+independente, feito para estudo/preservacao, e nao tem vinculo, apoio ou
+aprovacao deles. Dados e protocolos foram obtidos por analise de
+interoperabilidade; o cliente oficial nao esta incluido.
