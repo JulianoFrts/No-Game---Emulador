@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS guild_applicants (
+    guild_id INTEGER NOT NULL REFERENCES guilds(id) ON DELETE CASCADE,
+    character_id INTEGER PRIMARY KEY REFERENCES characters(id) ON DELETE CASCADE,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    message TEXT NOT NULL DEFAULT ''
+);
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON TABLE guild_applicants TO cabal;

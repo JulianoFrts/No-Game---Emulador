@@ -1,0 +1,18 @@
+{
+  "archive": "C:\\REA-Workspace\\archives\\cabal-ep42\\20261028\\cabal-ep42-evidence-20261028-145747.zip",
+  "archive_sha256": "0a193626768cd8a69aa35949651ab64bf200dced2a4ef35ad8a767ad5a1251b4",
+  "file_count": 279,
+  "bytes_original": 153258039,
+  "archive_manifest": "ARCHIVE_MANIFEST.json",
+  "source_directory": "C:\\REA-Workspace\\reports\\cabal-ep42-network-20261028",
+  "confirmed_client_profile": {
+    "episode": 42,
+    "version": 681
+  },
+  "full_initialize_packet": {
+    "path": "C:\\REA-Workspace\\reports\\cabal-ep42-network-20261028\\20261028-142641\\world-142-0f100289e166.bin",
+    "size": 16421,
+    "sha256": "0f100289e166f0f0305576dd673ee6336176f44cfa1dda7b806c3c6a9ee6de82"
+  },
+  "resume": "C:\\REA-Workspace\\projects\\cabal-linux-port\\RETOMADA.md"
+}

@@ -1,0 +1,57 @@
+<stellar_force_rates profile="cabalova-stellar-force-provisional">
+  <crystal_options>
+    <entry option_id="1" weight="100000" />
+    <entry option_id="2" weight="100000" />
+    <entry option_id="3" weight="100000" />
+    <entry option_id="4" weight="100000" />
+    <entry option_id="5" weight="100000" />
+    <entry option_id="6" weight="100000" />
+    <entry option_id="7" weight="100000" />
+    <entry option_id="8" weight="100000" />
+    <entry option_id="9" weight="100000" />
+    <entry option_id="10" weight="100000" />
+    <entry option_id="11" weight="100000" />
+    <entry option_id="12" weight="100000" />
+    <entry option_id="13" weight="100000" />
+    <entry option_id="14" weight="100000" />
+    <entry option_id="15" weight="100000" />
+    <entry option_id="16" weight="100000" />
+    <entry option_id="17" weight="100000" />
+    <entry option_id="18" weight="100000" />
+    <entry option_id="19" weight="100000" />
+  </crystal_options>
+  <crystal_levels>
+    <entry level="1" weight="220000" />
+    <entry level="2" weight="200000" />
+    <entry level="3" weight="170000" />
+    <entry level="4" weight="130000" />
+    <entry level="5" weight="100000" />
+    <entry level="6" weight="70000" />
+    <entry level="7" weight="50000" />
+    <entry level="8" weight="30000" />
+    <entry level="9" weight="20000" />
+    <entry level="10" weight="10000" />
+  </crystal_levels>
+  <buff_options>
+    <entry option_id="1" weight="125000" />
+    <entry option_id="2" weight="125000" />
+    <entry option_id="3" weight="125000" />
+    <entry option_id="4" weight="125000" />
+    <entry option_id="5" weight="125000" />
+    <entry option_id="6" weight="125000" />
+    <entry option_id="7" weight="125000" />
+    <entry option_id="8" weight="125000" />
+  </buff_options>
+  <buff_grades>
+    <entry grade="1" weight="220000" />
+    <entry grade="2" weight="200000" />
+    <entry grade="3" weight="170000" />
+    <entry grade="4" weight="130000" />
+    <entry grade="5" weight="100000" />
+    <entry grade="6" weight="70000" />
+    <entry grade="7" weight="50000" />
+    <entry grade="8" weight="30000" />
+    <entry grade="9" weight="20000" />
+    <entry grade="10" weight="10000" />
+  </buff_grades>
+</stellar_force_rates>

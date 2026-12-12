@@ -1,0 +1,50 @@
+<dungeon_boost>
+    <imported_data source="ep36-cabalova-dungeonboost+ep42-cont3-limit" />
+    <level step="0" level="0" />
+    <level step="1" level="1" />
+    <level step="2" level="2" />
+    <level step="3" level="3" />
+    <level step="4" level="5" />
+    <level step="5" level="8" />
+    <level step="6" level="11" />
+    <level step="7" level="14" />
+    <level step="8" level="17" />
+    <level step="9" level="21" />
+    <level step="10" level="25" />
+    <level step="11" level="29" />
+    <level step="12" level="33" />
+    <level step="13" level="37" />
+    <level step="14" level="41" />
+    <level step="15" level="45" />
+    <level step="16" level="50" />
+    <level step="17" level="55" />
+    <level step="18" level="60" />
+    <level step="19" level="65" />
+    <level step="20" level="70" />
+    <formula param="LEVEL" value="1" type="1" />
+    <formula param="HP" value="7" type="2" />
+    <formula param="ATTACK_RATE" value="120" type="1" />
+    <formula param="DEFENSE_RATE" value="2" type="2" />
+    <formula param="DEFENSE" value="2" type="2" />
+    <formula param="ATTACK" value="4" type="2" />
+    <formula param="EXP" value="6" type="2" />
+    <formula param="EVASION" value="40" type="1" />
+    <formula param="DAMAGE_REDUCTION" value="1" type="2" />
+    <formula param="ACCURACY" value="100" type="1" />
+    <formula param="PENETRATION" value="40" type="1" />
+    <limit dungeon="4276" limit="3" />
+    <limit dungeon="4338" limit="2" />
+    <limit dungeon="4351" limit="0" />
+    <limit dungeon="4352" limit="0" />
+    <limit dungeon="4363" limit="0" />
+    <limit dungeon="4119" limit="5" />
+    <limit dungeon="4117" limit="5" />
+    <limit dungeon="4124" limit="5" />
+    <limit dungeon="4118" limit="5" />
+    <limit dungeon="4220" limit="2" />
+    <limit dungeon="4263" limit="3" />
+    <limit dungeon="4373" limit="0" />
+    <limit dungeon="4374" limit="0" />
+    <limit dungeon="4385" limit="0" />
+    <limit dungeon="4389" limit="3" />
+</dungeon_boost>

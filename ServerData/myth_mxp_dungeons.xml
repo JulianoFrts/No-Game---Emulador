@@ -1,0 +1,44 @@
+<myth_mxp_dungeons source="Myth.scp" source_sha256="e7935a846efe48d3236739f76642fd6dbb895d09b6832f8e8f1eeb266aa013be" formula="exp*w_exp/100" average_w_exp="516" average_from="27">
+  <dungeons>
+    <dungeon id="4366" hard="0" w_exp="680" source="cabalova" />
+    <dungeon id="4342" hard="0" w_exp="340" source="cabalova" />
+    <dungeon id="4347" hard="0" w_exp="450" source="cabalova" />
+    <dungeon id="4283" hard="0" w_exp="392" source="cabalova" />
+    <dungeon id="4369" hard="0" w_exp="508" source="cabalova" />
+    <dungeon id="4345" hard="0" w_exp="600" source="cabalova" />
+    <dungeon id="4263" hard="0" w_exp="350" source="cabalova" />
+    <dungeon id="4362" hard="0" w_exp="836" source="cabalova" />
+    <dungeon id="4353" hard="0" w_exp="540" source="cabalova" />
+    <dungeon id="4368" hard="0" w_exp="886" source="cabalova" />
+    <dungeon id="4350" hard="0" w_exp="988" source="cabalova" />
+    <dungeon id="4340" hard="0" w_exp="750" source="cabalova" />
+    <dungeon id="4344" hard="0" w_exp="464" source="cabalova" />
+    <dungeon id="4341" hard="0" w_exp="439" source="cabalova" />
+    <dungeon id="4348" hard="0" w_exp="227" source="cabalova" />
+    <dungeon id="4363" hard="0" w_exp="1380" source="cabalova" />
+    <dungeon id="4339" hard="0" w_exp="635" source="cabalova" />
+    <dungeon id="4343" hard="0" w_exp="303" source="cabalova" />
+    <dungeon id="4336" hard="0" w_exp="304" source="cabalova" />
+    <dungeon id="4346" hard="0" w_exp="487" source="cabalova" />
+    <dungeon id="4265" hard="0" w_exp="124" source="cabalova" />
+    <dungeon id="4351" hard="0" w_exp="718" source="cabalova" />
+    <dungeon id="4282" hard="0" w_exp="501" source="cabalova" />
+    <dungeon id="4371" hard="0" w_exp="600" source="cabalova" />
+    <dungeon id="4096" hard="0" w_exp="211" source="cabalova" />
+    <dungeon id="4264" hard="0" w_exp="116" source="cabalova" />
+    <dungeon id="4220" hard="0" w_exp="98" source="cabalova" />
+    <dungeon id="4373" hard="0" w_exp="516" source="average" />
+    <dungeon id="4375" hard="0" w_exp="516" source="average" />
+    <dungeon id="4377" hard="0" w_exp="516" source="average" />
+    <dungeon id="4378" hard="0" w_exp="516" source="average" />
+    <dungeon id="4379" hard="0" w_exp="516" source="average" />
+    <dungeon id="4380" hard="0" w_exp="516" source="average" />
+    <dungeon id="4381" hard="0" w_exp="516" source="average" />
+    <dungeon id="4382" hard="0" w_exp="516" source="average" />
+    <dungeon id="4383" hard="0" w_exp="516" source="average" />
+    <dungeon id="4384" hard="0" w_exp="516" source="average" />
+    <dungeon id="4385" hard="0" w_exp="516" source="average" />
+    <dungeon id="4263" hard="1" w_exp="350" source="cabalova" />
+    <dungeon id="4220" hard="1" w_exp="108" source="cabalova" />
+  </dungeons>
+</myth_mxp_dungeons>

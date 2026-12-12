@@ -1,0 +1,69 @@
+<quest_dungeon_clear_condition>
+    <imported_data source="ep36-cabalova-clear-condition" />
+    <clear QDungeonIdx="4096" MobIdx="64,86,98,121,171,231,274,276" />
+    <clear QDungeonIdx="4097" MobIdx="2,26,27,74,122,123,134" />
+    <clear QDungeonIdx="4098" MobIdx="0,1,2,3,4,7" />
+    <clear QDungeonIdx="4099" MobIdx="0,1,3,5" />
+    <clear QDungeonIdx="4100" MobIdx="0,110" />
+    <clear QDungeonIdx="4101" MobIdx="0,110" />
+    <clear QDungeonIdx="4102" MobIdx="0,110" />
+    <clear QDungeonIdx="4103" MobIdx="0,1" />
+    <clear QDungeonIdx="4104" MobIdx="0,1" />
+    <clear QDungeonIdx="4105" MobIdx="0,1" />
+    <clear QDungeonIdx="4106" MobIdx="19,51,171,172,290,316,327,332" />
+    <clear QDungeonIdx="4107" MobIdx="62,90" />
+    <clear QDungeonIdx="4108" MobIdx="62,90" />
+    <clear QDungeonIdx="4109" MobIdx="62,90" />
+    <clear QDungeonIdx="4110" MobIdx="5,52,68,114,120,140,260,302,316" />
+    <clear QDungeonIdx="4111" MobIdx="119" />
+    <clear QDungeonIdx="4112" MobIdx="149" />
+    <clear QDungeonIdx="4113" MobIdx="169" />
+    <clear QDungeonIdx="4114" MobIdx="164" />
+    <clear QDungeonIdx="4115" MobIdx="184" />
+    <clear QDungeonIdx="4116" MobIdx="224" />
+    <clear QDungeonIdx="4117" MobIdx="0,110" />
+    <clear QDungeonIdx="4118" MobIdx="0,1" />
+    <clear QDungeonIdx="4119" MobIdx="62,90" />
+    <clear QDungeonIdx="4121" MobIdx="69,92" />
+    <clear QDungeonIdx="4122" MobIdx="69,92" />
+    <clear QDungeonIdx="4123" MobIdx="69,92" />
+    <clear QDungeonIdx="4124" MobIdx="69,92" />
+    <clear QDungeonIdx="4220" MobIdx="22,37,93,219,232,238,244,247,250" />
+    <clear QDungeonIdx="4248" MobIdx="45,77,84,91" />
+    <clear QDungeonIdx="4249" MobIdx="45,77,84,91" />
+    <clear QDungeonIdx="4250" MobIdx="45,77,84,91" />
+    <clear QDungeonIdx="4263" MobIdx="25,106,193,301,302,340,344" />
+    <clear QDungeonIdx="4264" MobIdx="64,86,98,121,171,231,274,276" />
+    <clear QDungeonIdx="4265" MobIdx="2,7,77,136,159,669" />
+    <clear QDungeonIdx="4277" MobIdx="2,5,10,13" />
+    <clear QDungeonIdx="4278" MobIdx="45,85" />
+    <clear QDungeonIdx="4279" MobIdx="55,91" />
+    <clear QDungeonIdx="4280" MobIdx="39,51,54" />
+    <clear QDungeonIdx="4282" MobIdx="25,82,110,111,112" />
+    <clear QDungeonIdx="4337" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4339" MobIdx="66" />
+    <clear QDungeonIdx="4340" MobIdx="40" />
+    <clear QDungeonIdx="4342" MobIdx="258" />
+    <clear QDungeonIdx="4365" MobIdx="580" RequiresKill="1" />
+    <clear QDungeonIdx="4370" MobIdx="42" RequiresKill="1" />
+    <clear QDungeonIdx="4371" MobIdx="656" RequiresKill="1" />
+    <clear QDungeonIdx="4372" MobIdx="143" RequiresKill="1" />
+    <clear QDungeonIdx="4373" MobIdx="113" RequiresKill="1" />
+    <clear QDungeonIdx="4374" MobIdx="364,365" RequiresKill="1" />
+    <clear QDungeonIdx="4375" MobIdx="138" RequiresKill="1" />
+    <clear QDungeonIdx="4376" MobIdx="259" RequiresKill="1" />
+    <clear QDungeonIdx="4377" MobIdx="144" RequiresKill="1" />
+    <clear QDungeonIdx="4378" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4379" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4380" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4381" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4382" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4383" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4384" MobIdx="488" RequiresKill="1" />
+    <clear QDungeonIdx="4385" MobIdx="113" RequiresKill="1" />
+    <clear QDungeonIdx="4386" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4387" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4388" MobIdx="1" RequiresKill="1" />
+    <clear QDungeonIdx="4389" MobIdx="524" RequiresKill="1" />
+    <clear QDungeonIdx="4349" MobIdx="171" RequiresKill="1" />
+</quest_dungeon_clear_condition>

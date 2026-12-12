@@ -1,0 +1,20 @@
+RUNTIME_DATA_TYPE_BEGIN(GuildTreasureLimit, "GuildTreasure.GTBoxCount.GTBoxMaxCount", 4)
+    RUNTIME_DATA_PROPERTY(Int32, MaxBoxCount, "GTBoxMax")
+RUNTIME_DATA_TYPE_END(GuildTreasureLimit)
+
+RUNTIME_DATA_TYPE_BEGIN(GuildTreasureGrade, "GuildTreasure.GTGrade.GTGradeInfo", 64)
+    RUNTIME_DATA_PROPERTY(Int32, Grade, "Grade")
+    RUNTIME_DATA_PROPERTY(Int64, RequiredExp, "RequiredExp")
+    RUNTIME_DATA_PROPERTY(Int64, GoldBoxExp, "GoldBoxExp")
+RUNTIME_DATA_TYPE_END(GuildTreasureGrade)
+RUNTIME_DATA_TYPE_INDEX(GuildTreasureGrade, Int32, Grade)
+
+RUNTIME_DATA_TYPE_BEGIN(GuildTreasureRule, "GuildTreasure.GTList.GTListInfo", 512)
+    RUNTIME_DATA_PROPERTY(Int32, Category, "Category")
+    RUNTIME_DATA_PROPERTY(Int32, Type, "Type")
+    RUNTIME_DATA_PROPERTY(Int32, Value, "Value")
+RUNTIME_DATA_TYPE_END(GuildTreasureRule)
+
+RUNTIME_DATA_TYPE_BEGIN(GuildTreasureMinScore, "GuildTreasure.GTMinScore.MinScore", 4)
+    RUNTIME_DATA_PROPERTY(Int32, Minimum, "Minimum")
+RUNTIME_DATA_TYPE_END(GuildTreasureMinScore)

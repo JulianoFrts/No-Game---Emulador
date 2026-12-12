@@ -1,0 +1,68 @@
+<dungeon_daily_rewards option_cube_id="33554588">
+    <dungeon id="194" name="O Lago do Crepúsculo" entry_item="67108941" entry_option="1" cube_item="0" />
+    <dungeon id="245" name="Estação Ruína" entry_item="67108942" entry_option="1" cube_item="0" />
+    <dungeon id="293" name="Cidadela Vulcânica" entry_item="67108944" entry_option="1" cube_item="0" />
+    <dungeon id="294" name="Templo Esquecido 1SS" entry_item="67108946" entry_option="1" cube_item="0" />
+    <dungeon id="4345" name="Torre Diabólica (Parte2)" entry_item="67108991" entry_option="1" cube_item="0" />
+    <dungeon id="4351" name="Moinho Sagrado" entry_item="67108997" entry_option="1" cube_item="0" />
+    <dungeon id="4363" name="Keldrasil Sagrado" entry_item="67109001" entry_option="1" cube_item="0" />
+    <dungeon id="4364" name="Torre Gélida dos Mortos 1SS" entry_item="67108943" entry_option="1" cube_item="0" />
+    <dungeon id="4365" name="Torre Gélida dos Mortos 2SS" entry_item="67108945" entry_option="1" cube_item="0" />
+    <dungeon id="4370" name="Lago do Crepúsculo" entry_item="67108941" entry_option="1" cube_item="0" />
+    <dungeon id="4373" name="Altar Sagrado" entry_item="67109009" entry_option="1" cube_item="0" />
+    <dungeon id="4385" name="Holia Exedium" entry_item="67109020" entry_option="1" cube_item="0" />
+    <dungeon id="4096" name="Templo Esquecido 2SS" entry_item="67108947" entry_option="1" cube_item="33554701" />
+    <dungeon id="4097" name="Ilha Proibida" entry_item="67108948" entry_option="1" cube_item="33554698" />
+    <dungeon id="4098" name="Altar de Siena 1SS" entry_item="67108949" entry_option="1" cube_item="33554699" />
+    <dungeon id="4099" name="Altar de Siena 2SS" entry_item="67108950" entry_option="1" cube_item="33554696" />
+    <dungeon id="4100" name="Caverna do Pânico" entry_item="67108954" entry_option="1" cube_item="33554705" />
+    <dungeon id="4101" name="Caverna do Pânico" entry_item="67108954" entry_option="1" cube_item="33554705" />
+    <dungeon id="4102" name="Caverna do Pânico" entry_item="67108954" entry_option="1" cube_item="33554705" />
+    <dungeon id="4103" name="Locomotiva Louca" entry_item="67108955" entry_option="1" cube_item="33554703" />
+    <dungeon id="4104" name="Locomotiva Louca" entry_item="67108955" entry_option="1" cube_item="33554703" />
+    <dungeon id="4105" name="Locomotiva Louca" entry_item="67108955" entry_option="1" cube_item="33554703" />
+    <dungeon id="4106" name="Castelo das Ilusões" entry_item="67108962" entry_option="1" cube_item="33554700" />
+    <dungeon id="4107" name="Catacumba Gélida" entry_item="67108956" entry_option="1" cube_item="33554704" />
+    <dungeon id="4108" name="Catacumba Gélida" entry_item="67108956" entry_option="1" cube_item="33554704" />
+    <dungeon id="4109" name="Catacumba Gélida" entry_item="67108956" entry_option="1" cube_item="33554704" />
+    <dungeon id="4117" name="Caverna do Pânico(Premium)" entry_item="67108958" entry_option="1" cube_item="33554709" />
+    <dungeon id="4118" name="Locomotiva Louca (Premium)" entry_item="67108959" entry_option="1" cube_item="33554707" />
+    <dungeon id="4119" name="Catacumba Gélida (Premium)" entry_item="67108960" entry_option="1" cube_item="33554708" />
+    <dungeon id="4121" name="Morada das Chamas Infernais" entry_item="67108957" entry_option="1" cube_item="33554706" />
+    <dungeon id="4122" name="Morada das Chamas Infernais" entry_item="67108957" entry_option="1" cube_item="33554706" />
+    <dungeon id="4123" name="Morada das Chamas Infernais" entry_item="67108957" entry_option="1" cube_item="33554706" />
+    <dungeon id="4124" name="Morada das Chamas Infernais (Premium)" entry_item="67108961" entry_option="1" cube_item="33554710" />
+    <dungeon id="4220" name="Posto Avançado de Máquinas" entry_item="67108971" entry_option="1" cube_item="33554694" />
+    <dungeon id="4248" name="Vale Tempestuoso" entry_item="67108970" entry_option="1" cube_item="33554702" />
+    <dungeon id="4249" name="Vale Tempestuoso" entry_item="67108970" entry_option="1" cube_item="33554702" />
+    <dungeon id="4250" name="Vale Tempestuoso" entry_item="67108970" entry_option="1" cube_item="33554702" />
+    <dungeon id="4263" name="Torre dos Mortos 3SS" entry_item="67108972" entry_option="1" cube_item="33554692" />
+    <dungeon id="4264" name="Templo Esquecido 2SS (Desperto)" entry_item="67108973" entry_option="1" cube_item="33554693" />
+    <dungeon id="4265" name="Ilha Proibida (Desperto)" entry_item="67108974" entry_option="1" cube_item="33554695" />
+    <dungeon id="4277" name="Morada das Chamas Infernais (Desperto)" entry_item="67108977" entry_option="1" cube_item="33555125" />
+    <dungeon id="4278" name="Caverna do Pânico (Desperto)" entry_item="67108978" entry_option="1" cube_item="33555124" />
+    <dungeon id="4279" name="Locomotiva Fantasma (Desperto)" entry_item="67108976" entry_option="1" cube_item="33555122" />
+    <dungeon id="4280" name="Catacumba Gélida (Desperto)" entry_item="67108979" entry_option="1" cube_item="33555123" />
+    <dungeon id="4282" name="Vale Tempestuoso (Desperto)" entry_item="67108980" entry_option="1" cube_item="33555169" />
+    <dungeon id="4283" name="Cidade Abandonada" entry_item="67108981" entry_option="1" cube_item="33555260" />
+    <dungeon id="4336" name="Torre dos Mortos 3SS (Parte 2)" entry_item="67108982" entry_option="1" cube_item="33555595" />
+    <dungeon id="4339" name="Castelo das Ilusões (Apócrifos)" entry_item="67108985" entry_option="1" cube_item="33556082" />
+    <dungeon id="4340" name="Salão Radiante do Castelo das Iluções (Apócrifos)" entry_item="67108986" entry_option="1" cube_item="33556083" />
+    <dungeon id="4341" name="Crista Ilusória" entry_item="67108988" entry_option="1" cube_item="33556122" />
+    <dungeon id="4342" name="Templo Esquecido 3SS" entry_item="67108987" entry_option="1" cube_item="33556123" />
+    <dungeon id="4343" name="Arena Acheron" entry_item="67108989" entry_option="1" cube_item="33556179" />
+    <dungeon id="4344" name="Torre Diabólica" entry_item="67108990" entry_option="1" cube_item="33556276" />
+    <dungeon id="4346" name="Pandemônio" entry_item="67108992" entry_option="1" cube_item="33556340" />
+    <dungeon id="4347" name="Ilha da Miragem" entry_item="67108993" entry_option="1" cube_item="33556471" />
+    <dungeon id="4350" name="Solo Flamejante" entry_item="67108996" entry_option="1" cube_item="33556679" />
+    <dungeon id="4353" name="Tumba Ancestral" entry_item="67108999" entry_option="1" cube_item="33556901" />
+    <dungeon id="4362" name="Desfiladeiro Congelado" entry_item="67109000" entry_option="1" cube_item="33556993" />
+    <dungeon id="4366" name="Ilha da Miragem (Desperta)" entry_item="67109004" entry_option="1" cube_item="33557258" />
+    <dungeon id="4368" name="Terminus Machina" entry_item="67109005" entry_option="1" cube_item="33557325" />
+    <dungeon id="4369" name="Jardim Decadente" entry_item="67109006" entry_option="1" cube_item="33557327" />
+    <dungeon id="4371" name="Laboratório Automata" entry_item="67109007" entry_option="1" cube_item="33557394" />
+    <dungeon id="4375" name="Celestia" entry_item="67109011" entry_option="1" cube_item="33558035" />
+    <dungeon id="4376" name="Salão Radiante do Castelo das Ilusões" entry_item="67108963" entry_option="1" cube_item="33554697" />
+    <dungeon id="4377" name="Purificador na Floresta" entry_item="67109012" entry_option="1" cube_item="33558070" />
+    <dungeon id="4384" name="Torre dos Mortos 4SS" entry_item="67109019" entry_option="1" cube_item="33558398" />
+</dungeon_daily_rewards>

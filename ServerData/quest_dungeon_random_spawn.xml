@@ -1,0 +1,9 @@
+<quest_dungeon_random_spawn>
+    <imported_data source="ep36-cabalova-randomspawn" />
+    <spawn QDungeonIdx="4372" PPIdx="4372" MMapidx="0" Min="9" Max="12" />
+    <spawn QDungeonIdx="4372" PPIdx="4372" MMapidx="53" Min="9" Max="11" />
+    <spawn QDungeonIdx="4374" PPIdx="4374" MMapidx="45" Min="1" Max="1" />
+    <spawn QDungeonIdx="4374" PPIdx="4374" MMapidx="116" Min="1" Max="1" />
+    <spawn QDungeonIdx="4374" PPIdx="4374" MMapidx="186" Min="1" Max="1" />
+    <spawn QDungeonIdx="4374" PPIdx="4374" MMapidx="255" Min="1" Max="1" />
+</quest_dungeon_random_spawn>

@@ -1,0 +1,74 @@
+{
+  "profile": {
+    "episode": 42,
+    "version": 681,
+    "expected_client_magic": 743426083
+  },
+  "capture_directory": "C:\\REA-Workspace\\reports\\cabal-ep42-network-20261028",
+  "packets": {
+    "S2C2006": {
+      "bytes": 383,
+      "success_state_offset": 19,
+      "success_state": 13,
+      "account_status_offset": 23,
+      "session_key_offset": 92,
+      "session_key_source": "emulator-generated; never replay captured keys"
+    },
+    "C2S134": {
+      "prefix_bytes": 19,
+      "slot_offset": 17,
+      "name_length_offset": 18,
+      "name_offset": 19
+    },
+    "S2C133": {
+      "prefix_bytes": 48,
+      "record_count": 16,
+      "record_bytes": 2168,
+      "full_packet_bytes": 34736,
+      "subpassword_flag_offset": 6,
+      "slot_flags_offset": 32
+    },
+    "S2C142": {
+      "prefix_bytes": 13507,
+      "name_length_offset": 13506,
+      "inventory_count_offset": 863,
+      "skill_count_offset": 867,
+      "quickslot_count_offset": 869,
+      "equipment_record_bytes": 30,
+      "skill_record_bytes": 5,
+      "quickslot_record_bytes": 4,
+      "evidence": [
+        "20261028-142641/world-142-0f100289e166.bin",
+        "20261028-143808/world-142-ea1829791833.bin"
+      ]
+    },
+    "S2C202": {
+      "prefix_bytes": 7,
+      "base_record_bytes": 88,
+      "species_offset_in_record": 12,
+      "level_offset_in_record": 31,
+      "level_bytes": 2,
+      "optional_85_byte_block_counts_offsets": [
+        82,
+        83
+      ],
+      "optional_5_byte_block_count_offset": 84,
+      "native_receiver": "0x140907104"
+    }
+  },
+  "user_confirmed": [
+    "EP42 login and channel transition",
+    "character creation",
+    "subpassword prompt corrected",
+    "EP42 world entry and movement after S2C202 update"
+  ],
+  "pending": [
+    "Full gameplay and features not implemented by EP35 runtime",
+    "Client test of return to character/channel/server selection"
+  ],
+  "capture_limitations": [
+    "Raw captures preserved; TCP gaps remain in some flows.",
+    "Recovered complete independent frames do not prove a complete stateful conversation.",
+    "Native pseudocode is reconstructed, not original source."
+  ]
+}

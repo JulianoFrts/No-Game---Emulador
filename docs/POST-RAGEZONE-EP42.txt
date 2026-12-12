@@ -1,0 +1,132 @@
+[CENTER][SIZE=6][B]CABAL Online — Emulador Episódio 42 (Cliente BR x64)[/B][/SIZE]
+[SIZE=4]Servidor completo rodando em Linux · PostgreSQL · Painel GM próprio[/SIZE][/CENTER]
+
+Olá, pessoal da RageZone!
+
+Venho compartilhar o andamento do projeto em que estou trabalhando: um emulador de [B]CABAL Online Episódio 42[/B], compatível com o [B]cliente brasileiro x64[/B]. O objetivo é chegar o mais perto possível do jogo oficial, com os sistemas atuais funcionando de verdade: dados oficiais, regras corretas e tudo salvo no banco.
+
+Abaixo está o que já está [B]pronto e rodando[/B] no servidor de testes.
+
+[HR][/HR]
+
+[SIZE=5][B]🖥️ Infraestrutura[/B][/SIZE]
+[LIST]
+[*]Servidores Auth, Master, Chat, Leilão e World rodando em [B]Linux[/B] (Docker).
+[*][B]5 canais[/B] simultâneos.
+[*]Banco de dados [B]PostgreSQL[/B], com tudo salvo na hora em que acontece.
+[*]Compatível com o [B]cliente BR EP42 x64[/B] original.
+[*]Carrega os dados do próprio cliente: [B]598 dungeons[/B], 150 mundos, mais de 50 mil spawns de monstros e mais de 12 mil gatilhos de evento de dungeon.
+[*]Suíte com quase 200 testes automáticos cobrindo os sistemas.
+[/LIST]
+
+[SIZE=5][B]⚔️ Combate e Progressão[/B][/SIZE]
+[LIST]
+[*]Combate PvE com atributos calculados como no oficial (ataque, defesa, taxas, críticos, perfuração, amplificações etc.).
+[*]Bônus [B]PVE[/B] separados (só contra monstros), como no jogo atual.
+[*]EXP de grupo com bônus por quantidade de membros.
+[*]AXP e AP (Pontos de Habilidade) com teto de 700.
+[*][B]Maestria Overlord[/B]: níveis até 100, árvore de maestrias e distribuição de pontos.
+[*][B]Mérito[/B]: todas as insígnias, maestrias, medalhas e reset.
+[*][B]Nação[/B] (Capella / Procyon).
+[*][B]Medalha de Honra[/B]: abrir slots, sortear opções, selar e resetar grupos.
+[*][B]Coleção[/B]: missões, registro de itens, recompensas e bônus de atributos por progresso.
+[*]Poções de buff, Talismã da Ressurreição, Extração de Status, Água Sagrada e outros consumíveis.
+[/LIST]
+
+[SIZE=5][B]🪽 Asa Astral (Force Wing)[/B][/SIZE]
+[LIST]
+[*]Subida de grau e de nível.
+[*]Treinamento por slots e páginas, com presets.
+[*]Habilidade de chegada, com opção de voltar ao sorteio anterior.
+[*]Ataque de Asa e Proteção de Asa.
+[*]Reset de treino e abertura de presets pelo serviço do jogo.
+[/LIST]
+
+[SIZE=5][B]✨ Domínio Mítico (Nível Mítico)[/B][/SIZE]
+[LIST]
+[*]Liberação oficial pela quest, após o Overlord 100.
+[*]MXP ganho só nas dungeons que dão MXP oficialmente.
+[*]Aprender, restaurar e abrir zonas dos 78 slots.
+[*]Sorteio com as [B]taxas oficiais[/B] de cada slot.
+[*]Poder Sagrado, Patentes (Serafim → Metatron) e [B]Estigma[/B].
+[*]Renascimento com entrega dos Fragmentos de Memória.
+[*]Amplificador com limite por nível mítico.
+[/LIST]
+
+[SIZE=5][B]🔮 Runas (Habilidade da Alma) — completo[/B][/SIZE]
+[LIST]
+[*][B]Runas de Essência[/B]: aprender, subir de nível e remover. Os bônus entram nos atributos, inclusive FOR/INT/DES e os bônus de EXP, EXP de Técnica, EXP de Grupo e Alz.
+[*][B]Runas Supremas[/B]: criação no NPC com receita e chance oficiais. A runa [B]ativa no combate[/B] com a chance oficial e aplica os efeitos de ataque, redução de defesa do alvo e cura.
+[*][B]Runas de Karma[/B]: liberadas no nível 200, compradas na loja da Flasha com Ticket de Troca.
+[*]Caixas de Ticket de Karma (Verde e Roxa) funcionando; a Verde cai nos baús das dungeons nível 190+.
+[*][B]Extensores de slot[/B] das três abas, com os limites oficiais (60 / 30 / 48).
+[*]Runas que caem nas dungeons e nos cubos, conferidas com os dados do cliente.
+[/LIST]
+
+[SIZE=5][B]🗡️ Mercenários[/B][/SIZE]
+[LIST]
+[*]Coleção de mercenários: registro de cartas, criação, promoção de grau e evolução de nível.
+[*][B]Intimidade[/B]: ganho ao longo do tempo, graus e recompensas de atributo.
+[*]Buffs passivos e [B]buffs ativos de grupo[/B].
+[*]O mercenário ocupa vaga no grupo, como no oficial.
+[*]Selar mercenários em cartas (kit de selagem) e registrar a carta de volta, mantendo nível e grau.
+[*]Cartas e kits caem nas Caixas Lendárias.
+[/LIST]
+
+[SIZE=5][B]🏰 Dungeons[/B][/SIZE]
+[LIST]
+[*]Dungeons com gatilhos, ondas, portões quebráveis e chefes.
+[*]Quests de grupo com o quadro de itens do grupo.
+[*][B]Arena do Caos[/B] (incluindo a versão renovada) com painel de ondas e contador de Fragmentos do Caos.
+[*]Provação Infinita, Locomotiva Louca, Templo Esquecido, Castelo das Ilusões e muitas outras.
+[*]Tabelas de drop por dungeon e por baú (Tesouro, Relíquia, Legado e Lendário).
+[*]Coleta em lote de itens.
+[*]Contador diário de entradas.
+[*]Modo difícil (Dungeon Boost).
+[/LIST]
+
+[SIZE=5][B]💰 Economia, Lojas e Serviços[/B][/SIZE]
+[LIST]
+[*][B]Loja Cash[/B] paga com Gems, com saldo atualizado na hora.
+[*]Loja de Cupom e [B]Caixa de Presente[/B].
+[*][B]Serviço Premium[/B] e [B]Pérolas Abençoadas[/B], com todos os benefícios (EXP, drop, bomba de Alz, slots extras etc.).
+[*][B]GPS[/B] (teleporte pelo mapa).
+[*][B]Baú[/B] com páginas, Alz e senha.
+[*][B]Leilão[/B] (Loja do Agente).
+[*][B]Pedido da Chloe[/B] (Basic Craft): 386 receitas, amizade e slots extras.
+[*]Lojas de NPC com preço em itens/tokens (ex.: Fragmentos, Tickets).
+[*]Milhagem.
+[*]Correio.
+[/LIST]
+
+[SIZE=5][B]🛠️ Painel GM (Editor Web)[/B][/SIZE]
+Painel web próprio para administrar o servidor sem mexer no banco à mão. Toda alteração passa por revisão e fica registrada em auditoria.
+[LIST]
+[*]Criação de contas e personagens (com os modelos de cada classe).
+[*]Inventário, Equipamento e Baú: criar, editar e mover itens, organizar páginas e ver tooltips iguais aos do jogo.
+[*]Assistente de criação de item com opções, refino, extremo e divino.
+[*][B]Ficha de progressão[/B]: nível, Honra, Técnica, Overlord, Mérito, Asa Astral, Maestria de Anima, Domínio Mítico e Runas.
+[*]Banco: Alz, Gems, eCoin, Milhagem e outras moedas.
+[*]Skills com nomes e ícones oficiais.
+[*]Posição no mapa com visualização do mundo.
+[*]Benefícios Premium.
+[*]Loja Cash, eventos (modelos e eventos em jogo) e correio.
+[*]Proteção: o painel não deixa salvar com o personagem online.
+[/LIST]
+
+[HR][/HR]
+
+[SIZE=5][B]🚧 Em desenvolvimento[/B][/SIZE]
+[LIST]
+[*][B]Link Estelar[/B] e [B]Força Estelar[/B] (o Link base já funciona; a expansão está em andamento).
+[*]Invocação de mercenários em combate (em fase de testes).
+[*]Armário (Wardrobe) — ajustes finais.
+[*]PvP (combate entre jogadores) e as forças PvP dos sistemas.
+[*]Homologação em jogo de todos os sistemas acima.
+[/LIST]
+
+[HR][/HR]
+
+O foco sempre foi fidelidade: dados oficiais do cliente, regras conferidas e nenhum sistema "inventado". Ainda tem bastante coisa pela frente, mas a base está sólida e a maioria dos sistemas do EP42 já está rodando.
+
+Sugestões, dúvidas e feedback são bem-vindos! Vou postar atualizações por aqui conforme o projeto avançar. 🙂

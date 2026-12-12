@@ -1,0 +1,7 @@
+{"ts":1,"type":"dungeon_plan","dungeon":4096,"inst":0,"world":45,"owner":99,"tiles":"tiles/4096-0.bin","triggers":[{"trigger":13,"group":4,"kind":3,"npc":7}],"actions":[],"gates":[4],"bosses":[30],"mobs":[],"parts":[],"quests":[{"id":1128,"party":1,"begin_npc":-1,"npc_set":0,"npcs":[],"mobs":[{"species":1366,"count":5}],"items":[{"item":3150,"option":0,"count":1}]}]}
+{"ts":2,"type":"gate_open","dungeon":4096,"inst":0,"mob":4,"cells":12}
+{"ts":3,"type":"trigger_fired","dungeon":4096,"inst":0,"trigger":13,"group":4}
+{"ts":4,"type":"quest_item_loot","dungeon":4096,"inst":0,"item":3150,"quest":1128}
+{"ts":5,"type":"mob_kill","dungeon":4096,"inst":0,"mob":30,"species":1366,"boss":1}
+{"ts":6,"type":"party_quest_close","dungeon":4096,"inst":0,"quest":1128}
+{"ts":7,"type":"dungeon_end","dungeon":4096,"inst":0,"result":1}

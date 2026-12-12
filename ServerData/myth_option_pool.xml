@@ -1,0 +1,1543 @@
+<myth_option_pool profile="cabalova-ep36-official" source="Myth.scp" source_sha256="e7935a846efe48d3236739f76642fd6dbb895d09b6832f8e8f1eeb266aa013be" force_remap="98:229,112:150" weight_scale="10000">
+  <slots>
+    <slot page="0" slot="1" pool="0" />
+    <slot page="0" slot="2" pool="22" />
+    <slot page="0" slot="3" pool="11" />
+    <slot page="0" slot="4" pool="0" />
+    <slot page="0" slot="5" pool="0" />
+    <slot page="0" slot="6" pool="22" />
+    <slot page="0" slot="7" pool="22" />
+    <slot page="0" slot="8" pool="11" />
+    <slot page="0" slot="9" pool="11" />
+    <slot page="0" slot="10" pool="5" />
+    <slot page="0" slot="11" pool="33" />
+    <slot page="0" slot="12" pool="27" />
+    <slot page="0" slot="13" pool="41" />
+    <slot page="0" slot="14" pool="27" />
+    <slot page="0" slot="15" pool="37" />
+    <slot page="0" slot="16" pool="16" />
+    <slot page="0" slot="17" pool="1" />
+    <slot page="0" slot="18" pool="1" />
+    <slot page="0" slot="19" pool="23" />
+    <slot page="0" slot="20" pool="23" />
+    <slot page="0" slot="21" pool="23" />
+    <slot page="0" slot="22" pool="23" />
+    <slot page="0" slot="23" pool="12" />
+    <slot page="0" slot="24" pool="12" />
+    <slot page="0" slot="25" pool="6" />
+    <slot page="0" slot="26" pool="34" />
+    <slot page="0" slot="27" pool="28" />
+    <slot page="0" slot="28" pool="42" />
+    <slot page="0" slot="29" pool="28" />
+    <slot page="0" slot="30" pool="38" />
+    <slot page="0" slot="31" pool="17" />
+    <slot page="0" slot="32" pool="2" />
+    <slot page="0" slot="33" pool="2" />
+    <slot page="0" slot="34" pool="24" />
+    <slot page="0" slot="35" pool="24" />
+    <slot page="0" slot="36" pool="24" />
+    <slot page="0" slot="37" pool="24" />
+    <slot page="0" slot="38" pool="13" />
+    <slot page="0" slot="39" pool="13" />
+    <slot page="0" slot="40" pool="7" />
+    <slot page="0" slot="41" pool="35" />
+    <slot page="0" slot="42" pool="29" />
+    <slot page="0" slot="43" pool="43" />
+    <slot page="0" slot="44" pool="29" />
+    <slot page="0" slot="45" pool="39" />
+    <slot page="0" slot="46" pool="18" />
+    <slot page="0" slot="47" pool="3" />
+    <slot page="0" slot="48" pool="3" />
+    <slot page="0" slot="49" pool="25" />
+    <slot page="0" slot="50" pool="25" />
+    <slot page="0" slot="51" pool="14" />
+    <slot page="0" slot="52" pool="14" />
+    <slot page="0" slot="53" pool="3" />
+    <slot page="0" slot="54" pool="36" />
+    <slot page="0" slot="55" pool="30" />
+    <slot page="0" slot="56" pool="44" />
+    <slot page="0" slot="57" pool="30" />
+    <slot page="0" slot="58" pool="40" />
+    <slot page="0" slot="59" pool="14" />
+    <slot page="0" slot="60" pool="9" />
+    <slot page="0" slot="61" pool="4" />
+    <slot page="0" slot="62" pool="9" />
+    <slot page="0" slot="63" pool="26" />
+    <slot page="0" slot="64" pool="20" />
+    <slot page="0" slot="65" pool="15" />
+    <slot page="0" slot="66" pool="20" />
+    <slot page="0" slot="67" pool="9" />
+    <slot page="0" slot="68" pool="31" />
+    <slot page="0" slot="69" pool="20" />
+    <slot page="0" slot="70" pool="4" />
+    <slot page="0" slot="71" pool="4" />
+    <slot page="0" slot="72" pool="26" />
+    <slot page="0" slot="73" pool="26" />
+    <slot page="0" slot="74" pool="15" />
+    <slot page="0" slot="75" pool="15" />
+    <slot page="0" slot="76" pool="10" />
+    <slot page="0" slot="77" pool="32" />
+    <slot page="0" slot="78" pool="21" />
+  </slots>
+  <pools>
+    <pool id="0">
+      <entry force="211" value="1" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="211" value="2" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="211" value="3" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="211" value="4" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="211" value="5" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="211" value="6" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="211" value="7" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="211" value="9" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="211" value="12" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="211" value="16" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="210" value="1" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="210" value="2" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="210" value="3" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="210" value="4" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="210" value="5" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="210" value="6" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="210" value="7" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="210" value="9" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="210" value="12" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="210" value="16" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="204" value="1" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="204" value="2" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="204" value="3" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="204" value="5" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="204" value="8" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="205" value="1" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="205" value="2" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="205" value="3" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="205" value="5" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="205" value="8" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="1" value="5" type="1" tier="53" grade="1" weight="100000" />
+      <entry force="1" value="10" type="1" tier="53" grade="2" weight="81800" />
+      <entry force="1" value="15" type="1" tier="53" grade="3" weight="16000" />
+      <entry force="1" value="20" type="1" tier="53" grade="4" weight="2000" />
+      <entry force="1" value="30" type="1" tier="53" grade="5" weight="200" />
+      <entry force="155" value="1" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="155" value="2" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="155" value="3" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="155" value="5" type="1" tier="43" grade="4" weight="300" />
+      <entry force="155" value="8" type="1" tier="43" grade="5" weight="30" />
+      <entry force="189" value="1" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="189" value="2" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="189" value="3" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="189" value="5" type="1" tier="43" grade="4" weight="300" />
+      <entry force="189" value="8" type="1" tier="43" grade="5" weight="30" />
+    </pool>
+    <pool id="1">
+      <entry force="190" value="4" type="1" tier="74" grade="1" weight="15000" />
+      <entry force="190" value="8" type="1" tier="74" grade="2" weight="30000" />
+      <entry force="190" value="12" type="1" tier="74" grade="3" weight="45000" />
+      <entry force="190" value="16" type="1" tier="74" grade="4" weight="60000" />
+      <entry force="190" value="20" type="1" tier="74" grade="5" weight="45000" />
+      <entry force="190" value="24" type="1" tier="74" grade="6" weight="45000" />
+      <entry force="190" value="28" type="1" tier="74" grade="7" weight="30000" />
+      <entry force="190" value="36" type="1" tier="74" grade="8" weight="15000" />
+      <entry force="190" value="48" type="1" tier="74" grade="9" weight="9000" />
+      <entry force="190" value="64" type="1" tier="74" grade="10" weight="6000" />
+      <entry force="191" value="4" type="1" tier="74" grade="1" weight="15000" />
+      <entry force="191" value="8" type="1" tier="74" grade="2" weight="30000" />
+      <entry force="191" value="12" type="1" tier="74" grade="3" weight="45000" />
+      <entry force="191" value="16" type="1" tier="74" grade="4" weight="60000" />
+      <entry force="191" value="20" type="1" tier="74" grade="5" weight="45000" />
+      <entry force="191" value="24" type="1" tier="74" grade="6" weight="45000" />
+      <entry force="191" value="28" type="1" tier="74" grade="7" weight="30000" />
+      <entry force="191" value="36" type="1" tier="74" grade="8" weight="15000" />
+      <entry force="191" value="48" type="1" tier="74" grade="9" weight="9000" />
+      <entry force="191" value="64" type="1" tier="74" grade="10" weight="6000" />
+      <entry force="229" value="1" type="2" tier="61" grade="1" weight="196000" />
+      <entry force="229" value="2" type="2" tier="61" grade="2" weight="4000" />
+      <entry force="150" value="1" type="2" tier="51" grade="1" weight="148500" />
+      <entry force="150" value="2" type="2" tier="51" grade="2" weight="1500" />
+      <entry force="1" value="10" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="1" value="15" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="1" value="20" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="1" value="25" type="1" tier="43" grade="4" weight="300" />
+      <entry force="1" value="35" type="1" tier="43" grade="5" weight="30" />
+    </pool>
+    <pool id="2">
+      <entry force="211" value="3" type="1" tier="74" grade="1" weight="15000" />
+      <entry force="211" value="4" type="1" tier="74" grade="2" weight="30000" />
+      <entry force="211" value="5" type="1" tier="74" grade="3" weight="45000" />
+      <entry force="211" value="6" type="1" tier="74" grade="4" weight="60000" />
+      <entry force="211" value="7" type="1" tier="74" grade="5" weight="45000" />
+      <entry force="211" value="8" type="1" tier="74" grade="6" weight="45000" />
+      <entry force="211" value="9" type="1" tier="74" grade="7" weight="30000" />
+      <entry force="211" value="11" type="1" tier="74" grade="8" weight="15000" />
+      <entry force="211" value="14" type="1" tier="74" grade="9" weight="9000" />
+      <entry force="211" value="18" type="1" tier="74" grade="10" weight="6000" />
+      <entry force="210" value="3" type="1" tier="74" grade="1" weight="15000" />
+      <entry force="210" value="4" type="1" tier="74" grade="2" weight="30000" />
+      <entry force="210" value="5" type="1" tier="74" grade="3" weight="45000" />
+      <entry force="210" value="6" type="1" tier="74" grade="4" weight="60000" />
+      <entry force="210" value="7" type="1" tier="74" grade="5" weight="45000" />
+      <entry force="210" value="8" type="1" tier="74" grade="6" weight="45000" />
+      <entry force="210" value="9" type="1" tier="74" grade="7" weight="30000" />
+      <entry force="210" value="11" type="1" tier="74" grade="8" weight="15000" />
+      <entry force="210" value="14" type="1" tier="74" grade="9" weight="9000" />
+      <entry force="210" value="18" type="1" tier="74" grade="10" weight="6000" />
+      <entry force="229" value="2" type="2" tier="61" grade="1" weight="196000" />
+      <entry force="229" value="3" type="2" tier="61" grade="2" weight="4000" />
+      <entry force="150" value="2" type="2" tier="51" grade="1" weight="148500" />
+      <entry force="150" value="3" type="2" tier="51" grade="2" weight="1500" />
+      <entry force="1" value="20" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="1" value="25" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="1" value="30" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="1" value="35" type="1" tier="43" grade="4" weight="300" />
+      <entry force="1" value="40" type="1" tier="43" grade="5" weight="30" />
+    </pool>
+    <pool id="3">
+      <entry force="190" value="12" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="190" value="16" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="190" value="20" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="190" value="24" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="190" value="28" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="190" value="32" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="190" value="36" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="190" value="44" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="190" value="56" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="190" value="72" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="191" value="12" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="191" value="16" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="191" value="20" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="191" value="24" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="191" value="28" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="191" value="32" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="191" value="36" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="191" value="44" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="191" value="56" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="191" value="72" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="204" value="5" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="204" value="6" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="204" value="7" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="204" value="9" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="204" value="12" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="205" value="5" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="205" value="6" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="205" value="7" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="205" value="9" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="205" value="12" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="1" value="25" type="1" tier="53" grade="1" weight="100000" />
+      <entry force="1" value="30" type="1" tier="53" grade="2" weight="81800" />
+      <entry force="1" value="35" type="1" tier="53" grade="3" weight="16000" />
+      <entry force="1" value="40" type="1" tier="53" grade="4" weight="2000" />
+      <entry force="1" value="45" type="1" tier="53" grade="5" weight="200" />
+      <entry force="155" value="5" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="155" value="6" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="155" value="7" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="155" value="9" type="1" tier="43" grade="4" weight="300" />
+      <entry force="155" value="12" type="1" tier="43" grade="5" weight="30" />
+      <entry force="189" value="5" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="189" value="6" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="189" value="7" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="189" value="9" type="1" tier="43" grade="4" weight="300" />
+      <entry force="189" value="12" type="1" tier="43" grade="5" weight="30" />
+    </pool>
+    <pool id="4">
+      <entry force="192" value="4" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="192" value="8" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="192" value="12" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="192" value="16" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="192" value="20" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="192" value="24" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="192" value="28" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="192" value="36" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="192" value="48" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="192" value="64" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="193" value="4" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="193" value="8" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="193" value="12" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="193" value="16" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="193" value="20" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="193" value="24" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="193" value="28" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="193" value="36" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="193" value="48" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="193" value="64" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="204" value="7" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="204" value="8" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="204" value="9" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="204" value="11" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="204" value="14" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="205" value="7" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="205" value="8" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="205" value="9" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="205" value="11" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="205" value="14" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="1" value="25" type="1" tier="53" grade="1" weight="100000" />
+      <entry force="1" value="30" type="1" tier="53" grade="2" weight="81800" />
+      <entry force="1" value="35" type="1" tier="53" grade="3" weight="16000" />
+      <entry force="1" value="40" type="1" tier="53" grade="4" weight="2000" />
+      <entry force="1" value="50" type="1" tier="53" grade="5" weight="200" />
+      <entry force="157" value="5" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="157" value="7" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="157" value="9" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="157" value="12" type="1" tier="43" grade="4" weight="300" />
+      <entry force="157" value="16" type="1" tier="43" grade="5" weight="30" />
+      <entry force="195" value="5" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="195" value="7" type="1" tier="43" grade="2" weight="20170" />
+      <entry force="195" value="9" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="195" value="12" type="1" tier="43" grade="4" weight="300" />
+      <entry force="195" value="16" type="1" tier="43" grade="5" weight="30" />
+    </pool>
+    <pool id="5">
+      <entry force="211" value="2" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="211" value="3" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="211" value="4" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="211" value="5" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="211" value="6" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="211" value="7" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="211" value="8" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="211" value="11" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="211" value="15" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="211" value="21" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="210" value="2" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="210" value="3" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="210" value="4" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="210" value="5" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="210" value="6" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="210" value="7" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="210" value="8" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="210" value="11" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="210" value="15" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="210" value="21" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="204" value="4" type="1" tier="43" grade="1" weight="37500" />
+      <entry force="204" value="5" type="1" tier="43" grade="2" weight="64500" />
+      <entry force="204" value="6" type="1" tier="43" grade="3" weight="37500" />
+      <entry force="204" value="8" type="1" tier="43" grade="4" weight="7500" />
+      <entry force="204" value="11" type="1" tier="43" grade="5" weight="3000" />
+      <entry force="205" value="4" type="1" tier="43" grade="1" weight="37500" />
+      <entry force="205" value="5" type="1" tier="43" grade="2" weight="64500" />
+      <entry force="205" value="6" type="1" tier="43" grade="3" weight="37500" />
+      <entry force="205" value="8" type="1" tier="43" grade="4" weight="7500" />
+      <entry force="205" value="11" type="1" tier="43" grade="5" weight="3000" />
+      <entry force="1" value="25" type="1" tier="33" grade="1" weight="100000" />
+      <entry force="1" value="30" type="1" tier="33" grade="2" weight="81800" />
+      <entry force="1" value="35" type="1" tier="33" grade="3" weight="16000" />
+      <entry force="1" value="40" type="1" tier="33" grade="4" weight="2000" />
+      <entry force="1" value="45" type="1" tier="33" grade="5" weight="200" />
+      <entry force="155" value="2" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="155" value="3" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="155" value="5" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="155" value="8" type="1" tier="23" grade="4" weight="300" />
+      <entry force="155" value="11" type="1" tier="23" grade="5" weight="30" />
+      <entry force="189" value="2" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="189" value="3" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="189" value="5" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="189" value="8" type="1" tier="23" grade="4" weight="300" />
+      <entry force="189" value="11" type="1" tier="23" grade="5" weight="30" />
+    </pool>
+    <pool id="6">
+      <entry force="190" value="8" type="1" tier="54" grade="1" weight="15000" />
+      <entry force="190" value="12" type="1" tier="54" grade="2" weight="30000" />
+      <entry force="190" value="16" type="1" tier="54" grade="3" weight="45000" />
+      <entry force="190" value="20" type="1" tier="54" grade="4" weight="60000" />
+      <entry force="190" value="24" type="1" tier="54" grade="5" weight="45000" />
+      <entry force="190" value="28" type="1" tier="54" grade="6" weight="45000" />
+      <entry force="190" value="32" type="1" tier="54" grade="7" weight="30000" />
+      <entry force="190" value="44" type="1" tier="54" grade="8" weight="15000" />
+      <entry force="190" value="60" type="1" tier="54" grade="9" weight="9000" />
+      <entry force="190" value="84" type="1" tier="54" grade="10" weight="6000" />
+      <entry force="191" value="8" type="1" tier="54" grade="1" weight="15000" />
+      <entry force="191" value="12" type="1" tier="54" grade="2" weight="30000" />
+      <entry force="191" value="16" type="1" tier="54" grade="3" weight="45000" />
+      <entry force="191" value="20" type="1" tier="54" grade="4" weight="60000" />
+      <entry force="191" value="24" type="1" tier="54" grade="5" weight="45000" />
+      <entry force="191" value="28" type="1" tier="54" grade="6" weight="45000" />
+      <entry force="191" value="32" type="1" tier="54" grade="7" weight="30000" />
+      <entry force="191" value="44" type="1" tier="54" grade="8" weight="15000" />
+      <entry force="191" value="60" type="1" tier="54" grade="9" weight="9000" />
+      <entry force="191" value="84" type="1" tier="54" grade="10" weight="6000" />
+      <entry force="229" value="2" type="2" tier="41" grade="1" weight="196000" />
+      <entry force="229" value="3" type="2" tier="41" grade="2" weight="4000" />
+      <entry force="150" value="2" type="2" tier="31" grade="1" weight="148500" />
+      <entry force="150" value="3" type="2" tier="31" grade="2" weight="1500" />
+      <entry force="1" value="25" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="1" value="30" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="1" value="35" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="1" value="40" type="1" tier="23" grade="4" weight="300" />
+      <entry force="1" value="50" type="1" tier="23" grade="5" weight="30" />
+    </pool>
+    <pool id="7">
+      <entry force="211" value="4" type="1" tier="54" grade="1" weight="15000" />
+      <entry force="211" value="5" type="1" tier="54" grade="2" weight="30000" />
+      <entry force="211" value="6" type="1" tier="54" grade="3" weight="45000" />
+      <entry force="211" value="7" type="1" tier="54" grade="4" weight="60000" />
+      <entry force="211" value="8" type="1" tier="54" grade="5" weight="45000" />
+      <entry force="211" value="9" type="1" tier="54" grade="6" weight="45000" />
+      <entry force="211" value="10" type="1" tier="54" grade="7" weight="30000" />
+      <entry force="211" value="13" type="1" tier="54" grade="8" weight="15000" />
+      <entry force="211" value="17" type="1" tier="54" grade="9" weight="9000" />
+      <entry force="211" value="24" type="1" tier="54" grade="10" weight="6000" />
+      <entry force="210" value="4" type="1" tier="54" grade="1" weight="15000" />
+      <entry force="210" value="5" type="1" tier="54" grade="2" weight="30000" />
+      <entry force="210" value="6" type="1" tier="54" grade="3" weight="45000" />
+      <entry force="210" value="7" type="1" tier="54" grade="4" weight="60000" />
+      <entry force="210" value="8" type="1" tier="54" grade="5" weight="45000" />
+      <entry force="210" value="9" type="1" tier="54" grade="6" weight="45000" />
+      <entry force="210" value="10" type="1" tier="54" grade="7" weight="30000" />
+      <entry force="210" value="13" type="1" tier="54" grade="8" weight="15000" />
+      <entry force="210" value="17" type="1" tier="54" grade="9" weight="9000" />
+      <entry force="210" value="24" type="1" tier="54" grade="10" weight="6000" />
+      <entry force="229" value="3" type="2" tier="41" grade="1" weight="196000" />
+      <entry force="229" value="4" type="2" tier="41" grade="2" weight="4000" />
+      <entry force="150" value="3" type="2" tier="31" grade="1" weight="148500" />
+      <entry force="150" value="4" type="2" tier="31" grade="2" weight="1500" />
+      <entry force="1" value="30" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="1" value="35" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="1" value="40" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="1" value="45" type="1" tier="23" grade="4" weight="300" />
+      <entry force="1" value="55" type="1" tier="23" grade="5" weight="30" />
+    </pool>
+    <pool id="9">
+      <entry force="192" value="8" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="192" value="12" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="192" value="16" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="192" value="20" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="192" value="24" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="192" value="28" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="192" value="32" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="192" value="44" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="192" value="60" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="192" value="84" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="193" value="8" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="193" value="12" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="193" value="16" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="193" value="20" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="193" value="24" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="193" value="28" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="193" value="32" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="193" value="44" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="193" value="60" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="193" value="84" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="204" value="10" type="1" tier="43" grade="1" weight="37500" />
+      <entry force="204" value="11" type="1" tier="43" grade="2" weight="64500" />
+      <entry force="204" value="13" type="1" tier="43" grade="3" weight="37500" />
+      <entry force="204" value="16" type="1" tier="43" grade="4" weight="7500" />
+      <entry force="204" value="19" type="1" tier="43" grade="5" weight="3000" />
+      <entry force="205" value="10" type="1" tier="43" grade="1" weight="37500" />
+      <entry force="205" value="11" type="1" tier="43" grade="2" weight="64500" />
+      <entry force="205" value="13" type="1" tier="43" grade="3" weight="37500" />
+      <entry force="205" value="16" type="1" tier="43" grade="4" weight="7500" />
+      <entry force="205" value="19" type="1" tier="43" grade="5" weight="3000" />
+      <entry force="1" value="40" type="1" tier="33" grade="1" weight="100000" />
+      <entry force="1" value="45" type="1" tier="33" grade="2" weight="81800" />
+      <entry force="1" value="50" type="1" tier="33" grade="3" weight="16000" />
+      <entry force="1" value="55" type="1" tier="33" grade="4" weight="2000" />
+      <entry force="1" value="65" type="1" tier="33" grade="5" weight="200" />
+      <entry force="157" value="12" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="157" value="13" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="157" value="15" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="157" value="18" type="1" tier="23" grade="4" weight="300" />
+      <entry force="157" value="21" type="1" tier="23" grade="5" weight="30" />
+      <entry force="195" value="12" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="195" value="13" type="1" tier="23" grade="2" weight="20170" />
+      <entry force="195" value="15" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="195" value="18" type="1" tier="23" grade="4" weight="300" />
+      <entry force="195" value="21" type="1" tier="23" grade="5" weight="30" />
+    </pool>
+    <pool id="10">
+      <entry force="194" value="5" type="1" tier="33" grade="1" weight="87500" />
+      <entry force="194" value="10" type="1" tier="33" grade="2" weight="141400" />
+      <entry force="194" value="15" type="1" tier="33" grade="3" weight="20000" />
+      <entry force="194" value="20" type="1" tier="33" grade="4" weight="1000" />
+      <entry force="194" value="30" type="1" tier="33" grade="5" weight="100" />
+      <entry force="156" value="5" type="1" tier="33" grade="1" weight="87500" />
+      <entry force="156" value="10" type="1" tier="33" grade="2" weight="141400" />
+      <entry force="156" value="15" type="1" tier="33" grade="3" weight="20000" />
+      <entry force="156" value="20" type="1" tier="33" grade="4" weight="1000" />
+      <entry force="156" value="30" type="1" tier="33" grade="5" weight="100" />
+      <entry force="1" value="40" type="1" tier="23" grade="1" weight="74000" />
+      <entry force="1" value="80" type="1" tier="23" grade="2" weight="114980" />
+      <entry force="1" value="120" type="1" tier="23" grade="3" weight="10000" />
+      <entry force="1" value="180" type="1" tier="23" grade="4" weight="1000" />
+      <entry force="1" value="300" type="1" tier="23" grade="5" weight="20" />
+      <entry force="155" value="15" type="1" tier="23" grade="1" weight="57490" />
+      <entry force="155" value="25" type="1" tier="23" grade="2" weight="36990" />
+      <entry force="155" value="30" type="1" tier="23" grade="3" weight="5000" />
+      <entry force="155" value="50" type="1" tier="23" grade="4" weight="500" />
+      <entry force="155" value="100" type="1" tier="23" grade="5" weight="20" />
+      <entry force="189" value="15" type="1" tier="23" grade="1" weight="57490" />
+      <entry force="189" value="25" type="1" tier="23" grade="2" weight="36990" />
+      <entry force="189" value="30" type="1" tier="23" grade="3" weight="5000" />
+      <entry force="189" value="50" type="1" tier="23" grade="4" weight="500" />
+      <entry force="189" value="100" type="1" tier="23" grade="5" weight="20" />
+      <entry force="157" value="10" type="1" tier="13" grade="1" weight="30000" />
+      <entry force="157" value="15" type="1" tier="13" grade="2" weight="18890" />
+      <entry force="157" value="20" type="1" tier="13" grade="3" weight="1000" />
+      <entry force="157" value="30" type="1" tier="13" grade="4" weight="100" />
+      <entry force="157" value="60" type="1" tier="13" grade="5" weight="10" />
+      <entry force="195" value="10" type="1" tier="13" grade="1" weight="30000" />
+      <entry force="195" value="15" type="1" tier="13" grade="2" weight="18890" />
+      <entry force="195" value="20" type="1" tier="13" grade="3" weight="1000" />
+      <entry force="195" value="30" type="1" tier="13" grade="4" weight="100" />
+      <entry force="195" value="60" type="1" tier="13" grade="5" weight="10" />
+    </pool>
+    <pool id="11">
+      <entry force="212" value="1" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="212" value="2" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="212" value="3" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="212" value="4" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="212" value="5" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="212" value="6" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="212" value="7" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="212" value="9" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="212" value="12" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="212" value="16" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="213" value="1" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="213" value="2" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="213" value="3" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="213" value="4" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="213" value="5" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="213" value="6" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="213" value="7" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="213" value="9" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="213" value="12" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="213" value="16" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="216" value="1" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="216" value="2" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="216" value="3" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="216" value="5" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="216" value="8" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="217" value="1" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="217" value="2" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="217" value="3" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="217" value="5" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="217" value="8" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="180" value="1" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="180" value="2" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="180" value="3" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="180" value="5" type="1" tier="53" grade="4" weight="700" />
+      <entry force="180" value="8" type="1" tier="53" grade="5" weight="70" />
+      <entry force="181" value="1" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="181" value="2" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="181" value="3" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="181" value="5" type="1" tier="53" grade="4" weight="700" />
+      <entry force="181" value="8" type="1" tier="53" grade="5" weight="70" />
+      <entry force="208" value="3" type="1" tier="43" grade="1" weight="15000" />
+      <entry force="208" value="4" type="1" tier="43" grade="2" weight="4090" />
+      <entry force="208" value="5" type="1" tier="43" grade="3" weight="800" />
+      <entry force="208" value="7" type="1" tier="43" grade="4" weight="100" />
+      <entry force="208" value="10" type="1" tier="43" grade="5" weight="10" />
+      <entry force="209" value="3" type="1" tier="43" grade="1" weight="15000" />
+      <entry force="209" value="4" type="1" tier="43" grade="2" weight="4090" />
+      <entry force="209" value="5" type="1" tier="43" grade="3" weight="800" />
+      <entry force="209" value="7" type="1" tier="43" grade="4" weight="100" />
+      <entry force="209" value="10" type="1" tier="43" grade="5" weight="10" />
+    </pool>
+    <pool id="12">
+      <entry force="182" value="4" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="182" value="8" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="182" value="12" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="182" value="16" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="182" value="20" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="182" value="24" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="182" value="28" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="182" value="36" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="182" value="48" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="182" value="64" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="183" value="4" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="183" value="8" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="183" value="12" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="183" value="16" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="183" value="20" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="183" value="24" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="183" value="28" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="183" value="36" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="183" value="48" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="183" value="64" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="202" value="2" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="202" value="3" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="202" value="4" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="202" value="6" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="202" value="9" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="203" value="2" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="203" value="3" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="203" value="4" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="203" value="6" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="203" value="9" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="180" value="2" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="180" value="3" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="180" value="4" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="180" value="6" type="1" tier="53" grade="4" weight="700" />
+      <entry force="180" value="9" type="1" tier="53" grade="5" weight="70" />
+      <entry force="181" value="2" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="181" value="3" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="181" value="4" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="181" value="6" type="1" tier="53" grade="4" weight="700" />
+      <entry force="181" value="9" type="1" tier="53" grade="5" weight="70" />
+      <entry force="206" value="1" type="2" tier="42" grade="1" weight="19598" />
+      <entry force="206" value="2" type="2" tier="42" grade="2" weight="400" />
+      <entry force="206" value="3" type="2" tier="42" grade="3" weight="2" />
+      <entry force="207" value="1" type="2" tier="42" grade="1" weight="19598" />
+      <entry force="207" value="2" type="2" tier="42" grade="2" weight="400" />
+      <entry force="207" value="3" type="2" tier="42" grade="3" weight="2" />
+    </pool>
+    <pool id="13">
+      <entry force="212" value="3" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="212" value="4" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="212" value="5" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="212" value="6" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="212" value="7" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="212" value="8" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="212" value="9" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="212" value="11" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="212" value="14" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="212" value="18" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="213" value="3" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="213" value="4" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="213" value="5" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="213" value="6" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="213" value="7" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="213" value="8" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="213" value="9" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="213" value="11" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="213" value="14" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="213" value="18" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="216" value="2" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="216" value="3" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="216" value="4" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="216" value="6" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="216" value="9" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="217" value="2" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="217" value="3" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="217" value="4" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="217" value="6" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="217" value="9" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="180" value="3" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="180" value="4" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="180" value="5" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="180" value="7" type="1" tier="53" grade="4" weight="700" />
+      <entry force="180" value="10" type="1" tier="53" grade="5" weight="70" />
+      <entry force="181" value="3" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="181" value="4" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="181" value="5" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="181" value="7" type="1" tier="53" grade="4" weight="700" />
+      <entry force="181" value="10" type="1" tier="53" grade="5" weight="70" />
+      <entry force="188" value="2" type="1" tier="43" grade="1" weight="15000" />
+      <entry force="188" value="3" type="1" tier="43" grade="2" weight="4090" />
+      <entry force="188" value="5" type="1" tier="43" grade="3" weight="800" />
+      <entry force="188" value="8" type="1" tier="43" grade="4" weight="100" />
+      <entry force="188" value="11" type="1" tier="43" grade="5" weight="10" />
+      <entry force="163" value="2" type="1" tier="43" grade="1" weight="15000" />
+      <entry force="163" value="3" type="1" tier="43" grade="2" weight="4090" />
+      <entry force="163" value="5" type="1" tier="43" grade="3" weight="800" />
+      <entry force="163" value="8" type="1" tier="43" grade="4" weight="100" />
+      <entry force="163" value="11" type="1" tier="43" grade="5" weight="10" />
+    </pool>
+    <pool id="14">
+      <entry force="182" value="12" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="182" value="16" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="182" value="20" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="182" value="24" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="182" value="28" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="182" value="32" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="182" value="36" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="182" value="44" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="182" value="56" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="182" value="72" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="183" value="12" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="183" value="16" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="183" value="20" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="183" value="24" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="183" value="28" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="183" value="32" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="183" value="36" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="183" value="44" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="183" value="56" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="183" value="72" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="202" value="4" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="202" value="5" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="202" value="6" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="202" value="8" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="202" value="11" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="203" value="4" type="1" tier="63" grade="1" weight="45000" />
+      <entry force="203" value="5" type="1" tier="63" grade="2" weight="77400" />
+      <entry force="203" value="6" type="1" tier="63" grade="3" weight="45000" />
+      <entry force="203" value="8" type="1" tier="63" grade="4" weight="9000" />
+      <entry force="203" value="11" type="1" tier="63" grade="5" weight="3600" />
+      <entry force="180" value="4" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="180" value="5" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="180" value="6" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="180" value="8" type="1" tier="53" grade="4" weight="700" />
+      <entry force="180" value="11" type="1" tier="53" grade="5" weight="70" />
+      <entry force="181" value="4" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="181" value="5" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="181" value="6" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="181" value="8" type="1" tier="53" grade="4" weight="700" />
+      <entry force="181" value="11" type="1" tier="53" grade="5" weight="70" />
+      <entry force="214" value="1" type="2" tier="41" grade="1" weight="19990" />
+      <entry force="214" value="2" type="2" tier="41" grade="2" weight="10" />
+      <entry force="215" value="1" type="2" tier="41" grade="1" weight="19990" />
+      <entry force="215" value="2" type="2" tier="41" grade="2" weight="10" />
+    </pool>
+    <pool id="15">
+      <entry force="186" value="15" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="186" value="16" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="186" value="17" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="186" value="18" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="186" value="19" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="186" value="20" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="186" value="21" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="186" value="23" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="186" value="26" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="186" value="30" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="187" value="15" type="1" tier="74" grade="1" weight="11500" />
+      <entry force="187" value="16" type="1" tier="74" grade="2" weight="23000" />
+      <entry force="187" value="17" type="1" tier="74" grade="3" weight="34500" />
+      <entry force="187" value="18" type="1" tier="74" grade="4" weight="46000" />
+      <entry force="187" value="19" type="1" tier="74" grade="5" weight="34500" />
+      <entry force="187" value="20" type="1" tier="74" grade="6" weight="34500" />
+      <entry force="187" value="21" type="1" tier="74" grade="7" weight="23000" />
+      <entry force="187" value="23" type="1" tier="74" grade="8" weight="11500" />
+      <entry force="187" value="26" type="1" tier="74" grade="9" weight="6900" />
+      <entry force="187" value="30" type="1" tier="74" grade="10" weight="4600" />
+      <entry force="198" value="1" type="2" tier="63" grade="1" weight="45000" />
+      <entry force="198" value="2" type="2" tier="63" grade="2" weight="77400" />
+      <entry force="198" value="3" type="2" tier="63" grade="3" weight="45000" />
+      <entry force="198" value="4" type="2" tier="63" grade="4" weight="9000" />
+      <entry force="198" value="5" type="2" tier="63" grade="5" weight="3600" />
+      <entry force="199" value="1" type="2" tier="63" grade="1" weight="45000" />
+      <entry force="199" value="2" type="2" tier="63" grade="2" weight="77400" />
+      <entry force="199" value="3" type="2" tier="63" grade="3" weight="45000" />
+      <entry force="199" value="4" type="2" tier="63" grade="4" weight="9000" />
+      <entry force="199" value="5" type="2" tier="63" grade="5" weight="3600" />
+      <entry force="180" value="5" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="180" value="6" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="180" value="7" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="180" value="9" type="1" tier="53" grade="4" weight="700" />
+      <entry force="180" value="12" type="1" tier="53" grade="5" weight="70" />
+      <entry force="181" value="5" type="1" tier="53" grade="1" weight="49000" />
+      <entry force="181" value="6" type="1" tier="53" grade="2" weight="14630" />
+      <entry force="181" value="7" type="1" tier="53" grade="3" weight="5600" />
+      <entry force="181" value="9" type="1" tier="53" grade="4" weight="700" />
+      <entry force="181" value="12" type="1" tier="53" grade="5" weight="70" />
+      <entry force="173" value="1" type="2" tier="42" grade="1" weight="19598" />
+      <entry force="173" value="2" type="2" tier="42" grade="2" weight="400" />
+      <entry force="173" value="4" type="2" tier="42" grade="3" weight="2" />
+      <entry force="158" value="1" type="2" tier="42" grade="1" weight="19598" />
+      <entry force="158" value="2" type="2" tier="42" grade="2" weight="400" />
+      <entry force="158" value="4" type="2" tier="42" grade="3" weight="2" />
+    </pool>
+    <pool id="16">
+      <entry force="212" value="2" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="212" value="3" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="212" value="4" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="212" value="5" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="212" value="6" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="212" value="7" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="212" value="8" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="212" value="11" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="212" value="15" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="212" value="21" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="213" value="2" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="213" value="3" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="213" value="4" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="213" value="5" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="213" value="6" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="213" value="7" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="213" value="8" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="213" value="11" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="213" value="15" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="213" value="21" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="216" value="4" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="216" value="5" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="216" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="216" value="8" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="216" value="11" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="217" value="4" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="217" value="5" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="217" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="217" value="8" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="217" value="11" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="180" value="4" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="180" value="5" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="180" value="6" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="180" value="8" type="1" tier="33" grade="4" weight="700" />
+      <entry force="180" value="11" type="1" tier="33" grade="5" weight="70" />
+      <entry force="181" value="4" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="181" value="5" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="181" value="6" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="181" value="8" type="1" tier="33" grade="4" weight="700" />
+      <entry force="181" value="11" type="1" tier="33" grade="5" weight="70" />
+      <entry force="208" value="4" type="1" tier="23" grade="1" weight="15000" />
+      <entry force="208" value="5" type="1" tier="23" grade="2" weight="4090" />
+      <entry force="208" value="7" type="1" tier="23" grade="3" weight="800" />
+      <entry force="208" value="10" type="1" tier="23" grade="4" weight="100" />
+      <entry force="208" value="13" type="1" tier="23" grade="5" weight="10" />
+      <entry force="209" value="4" type="1" tier="23" grade="1" weight="15000" />
+      <entry force="209" value="5" type="1" tier="23" grade="2" weight="4090" />
+      <entry force="209" value="7" type="1" tier="23" grade="3" weight="800" />
+      <entry force="209" value="10" type="1" tier="23" grade="4" weight="100" />
+      <entry force="209" value="13" type="1" tier="23" grade="5" weight="10" />
+    </pool>
+    <pool id="17">
+      <entry force="182" value="8" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="182" value="12" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="182" value="16" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="182" value="20" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="182" value="24" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="182" value="28" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="182" value="32" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="182" value="44" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="182" value="60" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="182" value="84" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="183" value="8" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="183" value="12" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="183" value="16" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="183" value="20" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="183" value="24" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="183" value="28" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="183" value="32" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="183" value="44" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="183" value="60" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="183" value="84" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="202" value="3" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="202" value="4" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="202" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="202" value="9" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="202" value="12" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="203" value="3" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="203" value="4" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="203" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="203" value="9" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="203" value="12" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="180" value="3" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="180" value="4" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="180" value="6" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="180" value="9" type="1" tier="33" grade="4" weight="700" />
+      <entry force="180" value="12" type="1" tier="33" grade="5" weight="70" />
+      <entry force="181" value="3" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="181" value="4" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="181" value="6" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="181" value="9" type="1" tier="33" grade="4" weight="700" />
+      <entry force="181" value="12" type="1" tier="33" grade="5" weight="70" />
+      <entry force="206" value="2" type="2" tier="22" grade="1" weight="19598" />
+      <entry force="206" value="3" type="2" tier="22" grade="2" weight="400" />
+      <entry force="206" value="4" type="2" tier="22" grade="3" weight="2" />
+      <entry force="207" value="2" type="2" tier="22" grade="1" weight="19598" />
+      <entry force="207" value="3" type="2" tier="22" grade="2" weight="400" />
+      <entry force="207" value="4" type="2" tier="22" grade="3" weight="2" />
+    </pool>
+    <pool id="18">
+      <entry force="212" value="4" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="212" value="5" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="212" value="6" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="212" value="7" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="212" value="8" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="212" value="9" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="212" value="10" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="212" value="13" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="212" value="17" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="212" value="24" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="213" value="4" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="213" value="5" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="213" value="6" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="213" value="7" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="213" value="8" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="213" value="9" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="213" value="10" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="213" value="13" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="213" value="17" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="213" value="24" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="216" value="3" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="216" value="4" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="216" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="216" value="9" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="216" value="12" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="217" value="3" type="1" tier="43" grade="1" weight="45000" />
+      <entry force="217" value="4" type="1" tier="43" grade="2" weight="77400" />
+      <entry force="217" value="6" type="1" tier="43" grade="3" weight="45000" />
+      <entry force="217" value="9" type="1" tier="43" grade="4" weight="9000" />
+      <entry force="217" value="12" type="1" tier="43" grade="5" weight="3600" />
+      <entry force="180" value="4" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="180" value="5" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="180" value="7" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="180" value="10" type="1" tier="33" grade="4" weight="700" />
+      <entry force="180" value="13" type="1" tier="33" grade="5" weight="70" />
+      <entry force="181" value="4" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="181" value="5" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="181" value="7" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="181" value="10" type="1" tier="33" grade="4" weight="700" />
+      <entry force="181" value="13" type="1" tier="33" grade="5" weight="70" />
+      <entry force="188" value="7" type="1" tier="23" grade="1" weight="15000" />
+      <entry force="188" value="8" type="1" tier="23" grade="2" weight="4090" />
+      <entry force="188" value="10" type="1" tier="23" grade="3" weight="800" />
+      <entry force="188" value="13" type="1" tier="23" grade="4" weight="100" />
+      <entry force="188" value="16" type="1" tier="23" grade="5" weight="10" />
+      <entry force="163" value="7" type="1" tier="23" grade="1" weight="15000" />
+      <entry force="163" value="8" type="1" tier="23" grade="2" weight="4090" />
+      <entry force="163" value="10" type="1" tier="23" grade="3" weight="800" />
+      <entry force="163" value="13" type="1" tier="23" grade="4" weight="100" />
+      <entry force="163" value="16" type="1" tier="23" grade="5" weight="10" />
+    </pool>
+    <pool id="20">
+      <entry force="186" value="25" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="186" value="26" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="186" value="27" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="186" value="28" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="186" value="29" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="186" value="30" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="186" value="31" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="186" value="33" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="186" value="36" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="186" value="40" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="187" value="25" type="1" tier="54" grade="1" weight="11500" />
+      <entry force="187" value="26" type="1" tier="54" grade="2" weight="23000" />
+      <entry force="187" value="27" type="1" tier="54" grade="3" weight="34500" />
+      <entry force="187" value="28" type="1" tier="54" grade="4" weight="46000" />
+      <entry force="187" value="29" type="1" tier="54" grade="5" weight="34500" />
+      <entry force="187" value="30" type="1" tier="54" grade="6" weight="34500" />
+      <entry force="187" value="31" type="1" tier="54" grade="7" weight="23000" />
+      <entry force="187" value="33" type="1" tier="54" grade="8" weight="11500" />
+      <entry force="187" value="36" type="1" tier="54" grade="9" weight="6900" />
+      <entry force="187" value="40" type="1" tier="54" grade="10" weight="4600" />
+      <entry force="198" value="1" type="2" tier="43" grade="1" weight="45000" />
+      <entry force="198" value="2" type="2" tier="43" grade="2" weight="77400" />
+      <entry force="198" value="3" type="2" tier="43" grade="3" weight="45000" />
+      <entry force="198" value="5" type="2" tier="43" grade="4" weight="9000" />
+      <entry force="198" value="7" type="2" tier="43" grade="5" weight="3600" />
+      <entry force="199" value="1" type="2" tier="43" grade="1" weight="45000" />
+      <entry force="199" value="2" type="2" tier="43" grade="2" weight="77400" />
+      <entry force="199" value="3" type="2" tier="43" grade="3" weight="45000" />
+      <entry force="199" value="5" type="2" tier="43" grade="4" weight="9000" />
+      <entry force="199" value="7" type="2" tier="43" grade="5" weight="3600" />
+      <entry force="180" value="7" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="180" value="8" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="180" value="10" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="180" value="13" type="1" tier="33" grade="4" weight="700" />
+      <entry force="180" value="16" type="1" tier="33" grade="5" weight="70" />
+      <entry force="181" value="7" type="1" tier="33" grade="1" weight="49000" />
+      <entry force="181" value="8" type="1" tier="33" grade="2" weight="14630" />
+      <entry force="181" value="10" type="1" tier="33" grade="3" weight="5600" />
+      <entry force="181" value="13" type="1" tier="33" grade="4" weight="700" />
+      <entry force="181" value="16" type="1" tier="33" grade="5" weight="70" />
+      <entry force="173" value="2" type="2" tier="22" grade="1" weight="19598" />
+      <entry force="173" value="3" type="2" tier="22" grade="2" weight="400" />
+      <entry force="173" value="6" type="2" tier="22" grade="3" weight="2" />
+      <entry force="158" value="2" type="2" tier="22" grade="1" weight="19598" />
+      <entry force="158" value="3" type="2" tier="22" grade="2" weight="400" />
+      <entry force="158" value="6" type="2" tier="22" grade="3" weight="2" />
+    </pool>
+    <pool id="21">
+      <entry force="198" value="1" type="2" tier="33" grade="1" weight="87500" />
+      <entry force="198" value="2" type="2" tier="33" grade="2" weight="141400" />
+      <entry force="198" value="3" type="2" tier="33" grade="3" weight="20000" />
+      <entry force="198" value="5" type="2" tier="33" grade="4" weight="1000" />
+      <entry force="198" value="8" type="2" tier="33" grade="5" weight="100" />
+      <entry force="199" value="1" type="2" tier="33" grade="1" weight="87500" />
+      <entry force="199" value="2" type="2" tier="33" grade="2" weight="141400" />
+      <entry force="199" value="3" type="2" tier="33" grade="3" weight="20000" />
+      <entry force="199" value="5" type="2" tier="33" grade="4" weight="1000" />
+      <entry force="199" value="8" type="2" tier="33" grade="5" weight="100" />
+      <entry force="180" value="15" type="1" tier="23" grade="1" weight="114980" />
+      <entry force="180" value="20" type="1" tier="23" grade="2" weight="73980" />
+      <entry force="180" value="25" type="1" tier="23" grade="3" weight="10000" />
+      <entry force="180" value="40" type="1" tier="23" grade="4" weight="1000" />
+      <entry force="180" value="80" type="1" tier="23" grade="5" weight="40" />
+      <entry force="181" value="15" type="1" tier="23" grade="1" weight="114980" />
+      <entry force="181" value="20" type="1" tier="23" grade="2" weight="73980" />
+      <entry force="181" value="25" type="1" tier="23" grade="3" weight="10000" />
+      <entry force="181" value="40" type="1" tier="23" grade="4" weight="1000" />
+      <entry force="181" value="80" type="1" tier="23" grade="5" weight="40" />
+      <entry force="188" value="5" type="1" tier="13" grade="1" weight="24000" />
+      <entry force="188" value="10" type="1" tier="13" grade="2" weight="15112" />
+      <entry force="188" value="15" type="1" tier="13" grade="3" weight="800" />
+      <entry force="188" value="25" type="1" tier="13" grade="4" weight="80" />
+      <entry force="188" value="45" type="1" tier="13" grade="5" weight="8" />
+      <entry force="163" value="5" type="1" tier="13" grade="1" weight="24000" />
+      <entry force="163" value="10" type="1" tier="13" grade="2" weight="15112" />
+      <entry force="163" value="15" type="1" tier="13" grade="3" weight="800" />
+      <entry force="163" value="25" type="1" tier="13" grade="4" weight="80" />
+      <entry force="163" value="45" type="1" tier="13" grade="5" weight="8" />
+      <entry force="172" value="2" type="2" tier="12" grade="1" weight="9798" />
+      <entry force="172" value="3" type="2" tier="12" grade="2" weight="200" />
+      <entry force="172" value="7" type="2" tier="12" grade="3" weight="2" />
+      <entry force="153" value="2" type="2" tier="12" grade="1" weight="9798" />
+      <entry force="153" value="3" type="2" tier="12" grade="2" weight="200" />
+      <entry force="153" value="7" type="2" tier="12" grade="3" weight="2" />
+    </pool>
+    <pool id="22">
+      <entry force="71" value="1" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="71" value="2" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="71" value="3" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="71" value="4" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="71" value="5" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="71" value="6" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="71" value="7" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="71" value="9" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="71" value="12" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="71" value="16" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="75" value="1" type="1" tier="74" grade="1" weight="12500" />
+      <entry force="75" value="2" type="1" tier="74" grade="2" weight="25000" />
+      <entry force="75" value="3" type="1" tier="74" grade="3" weight="37500" />
+      <entry force="75" value="4" type="1" tier="74" grade="4" weight="50000" />
+      <entry force="75" value="5" type="1" tier="74" grade="5" weight="37500" />
+      <entry force="75" value="6" type="1" tier="74" grade="6" weight="37500" />
+      <entry force="75" value="7" type="1" tier="74" grade="7" weight="25000" />
+      <entry force="75" value="9" type="1" tier="74" grade="8" weight="12500" />
+      <entry force="75" value="12" type="1" tier="74" grade="9" weight="7500" />
+      <entry force="75" value="16" type="1" tier="74" grade="10" weight="5000" />
+      <entry force="73" value="1" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="73" value="2" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="73" value="3" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="73" value="5" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="73" value="8" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="81" value="1" type="1" tier="63" grade="1" weight="50000" />
+      <entry force="81" value="2" type="1" tier="63" grade="2" weight="86000" />
+      <entry force="81" value="3" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="81" value="5" type="1" tier="63" grade="4" weight="10000" />
+      <entry force="81" value="8" type="1" tier="63" grade="5" weight="4000" />
+      <entry force="74" value="3" type="1" tier="43" grade="1" weight="75000" />
+      <entry force="74" value="4" type="1" tier="43" grade="2" weight="61350" />
+      <entry force="74" value="5" type="1" tier="43" grade="3" weight="12000" />
+      <entry force="74" value="7" type="1" tier="43" grade="4" weight="1500" />
+      <entry force="74" value="10" type="1" tier="43" grade="5" weight="150" />
+      <entry force="139" value="3" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="139" value="4" type="1" tier="43" grade="2" weight="20280" />
+      <entry force="139" value="5" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="139" value="7" type="1" tier="43" grade="4" weight="200" />
+      <entry force="139" value="10" type="1" tier="43" grade="5" weight="20" />
+    </pool>
+    <pool id="23">
+      <entry force="6" value="4" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="6" value="8" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="6" value="12" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="6" value="16" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="6" value="20" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="6" value="24" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="6" value="28" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="6" value="36" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="6" value="48" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="6" value="64" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="7" value="4" type="1" tier="74" grade="1" weight="12500" />
+      <entry force="7" value="8" type="1" tier="74" grade="2" weight="25000" />
+      <entry force="7" value="12" type="1" tier="74" grade="3" weight="37500" />
+      <entry force="7" value="16" type="1" tier="74" grade="4" weight="50000" />
+      <entry force="7" value="20" type="1" tier="74" grade="5" weight="37500" />
+      <entry force="7" value="24" type="1" tier="74" grade="6" weight="37500" />
+      <entry force="7" value="28" type="1" tier="74" grade="7" weight="25000" />
+      <entry force="7" value="36" type="1" tier="74" grade="8" weight="12500" />
+      <entry force="7" value="48" type="1" tier="74" grade="9" weight="7500" />
+      <entry force="7" value="64" type="1" tier="74" grade="10" weight="5000" />
+      <entry force="229" value="1" type="2" tier="42" grade="1" weight="132000" />
+      <entry force="229" value="2" type="2" tier="42" grade="2" weight="15000" />
+      <entry force="229" value="3" type="2" tier="42" grade="3" weight="3000" />
+      <entry force="39" value="2" type="1" tier="53" grade="1" weight="50000" />
+      <entry force="39" value="3" type="1" tier="53" grade="2" weight="88000" />
+      <entry force="39" value="4" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="39" value="6" type="1" tier="53" grade="4" weight="10000" />
+      <entry force="39" value="9" type="1" tier="53" grade="5" weight="2000" />
+      <entry force="1" value="10" type="1" tier="53" grade="1" weight="75000" />
+      <entry force="1" value="15" type="1" tier="53" grade="2" weight="61350" />
+      <entry force="1" value="20" type="1" tier="53" grade="3" weight="12000" />
+      <entry force="1" value="25" type="1" tier="53" grade="4" weight="1500" />
+      <entry force="1" value="35" type="1" tier="53" grade="5" weight="150" />
+      <entry force="127" value="1" type="2" tier="42" grade="1" weight="49780" />
+      <entry force="127" value="2" type="2" tier="42" grade="2" weight="200" />
+      <entry force="127" value="3" type="2" tier="42" grade="3" weight="20" />
+    </pool>
+    <pool id="24">
+      <entry force="71" value="3" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="71" value="4" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="71" value="5" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="71" value="6" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="71" value="7" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="71" value="8" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="71" value="9" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="71" value="11" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="71" value="14" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="71" value="18" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="75" value="3" type="1" tier="74" grade="1" weight="12500" />
+      <entry force="75" value="4" type="1" tier="74" grade="2" weight="25000" />
+      <entry force="75" value="5" type="1" tier="74" grade="3" weight="37500" />
+      <entry force="75" value="6" type="1" tier="74" grade="4" weight="50000" />
+      <entry force="75" value="7" type="1" tier="74" grade="5" weight="37500" />
+      <entry force="75" value="8" type="1" tier="74" grade="6" weight="37500" />
+      <entry force="75" value="9" type="1" tier="74" grade="7" weight="25000" />
+      <entry force="75" value="11" type="1" tier="74" grade="8" weight="12500" />
+      <entry force="75" value="14" type="1" tier="74" grade="9" weight="7500" />
+      <entry force="75" value="18" type="1" tier="74" grade="10" weight="5000" />
+      <entry force="73" value="2" type="1" tier="63" grade="1" weight="37500" />
+      <entry force="73" value="3" type="1" tier="63" grade="2" weight="64500" />
+      <entry force="73" value="4" type="1" tier="63" grade="3" weight="37500" />
+      <entry force="73" value="6" type="1" tier="63" grade="4" weight="7500" />
+      <entry force="73" value="9" type="1" tier="63" grade="5" weight="3000" />
+      <entry force="81" value="2" type="1" tier="63" grade="1" weight="50000" />
+      <entry force="81" value="3" type="1" tier="63" grade="2" weight="86000" />
+      <entry force="81" value="4" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="81" value="6" type="1" tier="63" grade="4" weight="10000" />
+      <entry force="81" value="9" type="1" tier="63" grade="5" weight="4000" />
+      <entry force="5" value="3" type="1" tier="43" grade="1" weight="75000" />
+      <entry force="5" value="4" type="1" tier="43" grade="2" weight="61350" />
+      <entry force="5" value="5" type="1" tier="43" grade="3" weight="12000" />
+      <entry force="5" value="7" type="1" tier="43" grade="4" weight="1500" />
+      <entry force="5" value="10" type="1" tier="43" grade="5" weight="150" />
+      <entry force="113" value="3" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="113" value="4" type="1" tier="43" grade="2" weight="20280" />
+      <entry force="113" value="5" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="113" value="7" type="1" tier="43" grade="4" weight="200" />
+      <entry force="113" value="10" type="1" tier="43" grade="5" weight="20" />
+    </pool>
+    <pool id="25">
+      <entry force="6" value="12" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="6" value="16" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="6" value="20" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="6" value="24" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="6" value="28" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="6" value="32" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="6" value="36" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="6" value="44" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="6" value="56" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="6" value="72" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="7" value="12" type="1" tier="74" grade="1" weight="12500" />
+      <entry force="7" value="16" type="1" tier="74" grade="2" weight="25000" />
+      <entry force="7" value="20" type="1" tier="74" grade="3" weight="37500" />
+      <entry force="7" value="24" type="1" tier="74" grade="4" weight="50000" />
+      <entry force="7" value="28" type="1" tier="74" grade="5" weight="37500" />
+      <entry force="7" value="32" type="1" tier="74" grade="6" weight="37500" />
+      <entry force="7" value="36" type="1" tier="74" grade="7" weight="25000" />
+      <entry force="7" value="44" type="1" tier="74" grade="8" weight="12500" />
+      <entry force="7" value="56" type="1" tier="74" grade="9" weight="7500" />
+      <entry force="7" value="72" type="1" tier="74" grade="10" weight="5000" />
+      <entry force="1" value="25" type="1" tier="53" grade="1" weight="37500" />
+      <entry force="1" value="30" type="1" tier="53" grade="2" weight="64500" />
+      <entry force="1" value="35" type="1" tier="53" grade="3" weight="37500" />
+      <entry force="1" value="40" type="1" tier="53" grade="4" weight="7500" />
+      <entry force="1" value="45" type="1" tier="53" grade="5" weight="3000" />
+      <entry force="39" value="3" type="1" tier="53" grade="1" weight="50000" />
+      <entry force="39" value="4" type="1" tier="53" grade="2" weight="86000" />
+      <entry force="39" value="5" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="39" value="7" type="1" tier="53" grade="4" weight="10000" />
+      <entry force="39" value="10" type="1" tier="53" grade="5" weight="4000" />
+      <entry force="78" value="2" type="1" tier="43" grade="1" weight="75000" />
+      <entry force="78" value="3" type="1" tier="43" grade="2" weight="61350" />
+      <entry force="78" value="4" type="1" tier="43" grade="3" weight="12000" />
+      <entry force="78" value="6" type="1" tier="43" grade="4" weight="1500" />
+      <entry force="78" value="9" type="1" tier="43" grade="5" weight="150" />
+      <entry force="80" value="5" type="1" tier="43" grade="1" weight="27500" />
+      <entry force="80" value="6" type="1" tier="43" grade="2" weight="20280" />
+      <entry force="80" value="7" type="1" tier="43" grade="3" weight="2000" />
+      <entry force="80" value="9" type="1" tier="43" grade="4" weight="200" />
+      <entry force="80" value="12" type="1" tier="43" grade="5" weight="20" />
+    </pool>
+    <pool id="26">
+      <entry force="36" value="4" type="1" tier="74" grade="1" weight="12500" />
+      <entry force="36" value="8" type="1" tier="74" grade="2" weight="25000" />
+      <entry force="36" value="12" type="1" tier="74" grade="3" weight="37500" />
+      <entry force="36" value="16" type="1" tier="74" grade="4" weight="50000" />
+      <entry force="36" value="20" type="1" tier="74" grade="5" weight="37500" />
+      <entry force="36" value="24" type="1" tier="74" grade="6" weight="37500" />
+      <entry force="36" value="28" type="1" tier="74" grade="7" weight="25000" />
+      <entry force="36" value="36" type="1" tier="74" grade="8" weight="12500" />
+      <entry force="36" value="48" type="1" tier="74" grade="9" weight="7500" />
+      <entry force="36" value="64" type="1" tier="74" grade="10" weight="5000" />
+      <entry force="79" value="15" type="1" tier="74" grade="1" weight="10000" />
+      <entry force="79" value="16" type="1" tier="74" grade="2" weight="20000" />
+      <entry force="79" value="17" type="1" tier="74" grade="3" weight="30000" />
+      <entry force="79" value="18" type="1" tier="74" grade="4" weight="40000" />
+      <entry force="79" value="19" type="1" tier="74" grade="5" weight="30000" />
+      <entry force="79" value="20" type="1" tier="74" grade="6" weight="30000" />
+      <entry force="79" value="21" type="1" tier="74" grade="7" weight="20000" />
+      <entry force="79" value="23" type="1" tier="74" grade="8" weight="10000" />
+      <entry force="79" value="26" type="1" tier="74" grade="9" weight="6000" />
+      <entry force="79" value="30" type="1" tier="74" grade="10" weight="4000" />
+      <entry force="1" value="25" type="1" tier="53" grade="1" weight="37500" />
+      <entry force="1" value="30" type="1" tier="53" grade="2" weight="64500" />
+      <entry force="1" value="35" type="1" tier="53" grade="3" weight="37500" />
+      <entry force="1" value="40" type="1" tier="53" grade="4" weight="7500" />
+      <entry force="1" value="50" type="1" tier="53" grade="5" weight="3000" />
+      <entry force="132" value="1" type="2" tier="63" grade="1" weight="50000" />
+      <entry force="132" value="2" type="2" tier="63" grade="2" weight="86000" />
+      <entry force="132" value="3" type="2" tier="63" grade="3" weight="50000" />
+      <entry force="132" value="4" type="2" tier="63" grade="4" weight="10000" />
+      <entry force="132" value="5" type="2" tier="63" grade="5" weight="4000" />
+      <entry force="5" value="7" type="1" tier="43" grade="1" weight="75000" />
+      <entry force="5" value="8" type="1" tier="43" grade="2" weight="61350" />
+      <entry force="5" value="9" type="1" tier="43" grade="3" weight="12000" />
+      <entry force="5" value="11" type="1" tier="43" grade="4" weight="1500" />
+      <entry force="5" value="14" type="1" tier="43" grade="5" weight="150" />
+      <entry force="8" value="1" type="2" tier="42" grade="1" weight="49780" />
+      <entry force="8" value="2" type="2" tier="42" grade="2" weight="200" />
+      <entry force="8" value="4" type="2" tier="42" grade="3" weight="20" />
+    </pool>
+    <pool id="27">
+      <entry force="71" value="2" type="1" tier="54" grade="1" weight="12500" />
+      <entry force="71" value="3" type="1" tier="54" grade="2" weight="25000" />
+      <entry force="71" value="4" type="1" tier="54" grade="3" weight="37500" />
+      <entry force="71" value="5" type="1" tier="54" grade="4" weight="50000" />
+      <entry force="71" value="6" type="1" tier="54" grade="5" weight="37500" />
+      <entry force="71" value="7" type="1" tier="54" grade="6" weight="37500" />
+      <entry force="71" value="8" type="1" tier="54" grade="7" weight="25000" />
+      <entry force="71" value="11" type="1" tier="54" grade="8" weight="12500" />
+      <entry force="71" value="15" type="1" tier="54" grade="9" weight="7500" />
+      <entry force="71" value="21" type="1" tier="54" grade="10" weight="5000" />
+      <entry force="75" value="2" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="75" value="3" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="75" value="4" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="75" value="5" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="75" value="6" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="75" value="7" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="75" value="8" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="75" value="11" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="75" value="15" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="75" value="21" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="73" value="4" type="1" tier="43" grade="1" weight="37500" />
+      <entry force="73" value="5" type="1" tier="43" grade="2" weight="64500" />
+      <entry force="73" value="6" type="1" tier="43" grade="3" weight="37500" />
+      <entry force="73" value="8" type="1" tier="43" grade="4" weight="7500" />
+      <entry force="73" value="11" type="1" tier="43" grade="5" weight="3000" />
+      <entry force="81" value="4" type="1" tier="43" grade="1" weight="50000" />
+      <entry force="81" value="5" type="1" tier="43" grade="2" weight="86000" />
+      <entry force="81" value="6" type="1" tier="43" grade="3" weight="50000" />
+      <entry force="81" value="8" type="1" tier="43" grade="4" weight="10000" />
+      <entry force="81" value="11" type="1" tier="43" grade="5" weight="4000" />
+      <entry force="139" value="5" type="1" tier="23" grade="1" weight="75000" />
+      <entry force="139" value="6" type="1" tier="23" grade="2" weight="61350" />
+      <entry force="139" value="7" type="1" tier="23" grade="3" weight="12000" />
+      <entry force="139" value="9" type="1" tier="23" grade="4" weight="1500" />
+      <entry force="139" value="13" type="1" tier="23" grade="5" weight="150" />
+      <entry force="74" value="5" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="74" value="6" type="1" tier="23" grade="2" weight="20280" />
+      <entry force="74" value="7" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="74" value="9" type="1" tier="23" grade="4" weight="200" />
+      <entry force="74" value="13" type="1" tier="23" grade="5" weight="20" />
+    </pool>
+    <pool id="28">
+      <entry force="6" value="8" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="6" value="12" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="6" value="16" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="6" value="20" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="6" value="24" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="6" value="28" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="6" value="32" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="6" value="44" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="6" value="60" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="6" value="84" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="7" value="8" type="1" tier="54" grade="1" weight="12500" />
+      <entry force="7" value="12" type="1" tier="54" grade="2" weight="25000" />
+      <entry force="7" value="16" type="1" tier="54" grade="3" weight="37500" />
+      <entry force="7" value="20" type="1" tier="54" grade="4" weight="50000" />
+      <entry force="7" value="24" type="1" tier="54" grade="5" weight="37500" />
+      <entry force="7" value="28" type="1" tier="54" grade="6" weight="37500" />
+      <entry force="7" value="32" type="1" tier="54" grade="7" weight="25000" />
+      <entry force="7" value="44" type="1" tier="54" grade="8" weight="12500" />
+      <entry force="7" value="60" type="1" tier="54" grade="9" weight="7500" />
+      <entry force="7" value="84" type="1" tier="54" grade="10" weight="5000" />
+      <entry force="1" value="25" type="1" tier="33" grade="1" weight="62500" />
+      <entry force="1" value="30" type="1" tier="33" grade="2" weight="107500" />
+      <entry force="1" value="35" type="1" tier="33" grade="3" weight="62500" />
+      <entry force="1" value="40" type="1" tier="33" grade="4" weight="12500" />
+      <entry force="1" value="50" type="1" tier="33" grade="5" weight="5000" />
+      <entry force="39" value="3" type="1" tier="33" grade="1" weight="50000" />
+      <entry force="39" value="4" type="1" tier="33" grade="2" weight="86000" />
+      <entry force="39" value="6" type="1" tier="33" grade="3" weight="50000" />
+      <entry force="39" value="9" type="1" tier="33" grade="4" weight="10000" />
+      <entry force="39" value="12" type="1" tier="33" grade="5" weight="4000" />
+      <entry force="229" value="2" type="2" tier="22" grade="1" weight="49780" />
+      <entry force="229" value="3" type="2" tier="22" grade="2" weight="200" />
+      <entry force="229" value="4" type="2" tier="22" grade="3" weight="20" />
+      <entry force="127" value="2" type="2" tier="22" grade="1" weight="49780" />
+      <entry force="127" value="3" type="2" tier="22" grade="2" weight="200" />
+      <entry force="127" value="4" type="2" tier="22" grade="3" weight="20" />
+    </pool>
+    <pool id="29">
+      <entry force="71" value="4" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="71" value="5" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="71" value="6" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="71" value="7" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="71" value="8" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="71" value="9" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="71" value="10" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="71" value="13" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="71" value="17" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="71" value="24" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="75" value="4" type="1" tier="54" grade="1" weight="12500" />
+      <entry force="75" value="5" type="1" tier="54" grade="2" weight="25000" />
+      <entry force="75" value="6" type="1" tier="54" grade="3" weight="37500" />
+      <entry force="75" value="7" type="1" tier="54" grade="4" weight="50000" />
+      <entry force="75" value="8" type="1" tier="54" grade="5" weight="37500" />
+      <entry force="75" value="9" type="1" tier="54" grade="6" weight="37500" />
+      <entry force="75" value="10" type="1" tier="54" grade="7" weight="25000" />
+      <entry force="75" value="13" type="1" tier="54" grade="8" weight="12500" />
+      <entry force="75" value="17" type="1" tier="54" grade="9" weight="7500" />
+      <entry force="75" value="24" type="1" tier="54" grade="10" weight="5000" />
+      <entry force="73" value="3" type="1" tier="33" grade="1" weight="37500" />
+      <entry force="73" value="4" type="1" tier="33" grade="2" weight="64500" />
+      <entry force="73" value="6" type="1" tier="33" grade="3" weight="37500" />
+      <entry force="73" value="9" type="1" tier="33" grade="4" weight="7500" />
+      <entry force="73" value="12" type="1" tier="33" grade="5" weight="3000" />
+      <entry force="81" value="3" type="1" tier="33" grade="1" weight="50000" />
+      <entry force="81" value="4" type="1" tier="33" grade="2" weight="86000" />
+      <entry force="81" value="6" type="1" tier="33" grade="3" weight="50000" />
+      <entry force="81" value="9" type="1" tier="33" grade="4" weight="10000" />
+      <entry force="81" value="12" type="1" tier="33" grade="5" weight="4000" />
+      <entry force="5" value="4" type="1" tier="23" grade="1" weight="75000" />
+      <entry force="5" value="5" type="1" tier="23" grade="2" weight="61350" />
+      <entry force="5" value="7" type="1" tier="23" grade="3" weight="12000" />
+      <entry force="5" value="10" type="1" tier="23" grade="4" weight="1500" />
+      <entry force="5" value="13" type="1" tier="23" grade="5" weight="150" />
+      <entry force="113" value="4" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="113" value="5" type="1" tier="23" grade="2" weight="20280" />
+      <entry force="113" value="7" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="113" value="10" type="1" tier="23" grade="4" weight="200" />
+      <entry force="113" value="13" type="1" tier="23" grade="5" weight="20" />
+    </pool>
+    <pool id="30">
+      <entry force="6" value="14" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="6" value="18" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="6" value="22" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="6" value="26" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="6" value="30" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="6" value="34" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="6" value="38" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="6" value="50" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="6" value="66" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="6" value="94" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="7" value="14" type="1" tier="54" grade="1" weight="12500" />
+      <entry force="7" value="18" type="1" tier="54" grade="2" weight="25000" />
+      <entry force="7" value="22" type="1" tier="54" grade="3" weight="37500" />
+      <entry force="7" value="26" type="1" tier="54" grade="4" weight="50000" />
+      <entry force="7" value="30" type="1" tier="54" grade="5" weight="37500" />
+      <entry force="7" value="34" type="1" tier="54" grade="6" weight="37500" />
+      <entry force="7" value="38" type="1" tier="54" grade="7" weight="25000" />
+      <entry force="7" value="50" type="1" tier="54" grade="8" weight="12500" />
+      <entry force="7" value="66" type="1" tier="54" grade="9" weight="7500" />
+      <entry force="7" value="94" type="1" tier="54" grade="10" weight="5000" />
+      <entry force="1" value="35" type="1" tier="33" grade="1" weight="37500" />
+      <entry force="1" value="40" type="1" tier="33" grade="2" weight="64500" />
+      <entry force="1" value="45" type="1" tier="33" grade="3" weight="37500" />
+      <entry force="1" value="50" type="1" tier="33" grade="4" weight="7500" />
+      <entry force="1" value="60" type="1" tier="33" grade="5" weight="3000" />
+      <entry force="39" value="4" type="1" tier="33" grade="1" weight="50000" />
+      <entry force="39" value="5" type="1" tier="33" grade="2" weight="86000" />
+      <entry force="39" value="7" type="1" tier="33" grade="3" weight="50000" />
+      <entry force="39" value="10" type="1" tier="33" grade="4" weight="10000" />
+      <entry force="39" value="13" type="1" tier="33" grade="5" weight="4000" />
+      <entry force="78" value="3" type="1" tier="23" grade="1" weight="75000" />
+      <entry force="78" value="4" type="1" tier="23" grade="2" weight="61350" />
+      <entry force="78" value="6" type="1" tier="23" grade="3" weight="12000" />
+      <entry force="78" value="9" type="1" tier="23" grade="4" weight="1500" />
+      <entry force="78" value="12" type="1" tier="23" grade="5" weight="150" />
+      <entry force="80" value="7" type="1" tier="23" grade="1" weight="27500" />
+      <entry force="80" value="8" type="1" tier="23" grade="2" weight="20280" />
+      <entry force="80" value="10" type="1" tier="23" grade="3" weight="2000" />
+      <entry force="80" value="13" type="1" tier="23" grade="4" weight="200" />
+      <entry force="80" value="16" type="1" tier="23" grade="5" weight="20" />
+    </pool>
+    <pool id="31">
+      <entry force="36" value="8" type="1" tier="54" grade="1" weight="12500" />
+      <entry force="36" value="12" type="1" tier="54" grade="2" weight="25000" />
+      <entry force="36" value="16" type="1" tier="54" grade="3" weight="37500" />
+      <entry force="36" value="20" type="1" tier="54" grade="4" weight="50000" />
+      <entry force="36" value="24" type="1" tier="54" grade="5" weight="37500" />
+      <entry force="36" value="28" type="1" tier="54" grade="6" weight="37500" />
+      <entry force="36" value="32" type="1" tier="54" grade="7" weight="25000" />
+      <entry force="36" value="44" type="1" tier="54" grade="8" weight="12500" />
+      <entry force="36" value="60" type="1" tier="54" grade="9" weight="7500" />
+      <entry force="36" value="84" type="1" tier="54" grade="10" weight="5000" />
+      <entry force="79" value="25" type="1" tier="54" grade="1" weight="10000" />
+      <entry force="79" value="26" type="1" tier="54" grade="2" weight="20000" />
+      <entry force="79" value="27" type="1" tier="54" grade="3" weight="30000" />
+      <entry force="79" value="28" type="1" tier="54" grade="4" weight="40000" />
+      <entry force="79" value="29" type="1" tier="54" grade="5" weight="30000" />
+      <entry force="79" value="30" type="1" tier="54" grade="6" weight="30000" />
+      <entry force="79" value="31" type="1" tier="54" grade="7" weight="20000" />
+      <entry force="79" value="33" type="1" tier="54" grade="8" weight="10000" />
+      <entry force="79" value="36" type="1" tier="54" grade="9" weight="6000" />
+      <entry force="79" value="40" type="1" tier="54" grade="10" weight="4000" />
+      <entry force="1" value="40" type="1" tier="33" grade="1" weight="37500" />
+      <entry force="1" value="45" type="1" tier="33" grade="2" weight="64500" />
+      <entry force="1" value="50" type="1" tier="33" grade="3" weight="37500" />
+      <entry force="1" value="55" type="1" tier="33" grade="4" weight="7500" />
+      <entry force="1" value="65" type="1" tier="33" grade="5" weight="3000" />
+      <entry force="132" value="1" type="2" tier="33" grade="1" weight="50000" />
+      <entry force="132" value="2" type="2" tier="33" grade="2" weight="86000" />
+      <entry force="132" value="3" type="2" tier="33" grade="3" weight="50000" />
+      <entry force="132" value="5" type="2" tier="33" grade="4" weight="10000" />
+      <entry force="132" value="7" type="2" tier="33" grade="5" weight="4000" />
+      <entry force="5" value="10" type="1" tier="23" grade="1" weight="75000" />
+      <entry force="5" value="11" type="1" tier="23" grade="2" weight="61350" />
+      <entry force="5" value="13" type="1" tier="23" grade="3" weight="12000" />
+      <entry force="5" value="16" type="1" tier="23" grade="4" weight="1500" />
+      <entry force="5" value="19" type="1" tier="23" grade="5" weight="150" />
+      <entry force="8" value="2" type="2" tier="22" grade="1" weight="49780" />
+      <entry force="8" value="3" type="2" tier="22" grade="2" weight="200" />
+      <entry force="8" value="6" type="2" tier="22" grade="3" weight="20" />
+    </pool>
+    <pool id="32">
+      <entry force="132" value="1" type="2" tier="23" grade="1" weight="60000" />
+      <entry force="132" value="2" type="2" tier="23" grade="2" weight="111800" />
+      <entry force="132" value="3" type="2" tier="23" grade="3" weight="26000" />
+      <entry force="132" value="5" type="2" tier="23" grade="4" weight="2000" />
+      <entry force="132" value="8" type="2" tier="23" grade="5" weight="200" />
+      <entry force="1" value="40" type="1" tier="23" grade="1" weight="100000" />
+      <entry force="1" value="80" type="1" tier="23" grade="2" weight="207000" />
+      <entry force="1" value="120" type="1" tier="23" grade="3" weight="80000" />
+      <entry force="1" value="180" type="1" tier="23" grade="4" weight="12000" />
+      <entry force="1" value="300" type="1" tier="23" grade="5" weight="1000" />
+      <entry force="5" value="10" type="1" tier="23" grade="1" weight="87000" />
+      <entry force="5" value="15" type="1" tier="23" grade="2" weight="161400" />
+      <entry force="5" value="20" type="1" tier="23" grade="3" weight="45000" />
+      <entry force="5" value="35" type="1" tier="23" grade="4" weight="6000" />
+      <entry force="5" value="80" type="1" tier="23" grade="5" weight="600" />
+      <entry force="113" value="10" type="1" tier="13" grade="1" weight="21480" />
+      <entry force="113" value="15" type="1" tier="13" grade="2" weight="17500" />
+      <entry force="113" value="20" type="1" tier="13" grade="3" weight="10000" />
+      <entry force="113" value="30" type="1" tier="13" grade="4" weight="1000" />
+      <entry force="113" value="70" type="1" tier="13" grade="5" weight="20" />
+      <entry force="8" value="3" type="2" tier="13" grade="1" weight="36390" />
+      <entry force="8" value="4" type="2" tier="13" grade="2" weight="12500" />
+      <entry force="8" value="5" type="2" tier="13" grade="3" weight="1000" />
+      <entry force="8" value="8" type="2" tier="13" grade="4" weight="100" />
+      <entry force="8" value="13" type="2" tier="13" grade="5" weight="10" />
+    </pool>
+    <pool id="33">
+      <entry force="194" value="2" type="1" tier="53" grade="1" weight="200000" />
+      <entry force="194" value="3" type="1" tier="53" grade="2" weight="247990" />
+      <entry force="194" value="6" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="194" value="10" type="1" tier="53" grade="4" weight="2000" />
+      <entry force="194" value="14" type="1" tier="53" grade="5" weight="10" />
+      <entry force="156" value="2" type="1" tier="53" grade="1" weight="200000" />
+      <entry force="156" value="3" type="1" tier="53" grade="2" weight="247990" />
+      <entry force="156" value="6" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="156" value="10" type="1" tier="53" grade="4" weight="2000" />
+      <entry force="156" value="14" type="1" tier="53" grade="5" weight="10" />
+    </pool>
+    <pool id="34">
+      <entry force="190" value="10" type="1" tier="53" grade="1" weight="200000" />
+      <entry force="190" value="20" type="1" tier="53" grade="2" weight="248990" />
+      <entry force="190" value="35" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="190" value="50" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="190" value="100" type="1" tier="53" grade="5" weight="10" />
+      <entry force="191" value="10" type="1" tier="53" grade="1" weight="200000" />
+      <entry force="191" value="20" type="1" tier="53" grade="2" weight="248990" />
+      <entry force="191" value="35" type="1" tier="53" grade="3" weight="50000" />
+      <entry force="191" value="50" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="191" value="100" type="1" tier="53" grade="5" weight="10" />
+    </pool>
+    <pool id="35">
+      <entry force="155" value="4" type="1" tier="43" grade="1" weight="220000" />
+      <entry force="155" value="7" type="1" tier="43" grade="2" weight="268990" />
+      <entry force="155" value="10" type="1" tier="43" grade="3" weight="10000" />
+      <entry force="155" value="15" type="1" tier="43" grade="4" weight="1000" />
+      <entry force="155" value="24" type="1" tier="43" grade="5" weight="10" />
+      <entry force="189" value="4" type="1" tier="43" grade="1" weight="220000" />
+      <entry force="189" value="7" type="1" tier="43" grade="2" weight="268990" />
+      <entry force="189" value="10" type="1" tier="43" grade="3" weight="10000" />
+      <entry force="189" value="15" type="1" tier="43" grade="4" weight="1000" />
+      <entry force="189" value="24" type="1" tier="43" grade="5" weight="10" />
+    </pool>
+    <pool id="36">
+      <entry force="157" value="3" type="1" tier="53" grade="1" weight="220000" />
+      <entry force="157" value="5" type="1" tier="53" grade="2" weight="268990" />
+      <entry force="157" value="8" type="1" tier="53" grade="3" weight="10000" />
+      <entry force="157" value="12" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="157" value="20" type="1" tier="53" grade="5" weight="10" />
+      <entry force="195" value="3" type="1" tier="53" grade="1" weight="220000" />
+      <entry force="195" value="5" type="1" tier="53" grade="2" weight="268990" />
+      <entry force="195" value="8" type="1" tier="53" grade="3" weight="10000" />
+      <entry force="195" value="12" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="195" value="20" type="1" tier="53" grade="5" weight="10" />
+    </pool>
+    <pool id="37">
+      <entry force="216" value="2" type="1" tier="63" grade="1" weight="200000" />
+      <entry force="216" value="3" type="1" tier="63" grade="2" weight="247990" />
+      <entry force="216" value="6" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="216" value="10" type="1" tier="63" grade="4" weight="2000" />
+      <entry force="216" value="16" type="1" tier="63" grade="5" weight="10" />
+      <entry force="217" value="2" type="1" tier="63" grade="1" weight="200000" />
+      <entry force="217" value="3" type="1" tier="63" grade="2" weight="247990" />
+      <entry force="217" value="6" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="217" value="10" type="1" tier="63" grade="4" weight="2000" />
+      <entry force="217" value="16" type="1" tier="63" grade="5" weight="10" />
+    </pool>
+    <pool id="38">
+      <entry force="182" value="10" type="1" tier="63" grade="1" weight="200000" />
+      <entry force="182" value="20" type="1" tier="63" grade="2" weight="248990" />
+      <entry force="182" value="35" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="182" value="50" type="1" tier="63" grade="4" weight="1000" />
+      <entry force="182" value="100" type="1" tier="63" grade="5" weight="10" />
+      <entry force="183" value="10" type="1" tier="63" grade="1" weight="200000" />
+      <entry force="183" value="20" type="1" tier="63" grade="2" weight="248990" />
+      <entry force="183" value="35" type="1" tier="63" grade="3" weight="50000" />
+      <entry force="183" value="50" type="1" tier="63" grade="4" weight="1000" />
+      <entry force="183" value="100" type="1" tier="63" grade="5" weight="10" />
+    </pool>
+    <pool id="39">
+      <entry force="180" value="4" type="1" tier="53" grade="1" weight="220000" />
+      <entry force="180" value="6" type="1" tier="53" grade="2" weight="268990" />
+      <entry force="180" value="9" type="1" tier="53" grade="3" weight="10000" />
+      <entry force="180" value="13" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="180" value="22" type="1" tier="53" grade="5" weight="10" />
+      <entry force="181" value="4" type="1" tier="53" grade="1" weight="220000" />
+      <entry force="181" value="6" type="1" tier="53" grade="2" weight="268990" />
+      <entry force="181" value="9" type="1" tier="53" grade="3" weight="10000" />
+      <entry force="181" value="13" type="1" tier="53" grade="4" weight="1000" />
+      <entry force="181" value="22" type="1" tier="53" grade="5" weight="10" />
+    </pool>
+    <pool id="40">
+      <entry force="208" value="3" type="1" tier="43" grade="1" weight="220000" />
+      <entry force="208" value="5" type="1" tier="43" grade="2" weight="268990" />
+      <entry force="208" value="8" type="1" tier="43" grade="3" weight="10000" />
+      <entry force="208" value="12" type="1" tier="43" grade="4" weight="1000" />
+      <entry force="208" value="20" type="1" tier="43" grade="5" weight="10" />
+      <entry force="209" value="3" type="1" tier="43" grade="1" weight="220000" />
+      <entry force="209" value="5" type="1" tier="43" grade="2" weight="268990" />
+      <entry force="209" value="8" type="1" tier="43" grade="3" weight="10000" />
+      <entry force="209" value="12" type="1" tier="43" grade="4" weight="1000" />
+      <entry force="209" value="20" type="1" tier="43" grade="5" weight="10" />
+    </pool>
+    <pool id="41">
+      <entry force="132" value="1" type="2" tier="54" grade="1" weight="200000" />
+      <entry force="132" value="2" type="2" tier="54" grade="2" weight="258390" />
+      <entry force="132" value="3" type="2" tier="54" grade="3" weight="250000" />
+      <entry force="132" value="4" type="2" tier="54" grade="4" weight="200000" />
+      <entry force="132" value="5" type="2" tier="54" grade="5" weight="80000" />
+      <entry force="132" value="6" type="2" tier="54" grade="6" weight="10000" />
+      <entry force="132" value="7" type="2" tier="54" grade="7" weight="1000" />
+      <entry force="132" value="8" type="2" tier="54" grade="8" weight="500" />
+      <entry force="132" value="10" type="2" tier="54" grade="9" weight="100" />
+      <entry force="132" value="13" type="2" tier="54" grade="10" weight="10" />
+    </pool>
+    <pool id="42">
+      <entry force="113" value="2" type="1" tier="44" grade="1" weight="200000" />
+      <entry force="113" value="3" type="1" tier="44" grade="2" weight="258390" />
+      <entry force="113" value="4" type="1" tier="44" grade="3" weight="250000" />
+      <entry force="113" value="5" type="1" tier="44" grade="4" weight="200000" />
+      <entry force="113" value="6" type="1" tier="44" grade="5" weight="80000" />
+      <entry force="113" value="7" type="1" tier="44" grade="6" weight="10000" />
+      <entry force="113" value="8" type="1" tier="44" grade="7" weight="1000" />
+      <entry force="113" value="10" type="1" tier="44" grade="8" weight="500" />
+      <entry force="113" value="12" type="1" tier="44" grade="9" weight="100" />
+      <entry force="113" value="18" type="1" tier="44" grade="10" weight="10" />
+    </pool>
+    <pool id="43">
+      <entry force="1" value="5" type="1" tier="54" grade="1" weight="200000" />
+      <entry force="1" value="10" type="1" tier="54" grade="2" weight="258390" />
+      <entry force="1" value="15" type="1" tier="54" grade="3" weight="250000" />
+      <entry force="1" value="20" type="1" tier="54" grade="4" weight="200000" />
+      <entry force="1" value="30" type="1" tier="54" grade="5" weight="80000" />
+      <entry force="1" value="40" type="1" tier="54" grade="6" weight="10000" />
+      <entry force="1" value="50" type="1" tier="54" grade="7" weight="1000" />
+      <entry force="1" value="60" type="1" tier="54" grade="8" weight="500" />
+      <entry force="1" value="70" type="1" tier="54" grade="9" weight="100" />
+      <entry force="1" value="100" type="1" tier="54" grade="10" weight="10" />
+    </pool>
+    <pool id="44">
+      <entry force="5" value="4" type="1" tier="44" grade="1" weight="200000" />
+      <entry force="5" value="6" type="1" tier="44" grade="2" weight="258390" />
+      <entry force="5" value="8" type="1" tier="44" grade="3" weight="250000" />
+      <entry force="5" value="10" type="1" tier="44" grade="4" weight="200000" />
+      <entry force="5" value="12" type="1" tier="44" grade="5" weight="80000" />
+      <entry force="5" value="14" type="1" tier="44" grade="6" weight="10000" />
+      <entry force="5" value="16" type="1" tier="44" grade="7" weight="1000" />
+      <entry force="5" value="18" type="1" tier="44" grade="8" weight="500" />
+      <entry force="5" value="21" type="1" tier="44" grade="9" weight="100" />
+      <entry force="5" value="30" type="1" tier="44" grade="10" weight="10" />
+    </pool>
+  </pools>
+</myth_option_pool>

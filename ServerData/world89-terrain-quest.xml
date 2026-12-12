@@ -1,0 +1,4 @@
+<drops>
+    <item order="0" TerrainIdx="0" SpeciesIdx="2020" ItemKind="34237" ItemOpt="1362" DropRate="100" MaxDropCnt="0"/>
+    <item order="1" TerrainIdx="0" SpeciesIdx="2021" ItemKind="34238" ItemOpt="1362" DropRate="100" MaxDropCnt="0"/>
+</drops>

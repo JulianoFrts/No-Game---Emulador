@@ -1,0 +1,2519 @@
+<stellar_rates profile="cabalova-historical-provisional" source_sha256="5eb27827bfa018ac5242b828d5068762b1434eea7bf9a18bdf463520a7317775">
+  <rules>
+    <rule group="1" line="1" materials="4" grade_pool="101" option_pool="201" />
+    <rule group="1" line="1" materials="9" grade_pool="102" option_pool="202" />
+    <rule group="1" line="1" materials="14" grade_pool="103" option_pool="203" />
+    <rule group="1" line="1" materials="20" grade_pool="104" option_pool="204" />
+    <rule group="1" line="1" materials="35" grade_pool="105" option_pool="205" />
+    <rule group="1" line="2" materials="8" grade_pool="101" option_pool="206" />
+    <rule group="1" line="2" materials="13" grade_pool="102" option_pool="207" />
+    <rule group="1" line="2" materials="19" grade_pool="103" option_pool="208" />
+    <rule group="1" line="2" materials="25" grade_pool="104" option_pool="209" />
+    <rule group="1" line="2" materials="45" grade_pool="105" option_pool="210" />
+    <rule group="1" line="3" materials="12" grade_pool="101" option_pool="211" />
+    <rule group="1" line="3" materials="17" grade_pool="102" option_pool="212" />
+    <rule group="1" line="3" materials="23" grade_pool="103" option_pool="213" />
+    <rule group="1" line="3" materials="30" grade_pool="104" option_pool="214" />
+    <rule group="1" line="3" materials="55" grade_pool="105" option_pool="215" />
+    <rule group="1" line="4" materials="16" grade_pool="101" option_pool="216" />
+    <rule group="1" line="4" materials="22" grade_pool="102" option_pool="217" />
+    <rule group="1" line="4" materials="30" grade_pool="103" option_pool="218" />
+    <rule group="1" line="4" materials="40" grade_pool="104" option_pool="219" />
+    <rule group="1" line="4" materials="65" grade_pool="105" option_pool="220" />
+    <rule group="1" line="5" materials="20" grade_pool="101" option_pool="221" />
+    <rule group="1" line="5" materials="27" grade_pool="102" option_pool="222" />
+    <rule group="1" line="5" materials="35" grade_pool="103" option_pool="223" />
+    <rule group="1" line="5" materials="45" grade_pool="104" option_pool="224" />
+    <rule group="1" line="5" materials="75" grade_pool="105" option_pool="225" />
+  </rules>
+  <grades>
+    <pool id="101">
+      <entry grade="1" weight="200000" />
+      <entry grade="2" weight="250000" />
+      <entry grade="3" weight="300000" />
+      <entry grade="4" weight="150000" />
+      <entry grade="5" weight="100000" />
+    </pool>
+    <pool id="102">
+      <entry grade="1" weight="150000" />
+      <entry grade="2" weight="250000" />
+      <entry grade="3" weight="300000" />
+      <entry grade="4" weight="180000" />
+      <entry grade="5" weight="120000" />
+    </pool>
+    <pool id="103">
+      <entry grade="1" weight="100000" />
+      <entry grade="2" weight="200000" />
+      <entry grade="3" weight="350000" />
+      <entry grade="4" weight="200000" />
+      <entry grade="5" weight="150000" />
+    </pool>
+    <pool id="104">
+      <entry grade="1" weight="50000" />
+      <entry grade="2" weight="150000" />
+      <entry grade="3" weight="350000" />
+      <entry grade="4" weight="250000" />
+      <entry grade="5" weight="200000" />
+    </pool>
+    <pool id="105">
+      <entry grade="2" weight="150000" />
+      <entry grade="3" weight="300000" />
+      <entry grade="4" weight="250000" />
+      <entry grade="5" weight="300000" />
+    </pool>
+  </grades>
+  <options>
+    <pool id="201">
+      <entry force="45" type="1" weight="5000" value_pool="901" />
+      <entry force="46" type="1" weight="5000" value_pool="902" />
+      <entry force="47" type="1" weight="5000" value_pool="903" />
+      <entry force="72" type="1" weight="260000" value_pool="904" />
+      <entry force="71" type="1" weight="260000" value_pool="905" />
+      <entry force="156" type="1" weight="247500" value_pool="906" />
+      <entry force="1" type="1" weight="40000" value_pool="907" />
+      <entry force="155" type="1" weight="40000" value_pool="908" />
+      <entry force="98" type="2" weight="100000" value_pool="909" />
+      <entry force="73" type="1" weight="2000" value_pool="910" />
+      <entry force="37" type="1" weight="35000" value_pool="911" />
+      <entry force="163" type="1" weight="500" value_pool="912" />
+    </pool>
+    <pool id="202">
+      <entry force="45" type="1" weight="10000" value_pool="913" />
+      <entry force="46" type="1" weight="10000" value_pool="914" />
+      <entry force="47" type="1" weight="10000" value_pool="915" />
+      <entry force="72" type="1" weight="230000" value_pool="916" />
+      <entry force="71" type="1" weight="230000" value_pool="917" />
+      <entry force="156" type="1" weight="235000" value_pool="918" />
+      <entry force="1" type="1" weight="60000" value_pool="919" />
+      <entry force="155" type="1" weight="60000" value_pool="920" />
+      <entry force="98" type="2" weight="100000" value_pool="921" />
+      <entry force="73" type="1" weight="4000" value_pool="922" />
+      <entry force="37" type="1" weight="50000" value_pool="923" />
+      <entry force="163" type="1" weight="1000" value_pool="924" />
+    </pool>
+    <pool id="203">
+      <entry force="45" type="1" weight="20000" value_pool="925" />
+      <entry force="46" type="1" weight="20000" value_pool="926" />
+      <entry force="47" type="1" weight="20000" value_pool="927" />
+      <entry force="72" type="1" weight="190000" value_pool="928" />
+      <entry force="71" type="1" weight="190000" value_pool="929" />
+      <entry force="156" type="1" weight="200000" value_pool="930" />
+      <entry force="1" type="1" weight="90000" value_pool="931" />
+      <entry force="155" type="1" weight="90000" value_pool="932" />
+      <entry force="98" type="2" weight="100000" value_pool="933" />
+      <entry force="73" type="1" weight="8000" value_pool="934" />
+      <entry force="37" type="1" weight="70000" value_pool="935" />
+      <entry force="163" type="1" weight="2000" value_pool="936" />
+    </pool>
+    <pool id="204">
+      <entry force="45" type="1" weight="35000" value_pool="937" />
+      <entry force="46" type="1" weight="35000" value_pool="938" />
+      <entry force="47" type="1" weight="35000" value_pool="939" />
+      <entry force="72" type="1" weight="130000" value_pool="940" />
+      <entry force="71" type="1" weight="130000" value_pool="941" />
+      <entry force="156" type="1" weight="156000" value_pool="942" />
+      <entry force="1" type="1" weight="130000" value_pool="943" />
+      <entry force="155" type="1" weight="130000" value_pool="944" />
+      <entry force="98" type="2" weight="100000" value_pool="945" />
+      <entry force="73" type="1" weight="15000" value_pool="946" />
+      <entry force="37" type="1" weight="100000" value_pool="947" />
+      <entry force="163" type="1" weight="4000" value_pool="948" />
+    </pool>
+    <pool id="205">
+      <entry force="45" type="1" weight="70000" value_pool="949" />
+      <entry force="46" type="1" weight="70000" value_pool="950" />
+      <entry force="47" type="1" weight="70000" value_pool="951" />
+      <entry force="72" type="1" weight="70000" value_pool="952" />
+      <entry force="71" type="1" weight="70000" value_pool="953" />
+      <entry force="156" type="1" weight="85000" value_pool="954" />
+      <entry force="1" type="1" weight="150000" value_pool="955" />
+      <entry force="155" type="1" weight="150000" value_pool="956" />
+      <entry force="98" type="2" weight="100000" value_pool="957" />
+      <entry force="73" type="1" weight="34000" value_pool="958" />
+      <entry force="37" type="1" weight="120000" value_pool="959" />
+      <entry force="163" type="1" weight="11000" value_pool="960" />
+    </pool>
+    <pool id="206">
+      <entry force="45" type="1" weight="5000" value_pool="961" />
+      <entry force="46" type="1" weight="5000" value_pool="962" />
+      <entry force="47" type="1" weight="5000" value_pool="963" />
+      <entry force="72" type="1" weight="260000" value_pool="964" />
+      <entry force="71" type="1" weight="260000" value_pool="965" />
+      <entry force="156" type="1" weight="247500" value_pool="966" />
+      <entry force="1" type="1" weight="40000" value_pool="967" />
+      <entry force="155" type="1" weight="40000" value_pool="968" />
+      <entry force="150" type="2" weight="100000" value_pool="969" />
+      <entry force="132" type="2" weight="2000" value_pool="970" />
+      <entry force="157" type="1" weight="35000" value_pool="971" />
+      <entry force="158" type="2" weight="500" value_pool="972" />
+    </pool>
+    <pool id="207">
+      <entry force="45" type="1" weight="10000" value_pool="973" />
+      <entry force="46" type="1" weight="10000" value_pool="974" />
+      <entry force="47" type="1" weight="10000" value_pool="975" />
+      <entry force="72" type="1" weight="230000" value_pool="976" />
+      <entry force="71" type="1" weight="230000" value_pool="977" />
+      <entry force="156" type="1" weight="235000" value_pool="978" />
+      <entry force="1" type="1" weight="60000" value_pool="979" />
+      <entry force="155" type="1" weight="60000" value_pool="980" />
+      <entry force="150" type="2" weight="100000" value_pool="981" />
+      <entry force="132" type="2" weight="4000" value_pool="982" />
+      <entry force="157" type="1" weight="50000" value_pool="983" />
+      <entry force="158" type="2" weight="1000" value_pool="984" />
+    </pool>
+    <pool id="208">
+      <entry force="45" type="1" weight="20000" value_pool="985" />
+      <entry force="46" type="1" weight="20000" value_pool="986" />
+      <entry force="47" type="1" weight="20000" value_pool="987" />
+      <entry force="72" type="1" weight="190000" value_pool="988" />
+      <entry force="71" type="1" weight="190000" value_pool="989" />
+      <entry force="156" type="1" weight="200000" value_pool="990" />
+      <entry force="1" type="1" weight="90000" value_pool="991" />
+      <entry force="155" type="1" weight="90000" value_pool="992" />
+      <entry force="150" type="2" weight="100000" value_pool="993" />
+      <entry force="132" type="2" weight="8000" value_pool="994" />
+      <entry force="157" type="1" weight="70000" value_pool="995" />
+      <entry force="158" type="2" weight="2000" value_pool="996" />
+    </pool>
+    <pool id="209">
+      <entry force="45" type="1" weight="35000" value_pool="997" />
+      <entry force="46" type="1" weight="35000" value_pool="998" />
+      <entry force="47" type="1" weight="35000" value_pool="999" />
+      <entry force="72" type="1" weight="130000" value_pool="1000" />
+      <entry force="71" type="1" weight="130000" value_pool="1001" />
+      <entry force="156" type="1" weight="156000" value_pool="1002" />
+      <entry force="1" type="1" weight="130000" value_pool="1003" />
+      <entry force="155" type="1" weight="130000" value_pool="1004" />
+      <entry force="150" type="2" weight="100000" value_pool="1005" />
+      <entry force="132" type="2" weight="15000" value_pool="1006" />
+      <entry force="157" type="1" weight="100000" value_pool="1007" />
+      <entry force="158" type="2" weight="4000" value_pool="1008" />
+    </pool>
+    <pool id="210">
+      <entry force="45" type="1" weight="70000" value_pool="1009" />
+      <entry force="46" type="1" weight="70000" value_pool="1010" />
+      <entry force="47" type="1" weight="70000" value_pool="1011" />
+      <entry force="72" type="1" weight="70000" value_pool="1012" />
+      <entry force="71" type="1" weight="70000" value_pool="1013" />
+      <entry force="156" type="1" weight="85000" value_pool="1014" />
+      <entry force="1" type="1" weight="150000" value_pool="1015" />
+      <entry force="155" type="1" weight="150000" value_pool="1016" />
+      <entry force="150" type="2" weight="100000" value_pool="1017" />
+      <entry force="132" type="2" weight="34000" value_pool="1018" />
+      <entry force="157" type="1" weight="120000" value_pool="1019" />
+      <entry force="158" type="2" weight="11000" value_pool="1020" />
+    </pool>
+    <pool id="211">
+      <entry force="45" type="1" weight="5000" value_pool="1021" />
+      <entry force="46" type="1" weight="5000" value_pool="1022" />
+      <entry force="47" type="1" weight="5000" value_pool="1023" />
+      <entry force="72" type="1" weight="260000" value_pool="1024" />
+      <entry force="71" type="1" weight="260000" value_pool="1025" />
+      <entry force="156" type="1" weight="247500" value_pool="1026" />
+      <entry force="1" type="1" weight="40000" value_pool="1027" />
+      <entry force="5" type="1" weight="40000" value_pool="1028" />
+      <entry force="98" type="2" weight="100000" value_pool="1029" />
+      <entry force="132" type="2" weight="2000" value_pool="1030" />
+      <entry force="157" type="1" weight="35000" value_pool="1031" />
+      <entry force="113" type="1" weight="500" value_pool="1032" />
+    </pool>
+    <pool id="212">
+      <entry force="45" type="1" weight="10000" value_pool="1033" />
+      <entry force="46" type="1" weight="10000" value_pool="1034" />
+      <entry force="47" type="1" weight="10000" value_pool="1035" />
+      <entry force="72" type="1" weight="230000" value_pool="1036" />
+      <entry force="71" type="1" weight="230000" value_pool="1037" />
+      <entry force="156" type="1" weight="235000" value_pool="1038" />
+      <entry force="1" type="1" weight="60000" value_pool="1039" />
+      <entry force="5" type="1" weight="60000" value_pool="1040" />
+      <entry force="98" type="2" weight="100000" value_pool="1041" />
+      <entry force="132" type="2" weight="4000" value_pool="1042" />
+      <entry force="157" type="1" weight="50000" value_pool="1043" />
+      <entry force="113" type="1" weight="1000" value_pool="1044" />
+    </pool>
+    <pool id="213">
+      <entry force="45" type="1" weight="20000" value_pool="1045" />
+      <entry force="46" type="1" weight="20000" value_pool="1046" />
+      <entry force="47" type="1" weight="20000" value_pool="1047" />
+      <entry force="72" type="1" weight="190000" value_pool="1048" />
+      <entry force="71" type="1" weight="190000" value_pool="1049" />
+      <entry force="156" type="1" weight="200000" value_pool="1050" />
+      <entry force="1" type="1" weight="90000" value_pool="1051" />
+      <entry force="5" type="1" weight="90000" value_pool="1052" />
+      <entry force="98" type="2" weight="100000" value_pool="1053" />
+      <entry force="132" type="2" weight="8000" value_pool="1054" />
+      <entry force="157" type="1" weight="70000" value_pool="1055" />
+      <entry force="113" type="1" weight="2000" value_pool="1056" />
+    </pool>
+    <pool id="214">
+      <entry force="45" type="1" weight="35000" value_pool="1057" />
+      <entry force="46" type="1" weight="35000" value_pool="1058" />
+      <entry force="47" type="1" weight="35000" value_pool="1059" />
+      <entry force="72" type="1" weight="130000" value_pool="1060" />
+      <entry force="71" type="1" weight="130000" value_pool="1061" />
+      <entry force="156" type="1" weight="156000" value_pool="1062" />
+      <entry force="1" type="1" weight="130000" value_pool="1063" />
+      <entry force="5" type="1" weight="130000" value_pool="1064" />
+      <entry force="98" type="2" weight="100000" value_pool="1065" />
+      <entry force="132" type="2" weight="15000" value_pool="1066" />
+      <entry force="157" type="1" weight="100000" value_pool="1067" />
+      <entry force="113" type="1" weight="4000" value_pool="1068" />
+    </pool>
+    <pool id="215">
+      <entry force="45" type="1" weight="70000" value_pool="1069" />
+      <entry force="46" type="1" weight="70000" value_pool="1070" />
+      <entry force="47" type="1" weight="70000" value_pool="1071" />
+      <entry force="72" type="1" weight="70000" value_pool="1072" />
+      <entry force="71" type="1" weight="70000" value_pool="1073" />
+      <entry force="156" type="1" weight="85000" value_pool="1074" />
+      <entry force="1" type="1" weight="150000" value_pool="1075" />
+      <entry force="5" type="1" weight="150000" value_pool="1076" />
+      <entry force="98" type="2" weight="100000" value_pool="1077" />
+      <entry force="132" type="2" weight="34000" value_pool="1078" />
+      <entry force="157" type="1" weight="120000" value_pool="1079" />
+      <entry force="113" type="1" weight="11000" value_pool="1080" />
+    </pool>
+    <pool id="216">
+      <entry force="45" type="1" weight="5000" value_pool="1081" />
+      <entry force="46" type="1" weight="5000" value_pool="1082" />
+      <entry force="47" type="1" weight="5000" value_pool="1083" />
+      <entry force="72" type="1" weight="260000" value_pool="1084" />
+      <entry force="71" type="1" weight="260000" value_pool="1085" />
+      <entry force="156" type="1" weight="247500" value_pool="1086" />
+      <entry force="1" type="1" weight="40000" value_pool="1087" />
+      <entry force="5" type="1" weight="40000" value_pool="1088" />
+      <entry force="150" type="2" weight="100000" value_pool="1089" />
+      <entry force="139" type="1" weight="2000" value_pool="1090" />
+      <entry force="157" type="1" weight="35000" value_pool="1091" />
+      <entry force="80" type="1" weight="500" value_pool="1092" />
+    </pool>
+    <pool id="217">
+      <entry force="45" type="1" weight="10000" value_pool="1093" />
+      <entry force="46" type="1" weight="10000" value_pool="1094" />
+      <entry force="47" type="1" weight="10000" value_pool="1095" />
+      <entry force="72" type="1" weight="230000" value_pool="1096" />
+      <entry force="71" type="1" weight="230000" value_pool="1097" />
+      <entry force="156" type="1" weight="235000" value_pool="1098" />
+      <entry force="1" type="1" weight="60000" value_pool="1099" />
+      <entry force="5" type="1" weight="60000" value_pool="1100" />
+      <entry force="150" type="2" weight="100000" value_pool="1101" />
+      <entry force="139" type="1" weight="4000" value_pool="1102" />
+      <entry force="157" type="1" weight="50000" value_pool="1103" />
+      <entry force="80" type="1" weight="1000" value_pool="1104" />
+    </pool>
+    <pool id="218">
+      <entry force="45" type="1" weight="20000" value_pool="1105" />
+      <entry force="46" type="1" weight="20000" value_pool="1106" />
+      <entry force="47" type="1" weight="20000" value_pool="1107" />
+      <entry force="72" type="1" weight="190000" value_pool="1108" />
+      <entry force="71" type="1" weight="190000" value_pool="1109" />
+      <entry force="156" type="1" weight="200000" value_pool="1110" />
+      <entry force="1" type="1" weight="90000" value_pool="1111" />
+      <entry force="5" type="1" weight="90000" value_pool="1112" />
+      <entry force="150" type="2" weight="100000" value_pool="1113" />
+      <entry force="139" type="1" weight="8000" value_pool="1114" />
+      <entry force="157" type="1" weight="70000" value_pool="1115" />
+      <entry force="80" type="1" weight="2000" value_pool="1116" />
+    </pool>
+    <pool id="219">
+      <entry force="45" type="1" weight="35000" value_pool="1117" />
+      <entry force="46" type="1" weight="35000" value_pool="1118" />
+      <entry force="47" type="1" weight="35000" value_pool="1119" />
+      <entry force="72" type="1" weight="130000" value_pool="1120" />
+      <entry force="71" type="1" weight="130000" value_pool="1121" />
+      <entry force="156" type="1" weight="156000" value_pool="1122" />
+      <entry force="1" type="1" weight="130000" value_pool="1123" />
+      <entry force="5" type="1" weight="130000" value_pool="1124" />
+      <entry force="150" type="2" weight="100000" value_pool="1125" />
+      <entry force="139" type="1" weight="15000" value_pool="1126" />
+      <entry force="157" type="1" weight="100000" value_pool="1127" />
+      <entry force="80" type="1" weight="4000" value_pool="1128" />
+    </pool>
+    <pool id="220">
+      <entry force="45" type="1" weight="70000" value_pool="1129" />
+      <entry force="46" type="1" weight="70000" value_pool="1130" />
+      <entry force="47" type="1" weight="70000" value_pool="1131" />
+      <entry force="72" type="1" weight="70000" value_pool="1132" />
+      <entry force="71" type="1" weight="70000" value_pool="1133" />
+      <entry force="156" type="1" weight="85000" value_pool="1134" />
+      <entry force="1" type="1" weight="150000" value_pool="1135" />
+      <entry force="5" type="1" weight="150000" value_pool="1136" />
+      <entry force="150" type="2" weight="100000" value_pool="1137" />
+      <entry force="139" type="1" weight="34000" value_pool="1138" />
+      <entry force="157" type="1" weight="120000" value_pool="1139" />
+      <entry force="80" type="1" weight="11000" value_pool="1140" />
+    </pool>
+    <pool id="221">
+      <entry force="45" type="1" weight="5000" value_pool="1141" />
+      <entry force="46" type="1" weight="5000" value_pool="1142" />
+      <entry force="47" type="1" weight="5000" value_pool="1143" />
+      <entry force="72" type="1" weight="260000" value_pool="1144" />
+      <entry force="71" type="1" weight="260000" value_pool="1145" />
+      <entry force="156" type="1" weight="247500" value_pool="1146" />
+      <entry force="1" type="1" weight="40000" value_pool="1147" />
+      <entry force="5" type="1" weight="40000" value_pool="1148" />
+      <entry force="98" type="2" weight="100000" value_pool="1149" />
+      <entry force="139" type="1" weight="2000" value_pool="1150" />
+      <entry force="157" type="1" weight="35000" value_pool="1151" />
+      <entry force="8" type="2" weight="500" value_pool="1152" />
+    </pool>
+    <pool id="222">
+      <entry force="45" type="1" weight="10000" value_pool="1153" />
+      <entry force="46" type="1" weight="10000" value_pool="1154" />
+      <entry force="47" type="1" weight="10000" value_pool="1155" />
+      <entry force="72" type="1" weight="230000" value_pool="1156" />
+      <entry force="71" type="1" weight="230000" value_pool="1157" />
+      <entry force="156" type="1" weight="235000" value_pool="1158" />
+      <entry force="1" type="1" weight="60000" value_pool="1159" />
+      <entry force="5" type="1" weight="60000" value_pool="1160" />
+      <entry force="98" type="2" weight="100000" value_pool="1161" />
+      <entry force="139" type="1" weight="4000" value_pool="1162" />
+      <entry force="157" type="1" weight="50000" value_pool="1163" />
+      <entry force="8" type="2" weight="1000" value_pool="1164" />
+    </pool>
+    <pool id="223">
+      <entry force="45" type="1" weight="20000" value_pool="1165" />
+      <entry force="46" type="1" weight="20000" value_pool="1166" />
+      <entry force="47" type="1" weight="20000" value_pool="1167" />
+      <entry force="72" type="1" weight="190000" value_pool="1168" />
+      <entry force="71" type="1" weight="190000" value_pool="1169" />
+      <entry force="156" type="1" weight="200000" value_pool="1170" />
+      <entry force="1" type="1" weight="90000" value_pool="1171" />
+      <entry force="5" type="1" weight="90000" value_pool="1172" />
+      <entry force="98" type="2" weight="100000" value_pool="1173" />
+      <entry force="139" type="1" weight="8000" value_pool="1174" />
+      <entry force="157" type="1" weight="70000" value_pool="1175" />
+      <entry force="8" type="2" weight="2000" value_pool="1176" />
+    </pool>
+    <pool id="224">
+      <entry force="45" type="1" weight="35000" value_pool="1177" />
+      <entry force="46" type="1" weight="35000" value_pool="1178" />
+      <entry force="47" type="1" weight="35000" value_pool="1179" />
+      <entry force="72" type="1" weight="130000" value_pool="1180" />
+      <entry force="71" type="1" weight="130000" value_pool="1181" />
+      <entry force="156" type="1" weight="156000" value_pool="1182" />
+      <entry force="1" type="1" weight="130000" value_pool="1183" />
+      <entry force="5" type="1" weight="130000" value_pool="1184" />
+      <entry force="98" type="2" weight="100000" value_pool="1185" />
+      <entry force="139" type="1" weight="15000" value_pool="1186" />
+      <entry force="157" type="1" weight="100000" value_pool="1187" />
+      <entry force="8" type="2" weight="4000" value_pool="1188" />
+    </pool>
+    <pool id="225">
+      <entry force="45" type="1" weight="70000" value_pool="1189" />
+      <entry force="46" type="1" weight="70000" value_pool="1190" />
+      <entry force="47" type="1" weight="70000" value_pool="1191" />
+      <entry force="72" type="1" weight="70000" value_pool="1192" />
+      <entry force="71" type="1" weight="70000" value_pool="1193" />
+      <entry force="156" type="1" weight="85000" value_pool="1194" />
+      <entry force="1" type="1" weight="150000" value_pool="1195" />
+      <entry force="5" type="1" weight="150000" value_pool="1196" />
+      <entry force="98" type="2" weight="100000" value_pool="1197" />
+      <entry force="139" type="1" weight="34000" value_pool="1198" />
+      <entry force="157" type="1" weight="120000" value_pool="1199" />
+      <entry force="8" type="2" weight="11000" value_pool="1200" />
+    </pool>
+  </options>
+  <values>
+    <pool id="901">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="902">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="903">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="904">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="905">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="906">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="907">
+      <entry value="10" type="1" weight="50000" />
+      <entry value="15" type="1" weight="150000" />
+      <entry value="20" type="1" weight="350000" />
+      <entry value="30" type="1" weight="250000" />
+      <entry value="50" type="1" weight="200000" />
+    </pool>
+    <pool id="908">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="909">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="910">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="911">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="912">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="913">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="914">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="915">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="916">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="917">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="918">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="919">
+      <entry value="10" type="1" weight="50000" />
+      <entry value="15" type="1" weight="150000" />
+      <entry value="20" type="1" weight="350000" />
+      <entry value="30" type="1" weight="250000" />
+      <entry value="50" type="1" weight="200000" />
+    </pool>
+    <pool id="920">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="921">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="922">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="923">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="924">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="925">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="926">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="927">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="928">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="929">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="930">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="931">
+      <entry value="10" type="1" weight="50000" />
+      <entry value="15" type="1" weight="150000" />
+      <entry value="20" type="1" weight="350000" />
+      <entry value="30" type="1" weight="250000" />
+      <entry value="50" type="1" weight="200000" />
+    </pool>
+    <pool id="932">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="933">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="934">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="935">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="936">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="937">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="938">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="939">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="940">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="941">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="942">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="943">
+      <entry value="10" type="1" weight="50000" />
+      <entry value="15" type="1" weight="150000" />
+      <entry value="20" type="1" weight="350000" />
+      <entry value="30" type="1" weight="250000" />
+      <entry value="50" type="1" weight="200000" />
+    </pool>
+    <pool id="944">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="945">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="946">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="947">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="948">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="949">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="950">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="951">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="952">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="953">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="954">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="955">
+      <entry value="10" type="1" weight="50000" />
+      <entry value="15" type="1" weight="150000" />
+      <entry value="20" type="1" weight="350000" />
+      <entry value="30" type="1" weight="250000" />
+      <entry value="50" type="1" weight="200000" />
+    </pool>
+    <pool id="956">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="957">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="958">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="959">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="960">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="961">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="962">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="963">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="964">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="965">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="966">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="967">
+      <entry value="20" type="1" weight="50000" />
+      <entry value="25" type="1" weight="150000" />
+      <entry value="35" type="1" weight="350000" />
+      <entry value="50" type="1" weight="250000" />
+      <entry value="85" type="1" weight="200000" />
+    </pool>
+    <pool id="968">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="11" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="969">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="970">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="971">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="972">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="973">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="974">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="975">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="976">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="977">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="978">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="979">
+      <entry value="20" type="1" weight="50000" />
+      <entry value="25" type="1" weight="150000" />
+      <entry value="35" type="1" weight="350000" />
+      <entry value="50" type="1" weight="250000" />
+      <entry value="85" type="1" weight="200000" />
+    </pool>
+    <pool id="980">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="11" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="981">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="982">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="983">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="984">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="985">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="986">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="987">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="988">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="989">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="990">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="991">
+      <entry value="20" type="1" weight="50000" />
+      <entry value="25" type="1" weight="150000" />
+      <entry value="35" type="1" weight="350000" />
+      <entry value="50" type="1" weight="250000" />
+      <entry value="85" type="1" weight="200000" />
+    </pool>
+    <pool id="992">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="11" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="993">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="994">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="995">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="996">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="997">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="998">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="999">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1000">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="1001">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="1002">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1003">
+      <entry value="20" type="1" weight="50000" />
+      <entry value="25" type="1" weight="150000" />
+      <entry value="35" type="1" weight="350000" />
+      <entry value="50" type="1" weight="250000" />
+      <entry value="85" type="1" weight="200000" />
+    </pool>
+    <pool id="1004">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="11" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1005">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1006">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1007">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="1008">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1009">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1010">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1011">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1012">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="1013">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="10" type="1" weight="250000" />
+      <entry value="12" type="1" weight="200000" />
+    </pool>
+    <pool id="1014">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1015">
+      <entry value="20" type="1" weight="50000" />
+      <entry value="25" type="1" weight="150000" />
+      <entry value="35" type="1" weight="350000" />
+      <entry value="50" type="1" weight="250000" />
+      <entry value="85" type="1" weight="200000" />
+    </pool>
+    <pool id="1016">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="11" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1017">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1018">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1019">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="6" type="1" weight="250000" />
+      <entry value="10" type="1" weight="200000" />
+    </pool>
+    <pool id="1020">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1021">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1022">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1023">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1024">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1025">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1026">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="7" type="1" weight="200000" />
+    </pool>
+    <pool id="1027">
+      <entry value="25" type="1" weight="50000" />
+      <entry value="30" type="1" weight="150000" />
+      <entry value="40" type="1" weight="350000" />
+      <entry value="55" type="1" weight="250000" />
+      <entry value="100" type="1" weight="200000" />
+    </pool>
+    <pool id="1028">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="15" type="1" weight="250000" />
+      <entry value="25" type="1" weight="200000" />
+    </pool>
+    <pool id="1029">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1030">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1031">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="7" type="1" weight="250000" />
+      <entry value="13" type="1" weight="200000" />
+    </pool>
+    <pool id="1032">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="13" type="1" weight="350000" />
+      <entry value="20" type="1" weight="250000" />
+      <entry value="40" type="1" weight="200000" />
+    </pool>
+    <pool id="1033">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1034">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1035">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1036">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1037">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1038">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="7" type="1" weight="200000" />
+    </pool>
+    <pool id="1039">
+      <entry value="25" type="1" weight="50000" />
+      <entry value="30" type="1" weight="150000" />
+      <entry value="40" type="1" weight="350000" />
+      <entry value="55" type="1" weight="250000" />
+      <entry value="100" type="1" weight="200000" />
+    </pool>
+    <pool id="1040">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="15" type="1" weight="250000" />
+      <entry value="25" type="1" weight="200000" />
+    </pool>
+    <pool id="1041">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1042">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1043">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="7" type="1" weight="250000" />
+      <entry value="13" type="1" weight="200000" />
+    </pool>
+    <pool id="1044">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="13" type="1" weight="350000" />
+      <entry value="20" type="1" weight="250000" />
+      <entry value="40" type="1" weight="200000" />
+    </pool>
+    <pool id="1045">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1046">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1047">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1048">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1049">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1050">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="7" type="1" weight="200000" />
+    </pool>
+    <pool id="1051">
+      <entry value="25" type="1" weight="50000" />
+      <entry value="30" type="1" weight="150000" />
+      <entry value="40" type="1" weight="350000" />
+      <entry value="55" type="1" weight="250000" />
+      <entry value="100" type="1" weight="200000" />
+    </pool>
+    <pool id="1052">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="15" type="1" weight="250000" />
+      <entry value="25" type="1" weight="200000" />
+    </pool>
+    <pool id="1053">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1054">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1055">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="7" type="1" weight="250000" />
+      <entry value="13" type="1" weight="200000" />
+    </pool>
+    <pool id="1056">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="13" type="1" weight="350000" />
+      <entry value="20" type="1" weight="250000" />
+      <entry value="40" type="1" weight="200000" />
+    </pool>
+    <pool id="1057">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1058">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1059">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1060">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1061">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1062">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="7" type="1" weight="200000" />
+    </pool>
+    <pool id="1063">
+      <entry value="25" type="1" weight="50000" />
+      <entry value="30" type="1" weight="150000" />
+      <entry value="40" type="1" weight="350000" />
+      <entry value="55" type="1" weight="250000" />
+      <entry value="100" type="1" weight="200000" />
+    </pool>
+    <pool id="1064">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="15" type="1" weight="250000" />
+      <entry value="25" type="1" weight="200000" />
+    </pool>
+    <pool id="1065">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1066">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1067">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="7" type="1" weight="250000" />
+      <entry value="13" type="1" weight="200000" />
+    </pool>
+    <pool id="1068">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="13" type="1" weight="350000" />
+      <entry value="20" type="1" weight="250000" />
+      <entry value="40" type="1" weight="200000" />
+    </pool>
+    <pool id="1069">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1070">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1071">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1072">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1073">
+      <entry value="6" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="12" type="1" weight="250000" />
+      <entry value="14" type="1" weight="200000" />
+    </pool>
+    <pool id="1074">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="7" type="1" weight="200000" />
+    </pool>
+    <pool id="1075">
+      <entry value="25" type="1" weight="50000" />
+      <entry value="30" type="1" weight="150000" />
+      <entry value="40" type="1" weight="350000" />
+      <entry value="55" type="1" weight="250000" />
+      <entry value="100" type="1" weight="200000" />
+    </pool>
+    <pool id="1076">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="15" type="1" weight="250000" />
+      <entry value="25" type="1" weight="200000" />
+    </pool>
+    <pool id="1077">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1078">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="6" type="2" weight="200000" />
+    </pool>
+    <pool id="1079">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="7" type="1" weight="250000" />
+      <entry value="13" type="1" weight="200000" />
+    </pool>
+    <pool id="1080">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="13" type="1" weight="350000" />
+      <entry value="20" type="1" weight="250000" />
+      <entry value="40" type="1" weight="200000" />
+    </pool>
+    <pool id="1081">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1082">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1083">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1084">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1085">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1086">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1087">
+      <entry value="30" type="1" weight="50000" />
+      <entry value="35" type="1" weight="150000" />
+      <entry value="45" type="1" weight="350000" />
+      <entry value="60" type="1" weight="250000" />
+      <entry value="115" type="1" weight="200000" />
+    </pool>
+    <pool id="1088">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="16" type="1" weight="250000" />
+      <entry value="30" type="1" weight="200000" />
+    </pool>
+    <pool id="1089">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1090">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1091">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1092">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="1093">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1094">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1095">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1096">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1097">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1098">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1099">
+      <entry value="30" type="1" weight="50000" />
+      <entry value="35" type="1" weight="150000" />
+      <entry value="45" type="1" weight="350000" />
+      <entry value="60" type="1" weight="250000" />
+      <entry value="115" type="1" weight="200000" />
+    </pool>
+    <pool id="1100">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="16" type="1" weight="250000" />
+      <entry value="30" type="1" weight="200000" />
+    </pool>
+    <pool id="1101">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1102">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1103">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1104">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="1105">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1106">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1107">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1108">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1109">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1110">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1111">
+      <entry value="30" type="1" weight="50000" />
+      <entry value="35" type="1" weight="150000" />
+      <entry value="45" type="1" weight="350000" />
+      <entry value="60" type="1" weight="250000" />
+      <entry value="115" type="1" weight="200000" />
+    </pool>
+    <pool id="1112">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="16" type="1" weight="250000" />
+      <entry value="30" type="1" weight="200000" />
+    </pool>
+    <pool id="1113">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1114">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1115">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1116">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="1117">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1118">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1119">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1120">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1121">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1122">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1123">
+      <entry value="30" type="1" weight="50000" />
+      <entry value="35" type="1" weight="150000" />
+      <entry value="45" type="1" weight="350000" />
+      <entry value="60" type="1" weight="250000" />
+      <entry value="115" type="1" weight="200000" />
+    </pool>
+    <pool id="1124">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="16" type="1" weight="250000" />
+      <entry value="30" type="1" weight="200000" />
+    </pool>
+    <pool id="1125">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1126">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1127">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1128">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="1129">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1130">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1131">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1132">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1133">
+      <entry value="8" type="1" weight="50000" />
+      <entry value="10" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="14" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1134">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1135">
+      <entry value="30" type="1" weight="50000" />
+      <entry value="35" type="1" weight="150000" />
+      <entry value="45" type="1" weight="350000" />
+      <entry value="60" type="1" weight="250000" />
+      <entry value="115" type="1" weight="200000" />
+    </pool>
+    <pool id="1136">
+      <entry value="4" type="1" weight="50000" />
+      <entry value="6" type="1" weight="150000" />
+      <entry value="10" type="1" weight="350000" />
+      <entry value="16" type="1" weight="250000" />
+      <entry value="30" type="1" weight="200000" />
+    </pool>
+    <pool id="1137">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="5" type="2" weight="200000" />
+    </pool>
+    <pool id="1138">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="6" type="1" weight="200000" />
+    </pool>
+    <pool id="1139">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="4" type="1" weight="150000" />
+      <entry value="6" type="1" weight="350000" />
+      <entry value="9" type="1" weight="250000" />
+      <entry value="16" type="1" weight="200000" />
+    </pool>
+    <pool id="1140">
+      <entry value="2" type="1" weight="50000" />
+      <entry value="3" type="1" weight="150000" />
+      <entry value="5" type="1" weight="350000" />
+      <entry value="8" type="1" weight="250000" />
+      <entry value="15" type="1" weight="200000" />
+    </pool>
+    <pool id="1141">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1142">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1143">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1144">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1145">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1146">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="9" type="1" weight="200000" />
+    </pool>
+    <pool id="1147">
+      <entry value="35" type="1" weight="50000" />
+      <entry value="40" type="1" weight="150000" />
+      <entry value="50" type="1" weight="350000" />
+      <entry value="65" type="1" weight="250000" />
+      <entry value="125" type="1" weight="200000" />
+    </pool>
+    <pool id="1148">
+      <entry value="5" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="35" type="1" weight="200000" />
+    </pool>
+    <pool id="1149">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1150">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1151">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="13" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1152">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1153">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1154">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1155">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1156">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1157">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1158">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="9" type="1" weight="200000" />
+    </pool>
+    <pool id="1159">
+      <entry value="35" type="1" weight="50000" />
+      <entry value="40" type="1" weight="150000" />
+      <entry value="50" type="1" weight="350000" />
+      <entry value="65" type="1" weight="250000" />
+      <entry value="125" type="1" weight="200000" />
+    </pool>
+    <pool id="1160">
+      <entry value="5" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="35" type="1" weight="200000" />
+    </pool>
+    <pool id="1161">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1162">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1163">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="13" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1164">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1165">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1166">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1167">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1168">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1169">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1170">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="9" type="1" weight="200000" />
+    </pool>
+    <pool id="1171">
+      <entry value="35" type="1" weight="50000" />
+      <entry value="40" type="1" weight="150000" />
+      <entry value="50" type="1" weight="350000" />
+      <entry value="65" type="1" weight="250000" />
+      <entry value="125" type="1" weight="200000" />
+    </pool>
+    <pool id="1172">
+      <entry value="5" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="35" type="1" weight="200000" />
+    </pool>
+    <pool id="1173">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1174">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1175">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="13" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1176">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1177">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1178">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1179">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1180">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1181">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1182">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="9" type="1" weight="200000" />
+    </pool>
+    <pool id="1183">
+      <entry value="35" type="1" weight="50000" />
+      <entry value="40" type="1" weight="150000" />
+      <entry value="50" type="1" weight="350000" />
+      <entry value="65" type="1" weight="250000" />
+      <entry value="125" type="1" weight="200000" />
+    </pool>
+    <pool id="1184">
+      <entry value="5" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="35" type="1" weight="200000" />
+    </pool>
+    <pool id="1185">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1186">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1187">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="13" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1188">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1189">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1190">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1191">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="4" type="1" weight="250000" />
+      <entry value="5" type="1" weight="200000" />
+    </pool>
+    <pool id="1192">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1193">
+      <entry value="12" type="1" weight="50000" />
+      <entry value="14" type="1" weight="150000" />
+      <entry value="16" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1194">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="9" type="1" weight="200000" />
+    </pool>
+    <pool id="1195">
+      <entry value="35" type="1" weight="50000" />
+      <entry value="40" type="1" weight="150000" />
+      <entry value="50" type="1" weight="350000" />
+      <entry value="65" type="1" weight="250000" />
+      <entry value="125" type="1" weight="200000" />
+    </pool>
+    <pool id="1196">
+      <entry value="5" type="1" weight="50000" />
+      <entry value="8" type="1" weight="150000" />
+      <entry value="12" type="1" weight="350000" />
+      <entry value="18" type="1" weight="250000" />
+      <entry value="35" type="1" weight="200000" />
+    </pool>
+    <pool id="1197">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+    <pool id="1198">
+      <entry value="1" type="1" weight="50000" />
+      <entry value="2" type="1" weight="150000" />
+      <entry value="3" type="1" weight="350000" />
+      <entry value="5" type="1" weight="250000" />
+      <entry value="8" type="1" weight="200000" />
+    </pool>
+    <pool id="1199">
+      <entry value="3" type="1" weight="50000" />
+      <entry value="5" type="1" weight="150000" />
+      <entry value="8" type="1" weight="350000" />
+      <entry value="13" type="1" weight="250000" />
+      <entry value="20" type="1" weight="200000" />
+    </pool>
+    <pool id="1200">
+      <entry value="1" type="2" weight="50000" />
+      <entry value="2" type="2" weight="150000" />
+      <entry value="3" type="2" weight="350000" />
+      <entry value="4" type="2" weight="250000" />
+      <entry value="7" type="2" weight="200000" />
+    </pool>
+  </values>
+</stellar_rates>

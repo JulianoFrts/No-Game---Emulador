@@ -1,0 +1,1377 @@
+
+<Myth>
+	<Myth_main>
+		<Condition	Olv="100"	Prequest="3663"	/>
+	</Myth_main>
+	<Myth_Level>
+		<Myth_Exp	MLV="1"	ReqExp="47096512340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="2"	ReqExp="47418635540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="3"	ReqExp="47740758740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="4"	ReqExp="48062881940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="5"	ReqExp="48385005140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="6"	ReqExp="48707128340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="7"	ReqExp="49029251540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="8"	ReqExp="49351374740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="9"	ReqExp="49673497940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="10"	ReqExp="49995621140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="11"	ReqExp="50317744340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="12"	ReqExp="50639867540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="13"	ReqExp="50961990740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="14"	ReqExp="51284113940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="15"	ReqExp="51606237140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="16"	ReqExp="51928360340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="17"	ReqExp="52250483540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="18"	ReqExp="52572606740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="19"	ReqExp="52894729940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="20"	ReqExp="53216853140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="21"	ReqExp="53538976340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="22"	ReqExp="53861099540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="23"	ReqExp="54183222740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="24"	ReqExp="54505345940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="25"	ReqExp="54827469140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="26"	ReqExp="55149592340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="27"	ReqExp="55471715540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="28"	ReqExp="55793838740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="29"	ReqExp="56115961940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="30"	ReqExp="56438085140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="31"	ReqExp="56760208340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="32"	ReqExp="57082331540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="33"	ReqExp="57404454740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="34"	ReqExp="57726577940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="35"	ReqExp="58048701140"	Myth_point="3"	/>
+		<Myth_Exp	MLV="36"	ReqExp="58370824340"	Myth_point="3"	/>
+		<Myth_Exp	MLV="37"	ReqExp="58692947540"	Myth_point="3"	/>
+		<Myth_Exp	MLV="38"	ReqExp="59015070740"	Myth_point="3"	/>
+		<Myth_Exp	MLV="39"	ReqExp="59337193940"	Myth_point="3"	/>
+		<Myth_Exp	MLV="40"	ReqExp="59659317140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="41"	ReqExp="59981440340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="42"	ReqExp="60303563540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="43"	ReqExp="60625686740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="44"	ReqExp="60947809940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="45"	ReqExp="61269933140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="46"	ReqExp="61592056340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="47"	ReqExp="61914179540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="48"	ReqExp="62236302740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="49"	ReqExp="62558425940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="50"	ReqExp="62880549140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="51"	ReqExp="63202672340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="52"	ReqExp="63524795540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="53"	ReqExp="63846918740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="54"	ReqExp="64169041940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="55"	ReqExp="64491165140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="56"	ReqExp="64813288340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="57"	ReqExp="65135411540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="58"	ReqExp="65457534740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="59"	ReqExp="65779657940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="60"	ReqExp="66101781140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="61"	ReqExp="66423904340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="62"	ReqExp="66746027540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="63"	ReqExp="67068150740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="64"	ReqExp="67390273940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="65"	ReqExp="67712397140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="66"	ReqExp="68034520340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="67"	ReqExp="68356643540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="68"	ReqExp="68678766740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="69"	ReqExp="69000889940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="70"	ReqExp="69323013140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="71"	ReqExp="69645136340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="72"	ReqExp="69967259540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="73"	ReqExp="70289382740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="74"	ReqExp="70611505940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="75"	ReqExp="70933629140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="76"	ReqExp="71255752340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="77"	ReqExp="71577875540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="78"	ReqExp="71899998740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="79"	ReqExp="72222121940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="80"	ReqExp="72544245140"	Myth_point="4"	/>
+		<Myth_Exp	MLV="81"	ReqExp="72866368340"	Myth_point="4"	/>
+		<Myth_Exp	MLV="82"	ReqExp="73188491540"	Myth_point="4"	/>
+		<Myth_Exp	MLV="83"	ReqExp="73510614740"	Myth_point="4"	/>
+		<Myth_Exp	MLV="84"	ReqExp="73832737940"	Myth_point="4"	/>
+		<Myth_Exp	MLV="85"	ReqExp="74206739680"	Myth_point="5"	/>
+		<Myth_Exp	MLV="86"	ReqExp="76354260980"	Myth_point="5"	/>
+		<Myth_Exp	MLV="87"	ReqExp="78554388220"	Myth_point="5"	/>
+		<Myth_Exp	MLV="88"	ReqExp="80807787310"	Myth_point="5"	/>
+		<Myth_Exp	MLV="89"	ReqExp="83115124140"	Myth_point="5"	/>
+		<Myth_Exp	MLV="90"	ReqExp="85477064620"	Myth_point="5"	/>
+		<Myth_Exp	MLV="91"	ReqExp="87894274640"	Myth_point="5"	/>
+		<Myth_Exp	MLV="92"	ReqExp="90367420090"	Myth_point="5"	/>
+		<Myth_Exp	MLV="93"	ReqExp="92897166880"	Myth_point="5"	/>
+		<Myth_Exp	MLV="94"	ReqExp="95484180910"	Myth_point="5"	/>
+		<Myth_Exp	MLV="95"	ReqExp="98129128060"	Myth_point="5"	/>
+		<Myth_Exp	MLV="96"	ReqExp="100832674250"	Myth_point="5"	/>
+		<Myth_Exp	MLV="97"	ReqExp="103595485370"	Myth_point="5"	/>
+		<Myth_Exp	MLV="98"	ReqExp="106418227310"	Myth_point="5"	/>
+		<Myth_Exp	MLV="99"	ReqExp="109301565980"	Myth_point="5"	/>
+		<Myth_Exp	MLV="100"	ReqExp="1"	Myth_point="0"	/>
+	</Myth_Level>
+	<Max_info>
+		<info	MaxMLV="100"	MaxPoint="1000"	/>
+	</Max_info>
+	<Reset>
+		<Reset_condition	Lv="95"	/>
+	</Reset>
+	<Repeat>
+		<Repeat_Bonus	Repeat_condition="5"	Bonus_Pt="20"	/>
+	</Repeat>
+	<RepeatPenalty>
+		<Penaltyinfo	AddMxp="10"	Limit="500"	/>
+	</RepeatPenalty>
+	<Restore>
+		<RestoreItem	itemidx="33557993"	/>
+	</Restore>
+	<Myth_Mastery>
+		<SlotPage	Mastery_idx="0"	>
+			<SlotInfo	Slot_idx="1"	Slot_type="0"	Lock_group="0"	Pre_Slot="0"	Pre_Slot2="0"	Cost_Point="3"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="2"	Slot_type="6"	Lock_group="0"	Pre_Slot="0"	Pre_Slot2="0"	Cost_Point="3"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="3"	Slot_type="3"	Lock_group="0"	Pre_Slot="0"	Pre_Slot2="0"	Cost_Point="3"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="4"	Slot_type="0"	Lock_group="0"	Pre_Slot="1"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="5"	Slot_type="0"	Lock_group="0"	Pre_Slot="1"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="6"	Slot_type="6"	Lock_group="0"	Pre_Slot="2"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="7"	Slot_type="6"	Lock_group="0"	Pre_Slot="2"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="8"	Slot_type="3"	Lock_group="0"	Pre_Slot="3"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="9"	Slot_type="3"	Lock_group="0"	Pre_Slot="3"	Pre_Slot2="0"	Cost_Point="5"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="10"	Slot_type="1"	Lock_group="0"	Pre_Slot="11"	Pre_Slot2="0"	Cost_Point="10"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="11"	Slot_type="9"	Lock_group="0"	Pre_Slot="4"	Pre_Slot2="5"	Cost_Point="7"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="12"	Slot_type="7"	Lock_group="0"	Pre_Slot="13"	Pre_Slot2="0"	Cost_Point="10"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="13"	Slot_type="9"	Lock_group="0"	Pre_Slot="6"	Pre_Slot2="7"	Cost_Point="7"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="14"	Slot_type="7"	Lock_group="0"	Pre_Slot="13"	Pre_Slot2="0"	Cost_Point="10"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="15"	Slot_type="9"	Lock_group="0"	Pre_Slot="8"	Pre_Slot2="9"	Cost_Point="7"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="16"	Slot_type="4"	Lock_group="0"	Pre_Slot="15"	Pre_Slot2="0"	Cost_Point="10"	Restore_cost="22"	/>
+			<SlotInfo	Slot_idx="17"	Slot_type="0"	Lock_group="1"	Pre_Slot="11"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="18"	Slot_type="0"	Lock_group="1"	Pre_Slot="11"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="19"	Slot_type="6"	Lock_group="1"	Pre_Slot="12"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="20"	Slot_type="6"	Lock_group="1"	Pre_Slot="13"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="21"	Slot_type="6"	Lock_group="1"	Pre_Slot="13"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="22"	Slot_type="6"	Lock_group="1"	Pre_Slot="14"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="23"	Slot_type="3"	Lock_group="1"	Pre_Slot="15"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="24"	Slot_type="3"	Lock_group="1"	Pre_Slot="15"	Pre_Slot2="0"	Cost_Point="7"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="25"	Slot_type="1"	Lock_group="1"	Pre_Slot="26"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="26"	Slot_type="9"	Lock_group="1"	Pre_Slot="17"	Pre_Slot2="18"	Cost_Point="10"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="27"	Slot_type="7"	Lock_group="1"	Pre_Slot="28"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="28"	Slot_type="9"	Lock_group="1"	Pre_Slot="20"	Pre_Slot2="21"	Cost_Point="10"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="29"	Slot_type="7"	Lock_group="1"	Pre_Slot="28"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="30"	Slot_type="9"	Lock_group="1"	Pre_Slot="23"	Pre_Slot2="24"	Cost_Point="10"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="31"	Slot_type="4"	Lock_group="1"	Pre_Slot="30"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="24"	/>
+			<SlotInfo	Slot_idx="32"	Slot_type="0"	Lock_group="2"	Pre_Slot="26"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="33"	Slot_type="0"	Lock_group="2"	Pre_Slot="26"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="34"	Slot_type="6"	Lock_group="2"	Pre_Slot="27"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="35"	Slot_type="6"	Lock_group="2"	Pre_Slot="28"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="36"	Slot_type="6"	Lock_group="2"	Pre_Slot="28"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="37"	Slot_type="6"	Lock_group="2"	Pre_Slot="29"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="38"	Slot_type="3"	Lock_group="2"	Pre_Slot="30"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="39"	Slot_type="3"	Lock_group="2"	Pre_Slot="30"	Pre_Slot2="0"	Cost_Point="9"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="40"	Slot_type="1"	Lock_group="2"	Pre_Slot="41"	Pre_Slot2="0"	Cost_Point="20"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="41"	Slot_type="9"	Lock_group="2"	Pre_Slot="32"	Pre_Slot2="33"	Cost_Point="13"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="42"	Slot_type="7"	Lock_group="2"	Pre_Slot="43"	Pre_Slot2="0"	Cost_Point="20"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="43"	Slot_type="9"	Lock_group="2"	Pre_Slot="35"	Pre_Slot2="36"	Cost_Point="13"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="44"	Slot_type="7"	Lock_group="2"	Pre_Slot="43"	Pre_Slot2="0"	Cost_Point="20"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="45"	Slot_type="9"	Lock_group="2"	Pre_Slot="38"	Pre_Slot2="39"	Cost_Point="13"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="46"	Slot_type="4"	Lock_group="2"	Pre_Slot="45"	Pre_Slot2="0"	Cost_Point="20"	Restore_cost="26"	/>
+			<SlotInfo	Slot_idx="47"	Slot_type="0"	Lock_group="3"	Pre_Slot="41"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="48"	Slot_type="0"	Lock_group="3"	Pre_Slot="41"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="49"	Slot_type="6"	Lock_group="3"	Pre_Slot="43"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="50"	Slot_type="6"	Lock_group="3"	Pre_Slot="43"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="51"	Slot_type="3"	Lock_group="3"	Pre_Slot="45"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="52"	Slot_type="3"	Lock_group="3"	Pre_Slot="45"	Pre_Slot2="0"	Cost_Point="11"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="53"	Slot_type="0"	Lock_group="3"	Pre_Slot="54"	Pre_Slot2="0"	Cost_Point="13"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="54"	Slot_type="9"	Lock_group="3"	Pre_Slot="47"	Pre_Slot2="48"	Cost_Point="16"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="55"	Slot_type="7"	Lock_group="3"	Pre_Slot="56"	Pre_Slot2="0"	Cost_Point="25"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="56"	Slot_type="9"	Lock_group="3"	Pre_Slot="49"	Pre_Slot2="50"	Cost_Point="16"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="57"	Slot_type="7"	Lock_group="3"	Pre_Slot="56"	Pre_Slot2="0"	Cost_Point="25"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="58"	Slot_type="9"	Lock_group="3"	Pre_Slot="51"	Pre_Slot2="52"	Cost_Point="16"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="59"	Slot_type="3"	Lock_group="3"	Pre_Slot="58"	Pre_Slot2="0"	Cost_Point="13"	Restore_cost="28"	/>
+			<SlotInfo	Slot_idx="60"	Slot_type="1"	Lock_group="4"	Pre_Slot="53"	Pre_Slot2="0"	Cost_Point="30"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="61"	Slot_type="0"	Lock_group="4"	Pre_Slot="54"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="62"	Slot_type="1"	Lock_group="4"	Pre_Slot="61"	Pre_Slot2="0"	Cost_Point="30"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="63"	Slot_type="6"	Lock_group="4"	Pre_Slot="56"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="64"	Slot_type="4"	Lock_group="4"	Pre_Slot="65"	Pre_Slot2="0"	Cost_Point="30"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="65"	Slot_type="3"	Lock_group="4"	Pre_Slot="58"	Pre_Slot2="0"	Cost_Point="15"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="66"	Slot_type="4"	Lock_group="4"	Pre_Slot="59"	Pre_Slot2="0"	Cost_Point="30"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="67"	Slot_type="1"	Lock_group="4"	Pre_Slot="61"	Pre_Slot2="0"	Cost_Point="35"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="68"	Slot_type="7"	Lock_group="4"	Pre_Slot="63"	Pre_Slot2="0"	Cost_Point="35"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="69"	Slot_type="4"	Lock_group="4"	Pre_Slot="65"	Pre_Slot2="0"	Cost_Point="35"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="70"	Slot_type="0"	Lock_group="4"	Pre_Slot="67"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="71"	Slot_type="0"	Lock_group="4"	Pre_Slot="67"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="72"	Slot_type="6"	Lock_group="4"	Pre_Slot="68"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="73"	Slot_type="6"	Lock_group="4"	Pre_Slot="68"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="74"	Slot_type="3"	Lock_group="4"	Pre_Slot="69"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="75"	Slot_type="3"	Lock_group="4"	Pre_Slot="69"	Pre_Slot2="0"	Cost_Point="18"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="76"	Slot_type="2"	Lock_group="4"	Pre_Slot="70"	Pre_Slot2="71"	Cost_Point="50"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="77"	Slot_type="8"	Lock_group="4"	Pre_Slot="72"	Pre_Slot2="73"	Cost_Point="50"	Restore_cost="30"	/>
+			<SlotInfo	Slot_idx="78"	Slot_type="5"	Lock_group="4"	Pre_Slot="74"	Pre_Slot2="75"	Cost_Point="50"	Restore_cost="30"	/>
+		</SlotPage>
+	</Myth_Mastery>
+	<Lock>
+		<SlotPage	Mastery_idx="0"	>
+			<LockInfo	Lock_group="0"	Open_score="0"	Bonus_score="0"	/>
+			<LockInfo	Lock_group="1"	Open_score="1150"	Bonus_score="20"	/>
+			<LockInfo	Lock_group="2"	Open_score="2750"	Bonus_score="40"	/>
+			<LockInfo	Lock_group="3"	Open_score="4550"	Bonus_score="60"	/>
+			<LockInfo	Lock_group="4"	Open_score="6450"	Bonus_score="80"	/>
+		</SlotPage>
+	</Lock>
+	<SlotLine>
+		<SlotPage	Mastery_idx="0"	>
+			<Condition	line_idx="1"	icon="D_icn_Myth_Dline01_tab01"	Act_Slot_idx="1"	/>
+			<Condition	line_idx="2"	icon="D_icn_Myth_Dline02_tab01"	Act_Slot_idx="1,4"	/>
+			<Condition	line_idx="3"	icon="D_icn_Myth_Dline03_tab01"	Act_Slot_idx="1,5"	/>
+			<Condition	line_idx="4"	icon="D_icn_Myth_Dline04_tab01"	Act_Slot_idx="4,11"	/>
+			<Condition	line_idx="5"	icon="D_icn_Myth_Dline05_tab01"	Act_Slot_idx="5,11"	/>
+			<Condition	line_idx="6"	icon="D_icn_Myth_Dline06_tab01"	Act_Slot_idx="10,11"	/>
+			<Condition	line_idx="7"	icon="D_icn_Myth_Dline07_tab01"	Act_Slot_idx="11,17"	/>
+			<Condition	line_idx="8"	icon="D_icn_Myth_Dline08_tab01"	Act_Slot_idx="11,18"	/>
+			<Condition	line_idx="9"	icon="D_icn_Myth_Dline09_tab01"	Act_Slot_idx="17,26"	/>
+			<Condition	line_idx="10"	icon="D_icn_Myth_Dline10_tab01"	Act_Slot_idx="18,26"	/>
+			<Condition	line_idx="11"	icon="D_icn_Myth_Dline11_tab01"	Act_Slot_idx="25,26"	/>
+			<Condition	line_idx="12"	icon="D_icn_Myth_Dline12_tab01"	Act_Slot_idx="26,32"	/>
+			<Condition	line_idx="13"	icon="D_icn_Myth_Dline13_tab01"	Act_Slot_idx="26,33"	/>
+			<Condition	line_idx="14"	icon="D_icn_Myth_Dline14_tab01"	Act_Slot_idx="32,41"	/>
+			<Condition	line_idx="15"	icon="D_icn_Myth_Dline15_tab01"	Act_Slot_idx="33,41"	/>
+			<Condition	line_idx="16"	icon="D_icn_Myth_Dline16_tab01"	Act_Slot_idx="40,41"	/>
+			<Condition	line_idx="17"	icon="D_icn_Myth_Dline17_tab01"	Act_Slot_idx="41,47"	/>
+			<Condition	line_idx="18"	icon="D_icn_Myth_Dline18_tab01"	Act_Slot_idx="41,48"	/>
+			<Condition	line_idx="19"	icon="D_icn_Myth_Dline19_tab01"	Act_Slot_idx="47,54"	/>
+			<Condition	line_idx="20"	icon="D_icn_Myth_Dline20_tab01"	Act_Slot_idx="48,54"	/>
+			<Condition	line_idx="21"	icon="D_icn_Myth_Dline21_tab01"	Act_Slot_idx="53,54"	/>
+			<Condition	line_idx="22"	icon="D_icn_Myth_Dline22_tab01"	Act_Slot_idx="53,60"	/>
+			<Condition	line_idx="23"	icon="D_icn_Myth_Dline23_tab01"	Act_Slot_idx="54,61"	/>
+			<Condition	line_idx="24"	icon="D_icn_Myth_Dline24_tab01"	Act_Slot_idx="61,62"	/>
+			<Condition	line_idx="25"	icon="D_icn_Myth_Dline25_tab01"	Act_Slot_idx="61,67"	/>
+			<Condition	line_idx="26"	icon="D_icn_Myth_Dline26_tab01"	Act_Slot_idx="67,70"	/>
+			<Condition	line_idx="27"	icon="D_icn_Myth_Dline27_tab01"	Act_Slot_idx="67,71"	/>
+			<Condition	line_idx="28"	icon="D_icn_Myth_Dline28_tab01"	Act_Slot_idx="70,76"	/>
+			<Condition	line_idx="29"	icon="D_icn_Myth_Dline29_tab01"	Act_Slot_idx="71,76"	/>
+			<Condition	line_idx="30"	icon="D_icn_Myth_Mline01_tab01"	Act_Slot_idx="2"	/>
+			<Condition	line_idx="31"	icon="D_icn_Myth_Mline02_tab01"	Act_Slot_idx="2,6"	/>
+			<Condition	line_idx="32"	icon="D_icn_Myth_Mline03_tab01"	Act_Slot_idx="2,7"	/>
+			<Condition	line_idx="33"	icon="D_icn_Myth_Mline04_tab01"	Act_Slot_idx="6,13"	/>
+			<Condition	line_idx="34"	icon="D_icn_Myth_Mline05_tab01"	Act_Slot_idx="7,13"	/>
+			<Condition	line_idx="35"	icon="D_icn_Myth_Mline06_tab01"	Act_Slot_idx="12,13"	/>
+			<Condition	line_idx="36"	icon="D_icn_Myth_Mline07_tab01"	Act_Slot_idx="13,14"	/>
+			<Condition	line_idx="37"	icon="D_icn_Myth_Mline08_tab01"	Act_Slot_idx="12,19"	/>
+			<Condition	line_idx="38"	icon="D_icn_Myth_Mline09_tab01"	Act_Slot_idx="13,20"	/>
+			<Condition	line_idx="39"	icon="D_icn_Myth_Mline10_tab01"	Act_Slot_idx="13,21"	/>
+			<Condition	line_idx="40"	icon="D_icn_Myth_Mline11_tab01"	Act_Slot_idx="14,22"	/>
+			<Condition	line_idx="41"	icon="D_icn_Myth_Mline12_tab01"	Act_Slot_idx="20,28"	/>
+			<Condition	line_idx="42"	icon="D_icn_Myth_Mline13_tab01"	Act_Slot_idx="21,28"	/>
+			<Condition	line_idx="43"	icon="D_icn_Myth_Mline14_tab01"	Act_Slot_idx="27,28"	/>
+			<Condition	line_idx="44"	icon="D_icn_Myth_Mline15_tab01"	Act_Slot_idx="28,29"	/>
+			<Condition	line_idx="45"	icon="D_icn_Myth_Mline16_tab01"	Act_Slot_idx="27,34"	/>
+			<Condition	line_idx="46"	icon="D_icn_Myth_Mline17_tab01"	Act_Slot_idx="28,35"	/>
+			<Condition	line_idx="47"	icon="D_icn_Myth_Mline18_tab01"	Act_Slot_idx="28,37"	/>
+			<Condition	line_idx="48"	icon="D_icn_Myth_Mline19_tab01"	Act_Slot_idx="29,38"	/>
+			<Condition	line_idx="49"	icon="D_icn_Myth_Mline20_tab01"	Act_Slot_idx="35,43"	/>
+			<Condition	line_idx="50"	icon="D_icn_Myth_Mline21_tab01"	Act_Slot_idx="36,43"	/>
+			<Condition	line_idx="51"	icon="D_icn_Myth_Mline22_tab01"	Act_Slot_idx="42,43"	/>
+			<Condition	line_idx="52"	icon="D_icn_Myth_Mline23_tab01"	Act_Slot_idx="43,44"	/>
+			<Condition	line_idx="53"	icon="D_icn_Myth_Mline24_tab01"	Act_Slot_idx="43,49"	/>
+			<Condition	line_idx="54"	icon="D_icn_Myth_Mline25_tab01"	Act_Slot_idx="43,50"	/>
+			<Condition	line_idx="55"	icon="D_icn_Myth_Mline26_tab01"	Act_Slot_idx="49,56"	/>
+			<Condition	line_idx="56"	icon="D_icn_Myth_Mline27_tab01"	Act_Slot_idx="50,56"	/>
+			<Condition	line_idx="57"	icon="D_icn_Myth_Mline28_tab01"	Act_Slot_idx="55,56"	/>
+			<Condition	line_idx="58"	icon="D_icn_Myth_Mline29_tab01"	Act_Slot_idx="56,57"	/>
+			<Condition	line_idx="59"	icon="D_icn_Myth_Mline30_tab01"	Act_Slot_idx="56,63"	/>
+			<Condition	line_idx="60"	icon="D_icn_Myth_Mline31_tab01"	Act_Slot_idx="63,68"	/>
+			<Condition	line_idx="61"	icon="D_icn_Myth_Mline32_tab01"	Act_Slot_idx="68,72"	/>
+			<Condition	line_idx="62"	icon="D_icn_Myth_Mline33_tab01"	Act_Slot_idx="68,73"	/>
+			<Condition	line_idx="63"	icon="D_icn_Myth_Mline34_tab01"	Act_Slot_idx="72,77"	/>
+			<Condition	line_idx="64"	icon="D_icn_Myth_Mline35_tab01"	Act_Slot_idx="73,77"	/>
+			<Condition	line_idx="65"	icon="D_icn_Myth_Aline01_tab01"	Act_Slot_idx="3"	/>
+			<Condition	line_idx="66"	icon="D_icn_Myth_Aline02_tab01"	Act_Slot_idx="3,8"	/>
+			<Condition	line_idx="67"	icon="D_icn_Myth_Aline03_tab01"	Act_Slot_idx="3,9"	/>
+			<Condition	line_idx="68"	icon="D_icn_Myth_Aline04_tab01"	Act_Slot_idx="8,15"	/>
+			<Condition	line_idx="69"	icon="D_icn_Myth_Aline05_tab01"	Act_Slot_idx="9,15"	/>
+			<Condition	line_idx="70"	icon="D_icn_Myth_Aline06_tab01"	Act_Slot_idx="15,16"	/>
+			<Condition	line_idx="71"	icon="D_icn_Myth_Aline07_tab01"	Act_Slot_idx="15,23"	/>
+			<Condition	line_idx="72"	icon="D_icn_Myth_Aline08_tab01"	Act_Slot_idx="15,24"	/>
+			<Condition	line_idx="73"	icon="D_icn_Myth_Aline09_tab01"	Act_Slot_idx="23,30"	/>
+			<Condition	line_idx="74"	icon="D_icn_Myth_Aline10_tab01"	Act_Slot_idx="24,30"	/>
+			<Condition	line_idx="75"	icon="D_icn_Myth_Aline11_tab01"	Act_Slot_idx="30,31"	/>
+			<Condition	line_idx="76"	icon="D_icn_Myth_Aline12_tab01"	Act_Slot_idx="30,38"	/>
+			<Condition	line_idx="77"	icon="D_icn_Myth_Aline13_tab01"	Act_Slot_idx="30,39"	/>
+			<Condition	line_idx="78"	icon="D_icn_Myth_Aline14_tab01"	Act_Slot_idx="38,45"	/>
+			<Condition	line_idx="79"	icon="D_icn_Myth_Aline15_tab01"	Act_Slot_idx="39,45"	/>
+			<Condition	line_idx="80"	icon="D_icn_Myth_Aline16_tab01"	Act_Slot_idx="45,46"	/>
+			<Condition	line_idx="81"	icon="D_icn_Myth_Aline17_tab01"	Act_Slot_idx="45,51"	/>
+			<Condition	line_idx="82"	icon="D_icn_Myth_Aline18_tab01"	Act_Slot_idx="45,52"	/>
+			<Condition	line_idx="83"	icon="D_icn_Myth_Aline19_tab01"	Act_Slot_idx="51,58"	/>
+			<Condition	line_idx="84"	icon="D_icn_Myth_Aline20_tab01"	Act_Slot_idx="52,58"	/>
+			<Condition	line_idx="85"	icon="D_icn_Myth_Aline21_tab01"	Act_Slot_idx="58,59"	/>
+			<Condition	line_idx="86"	icon="D_icn_Myth_Aline22_tab01"	Act_Slot_idx="58,65"	/>
+			<Condition	line_idx="87"	icon="D_icn_Myth_Aline23_tab01"	Act_Slot_idx="59,66"	/>
+			<Condition	line_idx="88"	icon="D_icn_Myth_Aline24_tab01"	Act_Slot_idx="64,65"	/>
+			<Condition	line_idx="89"	icon="D_icn_Myth_Aline25_tab01"	Act_Slot_idx="65,69"	/>
+			<Condition	line_idx="90"	icon="D_icn_Myth_Aline26_tab01"	Act_Slot_idx="69,74"	/>
+			<Condition	line_idx="91"	icon="D_icn_Myth_Aline27_tab01"	Act_Slot_idx="69,75"	/>
+			<Condition	line_idx="92"	icon="D_icn_Myth_Aline28_tab01"	Act_Slot_idx="74,78"	/>
+			<Condition	line_idx="93"	icon="D_icn_Myth_Aline29_tab01"	Act_Slot_idx="75,78"	/>
+		</SlotPage>
+	</SlotLine>
+	<Grade>
+		<Gradeinfo	GradeID="1"	GradePoint="0"	ForceID="1"	Value="50"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn01"	S_Icon="J_icn_Myth_Grade_List_icn_01"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_01"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_01"	Font_Color="0xffFFAC31"	/>
+		<Gradeinfo	GradeID="2"	GradePoint="4000"	ForceID="5"	Value="30"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn02"	S_Icon="J_icn_Myth_Grade_List_icn_02"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_01"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_01"	Font_Color="0xffFFAC31"	/>
+		<Gradeinfo	GradeID="3"	GradePoint="7000"	ForceID="1"	Value="100"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn03"	S_Icon="J_icn_Myth_Grade_List_icn_03"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_01"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_01"	Font_Color="0xffFFAC31"	/>
+		<Gradeinfo	GradeID="4"	GradePoint="10000"	ForceID="74"	Value="30"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn04"	S_Icon="J_icn_Myth_Grade_List_icn_04"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_02"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_02"	Font_Color="0xff39FF9A"	/>
+		<Gradeinfo	GradeID="5"	GradePoint="13500"	ForceID="113"	Value="40"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn05"	S_Icon="J_icn_Myth_Grade_List_icn_05"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_02"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_02"	Font_Color="0xff39FF9A"	/>
+		<Gradeinfo	GradeID="6"	GradePoint="16500"	ForceID="8"	Value="6"	Value_type="2"	L_Icon="J_icn_Myth_grade_icn06"	S_Icon="J_icn_Myth_Grade_List_icn_06"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_02"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_02"	Font_Color="0xff39FF9A"	/>
+		<Gradeinfo	GradeID="7"	GradePoint="19300"	ForceID="114"	Value="4"	Value_type="2"	L_Icon="J_icn_Myth_grade_icn07"	S_Icon="J_icn_Myth_Grade_List_icn_07"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_03"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_03"	Font_Color="0xff44C8FF"	/>
+		<Gradeinfo	GradeID="8"	GradePoint="22200"	ForceID="113"	Value="80"	Value_type="1"	L_Icon="J_icn_Myth_grade_icn08"	S_Icon="J_icn_Myth_Grade_List_icn_08"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_03"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_03"	Font_Color="0xff44C8FF"	/>
+		<Gradeinfo	GradeID="9"	GradePoint="24500"	ForceID="8"	Value="12"	Value_type="2"	L_Icon="J_icn_Myth_grade_icn09"	S_Icon="J_icn_Myth_Grade_List_icn_09"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_03"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_03"	Font_Color="0xff44C8FF"	/>
+		<Gradeinfo	GradeID="10"	GradePoint="27500"	ForceID="114"	Value="8"	Value_type="2"	L_Icon="J_icn_Myth_grade_icn10"	S_Icon="J_icn_Myth_Grade_List_icn_10"	S_Icon_bg="H_icn_tri_Myth_Grade_List_bg_04"	S_Icon_select="I_icn_tri_Myth_Grade_List_select_04"	Font_Color="0xffF000FF"	/>
+	</Grade>
+	<Opt_Tier>
+		<Tier_no	Tier="1"	>
+			<Tier_Info	Lv="1"	Point="360"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="600"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="2"	>
+			<Tier_Info	Lv="1"	Point="240"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="360"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="600"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="3"	>
+			<Tier_Info	Lv="1"	Point="150"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="180"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="240"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="360"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="600"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="4"	>
+			<Tier_Info	Lv="1"	Point="120"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="150"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="180"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="195"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="210"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="225"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="240"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="300"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="360"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="600"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="11"	>
+			<Tier_Info	Lv="1"	Point="300"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="500"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="12"	>
+			<Tier_Info	Lv="1"	Point="200"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="300"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="500"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="13"	>
+			<Tier_Info	Lv="1"	Point="125"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="150"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="200"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="300"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="500"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="14"	>
+			<Tier_Info	Lv="1"	Point="100"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="125"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="150"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="163"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="175"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="188"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="200"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="250"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="300"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="500"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="21"	>
+			<Tier_Info	Lv="1"	Point="276"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="460"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="22"	>
+			<Tier_Info	Lv="1"	Point="184"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="276"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="460"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="23"	>
+			<Tier_Info	Lv="1"	Point="115"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="138"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="184"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="276"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="460"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="24"	>
+			<Tier_Info	Lv="1"	Point="92"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="115"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="138"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="150"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="161"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="173"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="184"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="230"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="276"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="460"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="31"	>
+			<Tier_Info	Lv="1"	Point="240"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="400"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="32"	>
+			<Tier_Info	Lv="1"	Point="160"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="240"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="400"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="33"	>
+			<Tier_Info	Lv="1"	Point="100"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="120"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="160"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="240"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="400"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="34"	>
+			<Tier_Info	Lv="1"	Point="80"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="100"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="120"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="130"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="140"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="150"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="160"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="200"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="240"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="400"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="41"	>
+			<Tier_Info	Lv="1"	Point="168"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="280"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="42"	>
+			<Tier_Info	Lv="1"	Point="112"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="168"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="280"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="43"	>
+			<Tier_Info	Lv="1"	Point="70"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="84"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="112"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="168"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="280"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="44"	>
+			<Tier_Info	Lv="1"	Point="56"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="70"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="84"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="91"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="98"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="105"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="112"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="140"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="168"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="280"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="51"	>
+			<Tier_Info	Lv="1"	Point="144"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="240"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="52"	>
+			<Tier_Info	Lv="1"	Point="96"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="144"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="240"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="53"	>
+			<Tier_Info	Lv="1"	Point="60"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="72"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="96"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="144"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="240"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="54"	>
+			<Tier_Info	Lv="1"	Point="48"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="60"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="72"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="78"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="84"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="90"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="96"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="120"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="144"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="240"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="61"	>
+			<Tier_Info	Lv="1"	Point="132"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="220"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="62"	>
+			<Tier_Info	Lv="1"	Point="88"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="132"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="220"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="63"	>
+			<Tier_Info	Lv="1"	Point="55"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="66"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="88"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="132"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="220"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="64"	>
+			<Tier_Info	Lv="1"	Point="44"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="55"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="66"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="72"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="77"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="83"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="88"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="110"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="132"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="220"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="71"	>
+			<Tier_Info	Lv="1"	Point="120"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="2"	Point="200"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="72"	>
+			<Tier_Info	Lv="1"	Point="80"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="2"	Point="120"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="3"	Point="200"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="73"	>
+			<Tier_Info	Lv="1"	Point="50"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="60"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="80"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="120"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="5"	Point="200"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+		<Tier_no	Tier="74"	>
+			<Tier_Info	Lv="1"	Point="40"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="2"	Point="50"	Color="0xffffffff"	Edge_icon1="J_icn_Normal_edge1"	Edge_icon2="J_icn_Fixed_edge1"	Edge_icon3="J_icn_high_edge1"	Edge_icon4="J_icn_Best_edge1"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge01"	/>
+			<Tier_Info	Lv="3"	Point="60"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="4"	Point="65"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="5"	Point="70"	Color="0xffFE007E"	Edge_icon1="J_icn_Normal_edge2"	Edge_icon2="J_icn_Fixed_edge2"	Edge_icon3="J_icn_high_edge2"	Edge_icon4="J_icn_Best_edge2"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge02"	/>
+			<Tier_Info	Lv="6"	Point="75"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="7"	Point="80"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="8"	Point="100"	Color="0xff0080FF"	Edge_icon1="J_icn_Normal_edge3"	Edge_icon2="J_icn_Fixed_edge3"	Edge_icon3="J_icn_high_edge3"	Edge_icon4="J_icn_Best_edge3"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge03"	/>
+			<Tier_Info	Lv="9"	Point="120"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+			<Tier_Info	Lv="10"	Point="200"	Color="0xff9d00fe"	Edge_icon1="J_icn_Normal_edge4"	Edge_icon2="J_icn_Fixed_edge4"	Edge_icon3="J_icn_high_edge4"	Edge_icon4="J_icn_Best_edge4"	Common_Edge="J_icn_Myth_Slotinfo_icn_edge04"	/>
+		</Tier_no>
+	</Opt_Tier>
+	<Get_Mxp>
+		<Mode	HardMode="0"	>
+			<DungeonInfo	DungeonID="4366"	/>
+			<DungeonInfo	DungeonID="4342"	/>
+			<DungeonInfo	DungeonID="4347"	/>
+			<DungeonInfo	DungeonID="4283"	/>
+			<DungeonInfo	DungeonID="4369"	/>
+			<DungeonInfo	DungeonID="4345"	/>
+			<DungeonInfo	DungeonID="4263"	/>
+			<DungeonInfo	DungeonID="4362"	/>
+			<DungeonInfo	DungeonID="4353"	/>
+			<DungeonInfo	DungeonID="4368"	/>
+			<DungeonInfo	DungeonID="4350"	/>
+			<DungeonInfo	DungeonID="4340"	/>
+			<DungeonInfo	DungeonID="4344"	/>
+			<DungeonInfo	DungeonID="4341"	/>
+			<DungeonInfo	DungeonID="4348"	/>
+			<DungeonInfo	DungeonID="4363"	/>
+			<DungeonInfo	DungeonID="4339"	/>
+			<DungeonInfo	DungeonID="4343"	/>
+			<DungeonInfo	DungeonID="4336"	/>
+			<DungeonInfo	DungeonID="4346"	/>
+			<DungeonInfo	DungeonID="4265"	/>
+			<DungeonInfo	DungeonID="4351"	/>
+			<DungeonInfo	DungeonID="4282"	/>
+			<DungeonInfo	DungeonID="4371"	/>
+			<DungeonInfo	DungeonID="4096"	/>
+			<DungeonInfo	DungeonID="4264"	/>
+			<DungeonInfo	DungeonID="4220"	/>
+			<DungeonInfo	DungeonID="4373"	/>
+			<DungeonInfo	DungeonID="4375"	/>
+			<DungeonInfo	DungeonID="4377"	/>
+			<DungeonInfo	DungeonID="4378"	/>
+			<DungeonInfo	DungeonID="4379"	/>
+			<DungeonInfo	DungeonID="4380"	/>
+			<DungeonInfo	DungeonID="4381"	/>
+			<DungeonInfo	DungeonID="4382"	/>
+			<DungeonInfo	DungeonID="4383"	/>
+			<DungeonInfo	DungeonID="4384"	/>
+			<DungeonInfo	DungeonID="4385"	/>
+		</Mode>
+		<Mode	HardMode="1"	>
+			<DungeonInfo	DungeonID="4263"	/>
+			<DungeonInfo	DungeonID="4220"	/>
+		</Mode>
+	</Get_Mxp>
+	<Value_info>
+		<SlotPage	Mastery_idx="0"	>
+			<Slot_idx	id="1"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="5"	Max_value="30"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+			</Slot_idx>
+			<Slot_idx	id="2"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="74"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="139"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="3"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="208"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="209"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="4"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="5"	Max_value="30"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+			</Slot_idx>
+			<Slot_idx	id="5"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="5"	Max_value="30"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+			</Slot_idx>
+			<Slot_idx	id="6"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="74"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="139"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="7"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="74"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="139"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="8"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="208"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="209"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="9"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="1"	Max_value="16"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="208"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="209"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="10"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+			</Slot_idx>
+			<Slot_idx	id="11"	>
+					<Force_value	ForceID="194"	Value_type="1"	Min_value="2"	Max_value="14"	/>
+					<Force_value	ForceID="156"	Value_type="1"	Min_value="2"	Max_value="14"	/>
+			</Slot_idx>
+			<Slot_idx	id="12"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="139"	Value_type="1"	Min_value="5"	Max_value="13"	/>
+					<Force_value	ForceID="74"	Value_type="1"	Min_value="5"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="13"	>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="14"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="139"	Value_type="1"	Min_value="5"	Max_value="13"	/>
+					<Force_value	ForceID="74"	Value_type="1"	Min_value="5"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="15"	>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="2"	Max_value="16"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="2"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="16"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="2"	Max_value="21"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="208"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="209"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="17"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+			</Slot_idx>
+			<Slot_idx	id="18"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+			</Slot_idx>
+			<Slot_idx	id="19"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="20"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="21"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="22"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="10"	Max_value="35"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="23"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="206"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="207"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="24"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="206"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+					<Force_value	ForceID="207"	Value_type="2"	Min_value="1"	Max_value="3"	/>
+			</Slot_idx>
+			<Slot_idx	id="25"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+			</Slot_idx>
+			<Slot_idx	id="26"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="10"	Max_value="100"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="10"	Max_value="100"	/>
+			</Slot_idx>
+			<Slot_idx	id="27"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="28"	>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="2"	Max_value="18"	/>
+			</Slot_idx>
+			<Slot_idx	id="29"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+					<Force_value	ForceID="127"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="30"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="10"	Max_value="100"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="10"	Max_value="100"	/>
+			</Slot_idx>
+			<Slot_idx	id="31"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="206"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+					<Force_value	ForceID="207"	Value_type="2"	Min_value="2"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="32"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="20"	Max_value="40"	/>
+			</Slot_idx>
+			<Slot_idx	id="33"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="2"	Max_value="3"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="20"	Max_value="40"	/>
+			</Slot_idx>
+			<Slot_idx	id="34"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="35"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="36"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="37"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+			</Slot_idx>
+			<Slot_idx	id="38"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="188"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+					<Force_value	ForceID="163"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+			</Slot_idx>
+			<Slot_idx	id="39"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="3"	Max_value="18"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="188"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+					<Force_value	ForceID="163"	Value_type="1"	Min_value="2"	Max_value="11"	/>
+			</Slot_idx>
+			<Slot_idx	id="40"	>
+					<Force_value	ForceID="211"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="210"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="229"	Value_type="2"	Min_value="3"	Max_value="4"	/>
+					<Force_value	ForceID="150"	Value_type="2"	Min_value="3"	Max_value="4"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="30"	Max_value="55"	/>
+			</Slot_idx>
+			<Slot_idx	id="41"	>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+			</Slot_idx>
+			<Slot_idx	id="42"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="43"	>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="5"	Max_value="100"	/>
+			</Slot_idx>
+			<Slot_idx	id="44"	>
+					<Force_value	ForceID="71"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="75"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="73"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="81"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="45"	>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="22"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="22"	/>
+			</Slot_idx>
+			<Slot_idx	id="46"	>
+					<Force_value	ForceID="212"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="213"	Value_type="1"	Min_value="4"	Max_value="24"	/>
+					<Force_value	ForceID="216"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="217"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="188"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="163"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="47"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+			</Slot_idx>
+			<Slot_idx	id="48"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+			</Slot_idx>
+			<Slot_idx	id="49"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="78"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="80"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+			</Slot_idx>
+			<Slot_idx	id="50"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="3"	Max_value="10"	/>
+					<Force_value	ForceID="78"	Value_type="1"	Min_value="2"	Max_value="9"	/>
+					<Force_value	ForceID="80"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+			</Slot_idx>
+			<Slot_idx	id="51"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="214"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="215"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+			</Slot_idx>
+			<Slot_idx	id="52"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="214"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="215"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+			</Slot_idx>
+			<Slot_idx	id="53"	>
+					<Force_value	ForceID="190"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="191"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="45"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+			</Slot_idx>
+			<Slot_idx	id="54"	>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="3"	Max_value="20"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="3"	Max_value="20"	/>
+			</Slot_idx>
+			<Slot_idx	id="55"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="14"	Max_value="94"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="14"	Max_value="94"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="35"	Max_value="60"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="78"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="80"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="56"	>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="4"	Max_value="30"	/>
+			</Slot_idx>
+			<Slot_idx	id="57"	>
+					<Force_value	ForceID="6"	Value_type="1"	Min_value="14"	Max_value="94"	/>
+					<Force_value	ForceID="7"	Value_type="1"	Min_value="14"	Max_value="94"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="35"	Max_value="60"	/>
+					<Force_value	ForceID="39"	Value_type="1"	Min_value="4"	Max_value="13"	/>
+					<Force_value	ForceID="78"	Value_type="1"	Min_value="3"	Max_value="12"	/>
+					<Force_value	ForceID="80"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="58"	>
+					<Force_value	ForceID="208"	Value_type="1"	Min_value="3"	Max_value="20"	/>
+					<Force_value	ForceID="209"	Value_type="1"	Min_value="3"	Max_value="20"	/>
+			</Slot_idx>
+			<Slot_idx	id="59"	>
+					<Force_value	ForceID="182"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="183"	Value_type="1"	Min_value="12"	Max_value="72"	/>
+					<Force_value	ForceID="202"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="203"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="4"	Max_value="11"	/>
+					<Force_value	ForceID="214"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+					<Force_value	ForceID="215"	Value_type="2"	Min_value="1"	Max_value="2"	/>
+			</Slot_idx>
+			<Slot_idx	id="60"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="65"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+			</Slot_idx>
+			<Slot_idx	id="61"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="62"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="65"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+			</Slot_idx>
+			<Slot_idx	id="63"	>
+					<Force_value	ForceID="36"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="79"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="8"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="64"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+			</Slot_idx>
+			<Slot_idx	id="65"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="66"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+			</Slot_idx>
+			<Slot_idx	id="67"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="65"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="12"	Max_value="21"	/>
+			</Slot_idx>
+			<Slot_idx	id="68"	>
+					<Force_value	ForceID="36"	Value_type="1"	Min_value="8"	Max_value="84"	/>
+					<Force_value	ForceID="79"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="65"	/>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="10"	Max_value="19"	/>
+					<Force_value	ForceID="8"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+			</Slot_idx>
+			<Slot_idx	id="69"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="25"	Max_value="40"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="7"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="7"	Max_value="16"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="2"	Max_value="6"	/>
+			</Slot_idx>
+			<Slot_idx	id="70"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="71"	>
+					<Force_value	ForceID="192"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="193"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="204"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="205"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="5"	Max_value="16"	/>
+			</Slot_idx>
+			<Slot_idx	id="72"	>
+					<Force_value	ForceID="36"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="79"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="8"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="73"	>
+					<Force_value	ForceID="36"	Value_type="1"	Min_value="4"	Max_value="64"	/>
+					<Force_value	ForceID="79"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="25"	Max_value="50"	/>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="7"	Max_value="14"	/>
+					<Force_value	ForceID="8"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="74"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="75"	>
+					<Force_value	ForceID="186"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="187"	Value_type="1"	Min_value="15"	Max_value="30"	/>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="5"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="5"	Max_value="12"	/>
+					<Force_value	ForceID="173"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+					<Force_value	ForceID="158"	Value_type="2"	Min_value="1"	Max_value="4"	/>
+			</Slot_idx>
+			<Slot_idx	id="76"	>
+					<Force_value	ForceID="194"	Value_type="1"	Min_value="5"	Max_value="30"	/>
+					<Force_value	ForceID="156"	Value_type="1"	Min_value="5"	Max_value="30"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="300"	/>
+					<Force_value	ForceID="155"	Value_type="1"	Min_value="15"	Max_value="100"	/>
+					<Force_value	ForceID="189"	Value_type="1"	Min_value="15"	Max_value="100"	/>
+					<Force_value	ForceID="157"	Value_type="1"	Min_value="10"	Max_value="60"	/>
+					<Force_value	ForceID="195"	Value_type="1"	Min_value="10"	Max_value="60"	/>
+			</Slot_idx>
+			<Slot_idx	id="77"	>
+					<Force_value	ForceID="132"	Value_type="2"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="1"	Value_type="1"	Min_value="40"	Max_value="300"	/>
+					<Force_value	ForceID="5"	Value_type="1"	Min_value="10"	Max_value="80"	/>
+					<Force_value	ForceID="113"	Value_type="1"	Min_value="10"	Max_value="70"	/>
+					<Force_value	ForceID="8"	Value_type="2"	Min_value="3"	Max_value="13"	/>
+			</Slot_idx>
+			<Slot_idx	id="78"	>
+					<Force_value	ForceID="198"	Value_type="2"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="199"	Value_type="2"	Min_value="1"	Max_value="8"	/>
+					<Force_value	ForceID="180"	Value_type="1"	Min_value="15"	Max_value="80"	/>
+					<Force_value	ForceID="181"	Value_type="1"	Min_value="15"	Max_value="80"	/>
+					<Force_value	ForceID="188"	Value_type="1"	Min_value="5"	Max_value="45"	/>
+					<Force_value	ForceID="163"	Value_type="1"	Min_value="5"	Max_value="45"	/>
+					<Force_value	ForceID="172"	Value_type="2"	Min_value="2"	Max_value="7"	/>
+					<Force_value	ForceID="153"	Value_type="2"	Min_value="2"	Max_value="7"	/>
+			</Slot_idx>
+		</Slotpage>
+	</Value_info>
+	<Stigma_main>
+		<Stigma_Cond	Open_Slot="78"	/>
+	</Stigma_main>
+	<Stigma>
+		<Stigma_info	Stigma_grade="0"	Open_value="1155"	Bonus_Point="0"	/>
+		<Stigma_info	Stigma_grade="1"	Open_value="74"	Bonus_Point="10"	/>
+		<Stigma_info	Stigma_grade="2"	Open_value="74"	Bonus_Point="15"	/>
+		<Stigma_info	Stigma_grade="3"	Open_value="74"	Bonus_Point="20"	/>
+		<Stigma_info	Stigma_grade="4"	Open_value="74"	Bonus_Point="25"	/>
+		<Stigma_info	Stigma_grade="5"	Open_value="93"	Bonus_Point="30"	/>
+		<Stigma_info	Stigma_grade="6"	Open_value="93"	Bonus_Point="35"	/>
+		<Stigma_info	Stigma_grade="7"	Open_value="93"	Bonus_Point="40"	/>
+		<Stigma_info	Stigma_grade="8"	Open_value="93"	Bonus_Point="45"	/>
+		<Stigma_info	Stigma_grade="9"	Open_value="93"	Bonus_Point="50"	/>
+		<Stigma_info	Stigma_grade="10"	Open_value="112"	Bonus_Point="55"	/>
+		<Stigma_info	Stigma_grade="11"	Open_value="112"	Bonus_Point="64"	/>
+		<Stigma_info	Stigma_grade="12"	Open_value="112"	Bonus_Point="73"	/>
+		<Stigma_info	Stigma_grade="13"	Open_value="112"	Bonus_Point="82"	/>
+		<Stigma_info	Stigma_grade="14"	Open_value="112"	Bonus_Point="91"	/>
+		<Stigma_info	Stigma_grade="15"	Open_value="130"	Bonus_Point="100"	/>
+		<Stigma_info	Stigma_grade="16"	Open_value="130"	Bonus_Point="109"	/>
+		<Stigma_info	Stigma_grade="17"	Open_value="130"	Bonus_Point="118"	/>
+		<Stigma_info	Stigma_grade="18"	Open_value="130"	Bonus_Point="127"	/>
+		<Stigma_info	Stigma_grade="19"	Open_value="130"	Bonus_Point="136"	/>
+		<Stigma_info	Stigma_grade="20"	Open_value="149"	Bonus_Point="145"	/>
+		<Stigma_info	Stigma_grade="21"	Open_value="149"	Bonus_Point="158"	/>
+		<Stigma_info	Stigma_grade="22"	Open_value="149"	Bonus_Point="171"	/>
+		<Stigma_info	Stigma_grade="23"	Open_value="149"	Bonus_Point="184"	/>
+		<Stigma_info	Stigma_grade="24"	Open_value="149"	Bonus_Point="197"	/>
+		<Stigma_info	Stigma_grade="25"	Open_value="167"	Bonus_Point="210"	/>
+		<Stigma_info	Stigma_grade="26"	Open_value="167"	Bonus_Point="223"	/>
+		<Stigma_info	Stigma_grade="27"	Open_value="167"	Bonus_Point="236"	/>
+		<Stigma_info	Stigma_grade="28"	Open_value="167"	Bonus_Point="249"	/>
+		<Stigma_info	Stigma_grade="29"	Open_value="167"	Bonus_Point="262"	/>
+		<Stigma_info	Stigma_grade="30"	Open_value="186"	Bonus_Point="275"	/>
+		<Stigma_info	Stigma_grade="31"	Open_value="186"	Bonus_Point="292"	/>
+		<Stigma_info	Stigma_grade="32"	Open_value="186"	Bonus_Point="309"	/>
+		<Stigma_info	Stigma_grade="33"	Open_value="186"	Bonus_Point="326"	/>
+		<Stigma_info	Stigma_grade="34"	Open_value="186"	Bonus_Point="343"	/>
+		<Stigma_info	Stigma_grade="35"	Open_value="205"	Bonus_Point="360"	/>
+		<Stigma_info	Stigma_grade="36"	Open_value="205"	Bonus_Point="377"	/>
+		<Stigma_info	Stigma_grade="37"	Open_value="205"	Bonus_Point="394"	/>
+		<Stigma_info	Stigma_grade="38"	Open_value="205"	Bonus_Point="411"	/>
+		<Stigma_info	Stigma_grade="39"	Open_value="205"	Bonus_Point="428"	/>
+		<Stigma_info	Stigma_grade="40"	Open_value="223"	Bonus_Point="445"	/>
+		<Stigma_info	Stigma_grade="41"	Open_value="223"	Bonus_Point="466"	/>
+		<Stigma_info	Stigma_grade="42"	Open_value="223"	Bonus_Point="487"	/>
+		<Stigma_info	Stigma_grade="43"	Open_value="223"	Bonus_Point="508"	/>
+		<Stigma_info	Stigma_grade="44"	Open_value="223"	Bonus_Point="529"	/>
+		<Stigma_info	Stigma_grade="45"	Open_value="242"	Bonus_Point="550"	/>
+		<Stigma_info	Stigma_grade="46"	Open_value="242"	Bonus_Point="571"	/>
+		<Stigma_info	Stigma_grade="47"	Open_value="242"	Bonus_Point="592"	/>
+		<Stigma_info	Stigma_grade="48"	Open_value="242"	Bonus_Point="613"	/>
+		<Stigma_info	Stigma_grade="49"	Open_value="242"	Bonus_Point="634"	/>
+		<Stigma_info	Stigma_grade="50"	Open_value="260"	Bonus_Point="655"	/>
+		<Stigma_info	Stigma_grade="51"	Open_value="260"	Bonus_Point="680"	/>
+		<Stigma_info	Stigma_grade="52"	Open_value="260"	Bonus_Point="705"	/>
+		<Stigma_info	Stigma_grade="53"	Open_value="260"	Bonus_Point="730"	/>
+		<Stigma_info	Stigma_grade="54"	Open_value="260"	Bonus_Point="755"	/>
+		<Stigma_info	Stigma_grade="55"	Open_value="279"	Bonus_Point="780"	/>
+		<Stigma_info	Stigma_grade="56"	Open_value="279"	Bonus_Point="805"	/>
+		<Stigma_info	Stigma_grade="57"	Open_value="279"	Bonus_Point="830"	/>
+		<Stigma_info	Stigma_grade="58"	Open_value="279"	Bonus_Point="855"	/>
+		<Stigma_info	Stigma_grade="59"	Open_value="279"	Bonus_Point="880"	/>
+		<Stigma_info	Stigma_grade="60"	Open_value="298"	Bonus_Point="905"	/>
+		<Stigma_info	Stigma_grade="61"	Open_value="298"	Bonus_Point="934"	/>
+		<Stigma_info	Stigma_grade="62"	Open_value="298"	Bonus_Point="963"	/>
+		<Stigma_info	Stigma_grade="63"	Open_value="298"	Bonus_Point="992"	/>
+		<Stigma_info	Stigma_grade="64"	Open_value="298"	Bonus_Point="1021"	/>
+		<Stigma_info	Stigma_grade="65"	Open_value="409"	Bonus_Point="1050"	/>
+		<Stigma_info	Stigma_grade="66"	Open_value="409"	Bonus_Point="1079"	/>
+		<Stigma_info	Stigma_grade="67"	Open_value="409"	Bonus_Point="1108"	/>
+		<Stigma_info	Stigma_grade="68"	Open_value="409"	Bonus_Point="1137"	/>
+		<Stigma_info	Stigma_grade="69"	Open_value="409"	Bonus_Point="1166"	/>
+		<Stigma_info	Stigma_grade="70"	Open_value="521"	Bonus_Point="1195"	/>
+		<Stigma_info	Stigma_grade="71"	Open_value="521"	Bonus_Point="1228"	/>
+		<Stigma_info	Stigma_grade="72"	Open_value="521"	Bonus_Point="1261"	/>
+		<Stigma_info	Stigma_grade="73"	Open_value="521"	Bonus_Point="1294"	/>
+		<Stigma_info	Stigma_grade="74"	Open_value="521"	Bonus_Point="1327"	/>
+		<Stigma_info	Stigma_grade="75"	Open_value="632"	Bonus_Point="1360"	/>
+		<Stigma_info	Stigma_grade="76"	Open_value="632"	Bonus_Point="1393"	/>
+		<Stigma_info	Stigma_grade="77"	Open_value="632"	Bonus_Point="1426"	/>
+		<Stigma_info	Stigma_grade="78"	Open_value="632"	Bonus_Point="1459"	/>
+		<Stigma_info	Stigma_grade="79"	Open_value="632"	Bonus_Point="1492"	/>
+		<Stigma_info	Stigma_grade="80"	Open_value="744"	Bonus_Point="1525"	/>
+		<Stigma_info	Stigma_grade="81"	Open_value="744"	Bonus_Point="1562"	/>
+		<Stigma_info	Stigma_grade="82"	Open_value="744"	Bonus_Point="1599"	/>
+		<Stigma_info	Stigma_grade="83"	Open_value="744"	Bonus_Point="1636"	/>
+		<Stigma_info	Stigma_grade="84"	Open_value="744"	Bonus_Point="1673"	/>
+		<Stigma_info	Stigma_grade="85"	Open_value="930"	Bonus_Point="1710"	/>
+		<Stigma_info	Stigma_grade="86"	Open_value="930"	Bonus_Point="1747"	/>
+		<Stigma_info	Stigma_grade="87"	Open_value="930"	Bonus_Point="1784"	/>
+		<Stigma_info	Stigma_grade="88"	Open_value="930"	Bonus_Point="1821"	/>
+		<Stigma_info	Stigma_grade="89"	Open_value="930"	Bonus_Point="1858"	/>
+		<Stigma_info	Stigma_grade="90"	Open_value="1116"	Bonus_Point="1895"	/>
+		<Stigma_info	Stigma_grade="91"	Open_value="1116"	Bonus_Point="1936"	/>
+		<Stigma_info	Stigma_grade="92"	Open_value="1116"	Bonus_Point="1977"	/>
+		<Stigma_info	Stigma_grade="93"	Open_value="1116"	Bonus_Point="2018"	/>
+		<Stigma_info	Stigma_grade="94"	Open_value="1116"	Bonus_Point="2059"	/>
+		<Stigma_info	Stigma_grade="95"	Open_value="1302"	Bonus_Point="2100"	/>
+		<Stigma_info	Stigma_grade="96"	Open_value="1302"	Bonus_Point="2141"	/>
+		<Stigma_info	Stigma_grade="97"	Open_value="1302"	Bonus_Point="2182"	/>
+		<Stigma_info	Stigma_grade="98"	Open_value="1302"	Bonus_Point="2223"	/>
+		<Stigma_info	Stigma_grade="99"	Open_value="1302"	Bonus_Point="2264"	/>
+		<Stigma_info	Stigma_grade="100"	Open_value="1562"	Bonus_Point="2305"	/>
+		<Stigma_info	Stigma_grade="101"	Open_value="1562"	Bonus_Point="2349"	/>
+		<Stigma_info	Stigma_grade="102"	Open_value="1562"	Bonus_Point="2393"	/>
+		<Stigma_info	Stigma_grade="103"	Open_value="1562"	Bonus_Point="2437"	/>
+		<Stigma_info	Stigma_grade="104"	Open_value="1562"	Bonus_Point="2481"	/>
+		<Stigma_info	Stigma_grade="105"	Open_value="1934"	Bonus_Point="2525"	/>
+		<Stigma_info	Stigma_grade="106"	Open_value="1934"	Bonus_Point="2572"	/>
+		<Stigma_info	Stigma_grade="107"	Open_value="1934"	Bonus_Point="2619"	/>
+		<Stigma_info	Stigma_grade="108"	Open_value="1934"	Bonus_Point="2666"	/>
+		<Stigma_info	Stigma_grade="109"	Open_value="1934"	Bonus_Point="2713"	/>
+		<Stigma_info	Stigma_grade="110"	Open_value="2306"	Bonus_Point="2760"	/>
+		<Stigma_info	Stigma_grade="111"	Open_value="2306"	Bonus_Point="2810"	/>
+		<Stigma_info	Stigma_grade="112"	Open_value="2306"	Bonus_Point="2860"	/>
+		<Stigma_info	Stigma_grade="113"	Open_value="2306"	Bonus_Point="2910"	/>
+		<Stigma_info	Stigma_grade="114"	Open_value="2306"	Bonus_Point="2960"	/>
+		<Stigma_info	Stigma_grade="115"	Open_value="2678"	Bonus_Point="3010"	/>
+		<Stigma_info	Stigma_grade="116"	Open_value="2678"	Bonus_Point="3063"	/>
+		<Stigma_info	Stigma_grade="117"	Open_value="2678"	Bonus_Point="3116"	/>
+		<Stigma_info	Stigma_grade="118"	Open_value="2678"	Bonus_Point="3169"	/>
+		<Stigma_info	Stigma_grade="119"	Open_value="2678"	Bonus_Point="3222"	/>
+		<Stigma_info	Stigma_grade="120"	Open_value="2976"	Bonus_Point="3275"	/>
+		<Stigma_info	Stigma_grade="121"	Open_value="2976"	Bonus_Point="3330"	/>
+		<Stigma_info	Stigma_grade="122"	Open_value="2976"	Bonus_Point="3385"	/>
+		<Stigma_info	Stigma_grade="123"	Open_value="2976"	Bonus_Point="3440"	/>
+		<Stigma_info	Stigma_grade="124"	Open_value="2976"	Bonus_Point="3495"	/>
+		<Stigma_info	Stigma_grade="125"	Open_value="3348"	Bonus_Point="3550"	/>
+		<Stigma_info	Stigma_grade="126"	Open_value="3348"	Bonus_Point="3606"	/>
+		<Stigma_info	Stigma_grade="127"	Open_value="3348"	Bonus_Point="3662"	/>
+		<Stigma_info	Stigma_grade="128"	Open_value="3348"	Bonus_Point="3718"	/>
+		<Stigma_info	Stigma_grade="129"	Open_value="3348"	Bonus_Point="3774"	/>
+		<Stigma_info	Stigma_grade="130"	Open_value="3422"	Bonus_Point="3830"	/>
+		<Stigma_info	Stigma_grade="131"	Open_value="3422"	Bonus_Point="3887"	/>
+		<Stigma_info	Stigma_grade="132"	Open_value="3422"	Bonus_Point="3944"	/>
+		<Stigma_info	Stigma_grade="133"	Open_value="3422"	Bonus_Point="4001"	/>
+		<Stigma_info	Stigma_grade="134"	Open_value="3422"	Bonus_Point="4058"	/>
+		<Stigma_info	Stigma_grade="135"	Open_value="3497"	Bonus_Point="4115"	/>
+		<Stigma_info	Stigma_grade="136"	Open_value="3497"	Bonus_Point="4173"	/>
+		<Stigma_info	Stigma_grade="137"	Open_value="3497"	Bonus_Point="4231"	/>
+		<Stigma_info	Stigma_grade="138"	Open_value="3497"	Bonus_Point="4289"	/>
+		<Stigma_info	Stigma_grade="139"	Open_value="3497"	Bonus_Point="4347"	/>
+		<Stigma_info	Stigma_grade="140"	Open_value="3571"	Bonus_Point="4405"	/>
+		<Stigma_info	Stigma_grade="141"	Open_value="3571"	Bonus_Point="4464"	/>
+		<Stigma_info	Stigma_grade="142"	Open_value="3571"	Bonus_Point="4523"	/>
+		<Stigma_info	Stigma_grade="143"	Open_value="3571"	Bonus_Point="4582"	/>
+		<Stigma_info	Stigma_grade="144"	Open_value="3571"	Bonus_Point="4641"	/>
+		<Stigma_info	Stigma_grade="145"	Open_value="3646"	Bonus_Point="4700"	/>
+		<Stigma_info	Stigma_grade="146"	Open_value="3646"	Bonus_Point="4760"	/>
+		<Stigma_info	Stigma_grade="147"	Open_value="3646"	Bonus_Point="4820"	/>
+		<Stigma_info	Stigma_grade="148"	Open_value="3646"	Bonus_Point="4880"	/>
+		<Stigma_info	Stigma_grade="149"	Open_value="3646"	Bonus_Point="4940"	/>
+		<Stigma_info	Stigma_grade="150"	Open_value="0"	Bonus_Point="5000"	/>
+	</Stigma>
+	<RepeatReward>
+		<RepeatReward_info	Kind="70368777739753"	Count="30"	/>
+	</RepeatReward>
+</Myth>

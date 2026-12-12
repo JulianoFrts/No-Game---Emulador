@@ -1,0 +1,14 @@
+<drops>
+    <item order="0" TerrainIdx="0" SpeciesIdx="906" ItemKind="758" ItemOpt="1260" DropRate="25" MaxDropCnt="0"/>
+    <item order="1" TerrainIdx="0" SpeciesIdx="906" ItemKind="758" ItemOpt="1263" DropRate="25" MaxDropCnt="0"/>
+    <item order="2" TerrainIdx="0" SpeciesIdx="906" ItemKind="758" ItemOpt="1266" DropRate="25" MaxDropCnt="0"/>
+    <item order="3" TerrainIdx="0" SpeciesIdx="916" ItemKind="590" ItemOpt="3441" DropRate="80" MaxDropCnt="0"/>
+    <item order="4" TerrainIdx="0" SpeciesIdx="917" ItemKind="515" ItemOpt="3443" DropRate="80" MaxDropCnt="0"/>
+    <item order="5" TerrainIdx="0" SpeciesIdx="910" ItemKind="758" ItemOpt="3447" DropRate="80" MaxDropCnt="0"/>
+    <item order="6" TerrainIdx="0" SpeciesIdx="912" ItemKind="443" ItemOpt="3447" DropRate="80" MaxDropCnt="0"/>
+    <item order="7" TerrainIdx="0" SpeciesIdx="908" ItemKind="758" ItemOpt="3511" DropRate="80" MaxDropCnt="0"/>
+    <item order="8" TerrainIdx="0" SpeciesIdx="908" ItemKind="758" ItemOpt="3512" DropRate="80" MaxDropCnt="0"/>
+    <item order="9" TerrainIdx="0" SpeciesIdx="911" ItemKind="590" ItemOpt="3448" DropRate="90" MaxDropCnt="0"/>
+    <item order="10" TerrainIdx="0" SpeciesIdx="911" ItemKind="599" ItemOpt="3448" DropRate="90" MaxDropCnt="0"/>
+    <item order="11" TerrainIdx="0" SpeciesIdx="916" ItemKind="590" ItemOpt="3535" DropRate="90" MaxDropCnt="0"/>
+</drops>

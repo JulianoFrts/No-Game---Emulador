@@ -1,0 +1,7 @@
+{"ts":1,"type":"dungeon_plan","dungeon":4104,"inst":0,"world":43,"owner":99,"tiles":"tiles/4104-0.bin","triggers":[{"trigger":11,"group":2},{"trigger":12,"group":3}],"actions":[],"gates":[4],"bosses":[21],"mobs":[],"parts":[],"quests":[]}
+{"ts":2,"type":"trigger_fired","dungeon":4104,"inst":0,"trigger":11,"group":2}
+{"ts":3,"type":"trigger_fired","dungeon":4104,"inst":0,"trigger":12,"group":3}
+{"ts":4,"type":"mob_kill","dungeon":4104,"inst":0,"mob":21,"species":1368,"boss":1}
+{"ts":5,"type":"gate_open","dungeon":4104,"inst":0,"mob":4,"cells":12}
+{"ts":6,"type":"gate_close","dungeon":4104,"inst":0,"mob":4,"cells":12}
+{"ts":7,"type":"dungeon_end","dungeon":4104,"inst":0,"result":1}

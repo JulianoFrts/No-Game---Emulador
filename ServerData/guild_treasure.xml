@@ -1,0 +1,149 @@
+<guild_treasure>
+    <grades>
+        <grade grade="1" required_exp="20000" gold_box_exp="10000" />
+        <grade grade="2" required_exp="21000" gold_box_exp="10000" />
+        <grade grade="3" required_exp="22000" gold_box_exp="10000" />
+        <grade grade="4" required_exp="24000" gold_box_exp="10000" />
+        <grade grade="5" required_exp="25000" gold_box_exp="10000" />
+        <grade grade="6" required_exp="27000" gold_box_exp="10000" />
+        <grade grade="7" required_exp="29000" gold_box_exp="10000" />
+        <grade grade="8" required_exp="32000" gold_box_exp="10000" />
+        <grade grade="9" required_exp="35000" gold_box_exp="10000" />
+        <grade grade="10" required_exp="39000" gold_box_exp="10000" />
+        <grade grade="11" required_exp="43000" gold_box_exp="10000" />
+        <grade grade="12" required_exp="48000" gold_box_exp="10000" />
+        <grade grade="13" required_exp="54000" gold_box_exp="10000" />
+        <grade grade="14" required_exp="62000" gold_box_exp="10000" />
+        <grade grade="15" required_exp="70000" gold_box_exp="10000" />
+        <grade grade="16" required_exp="80000" gold_box_exp="10000" />
+        <grade grade="17" required_exp="93000" gold_box_exp="10000" />
+        <grade grade="18" required_exp="108000" gold_box_exp="10000" />
+        <grade grade="19" required_exp="126000" gold_box_exp="10000" />
+        <grade grade="20" required_exp="148000" gold_box_exp="10000" />
+        <grade grade="21" required_exp="175000" gold_box_exp="10000" />
+        <grade grade="22" required_exp="208000" gold_box_exp="10000" />
+        <grade grade="23" required_exp="250000" gold_box_exp="10000" />
+        <grade grade="24" required_exp="301000" gold_box_exp="10000" />
+        <grade grade="25" required_exp="365000" gold_box_exp="10000" />
+        <grade grade="26" required_exp="446000" gold_box_exp="10000" />
+        <grade grade="27" required_exp="547000" gold_box_exp="10000" />
+        <grade grade="28" required_exp="677000" gold_box_exp="10000" />
+        <grade grade="29" required_exp="842000" gold_box_exp="10000" />
+        <grade grade="30" required_exp="10000000" gold_box_exp="10000" />
+    </grades>
+    <dungeons>
+        <dungeon id="245" reward_idx="1" gold_box_point="1" bp_use="2100" />
+        <dungeon id="293" reward_idx="2" gold_box_point="2" bp_use="2300" />
+        <dungeon id="294" reward_idx="3" gold_box_point="3" bp_use="2500" />
+        <dungeon id="4096" reward_idx="6" gold_box_point="6" bp_use="3500" />
+        <dungeon id="4097" reward_idx="5" gold_box_point="5" bp_use="3100" />
+        <dungeon id="4098" reward_idx="4" gold_box_point="4" bp_use="2900" />
+        <dungeon id="4099" reward_idx="5" gold_box_point="6" bp_use="3300" />
+        <dungeon id="4100" reward_idx="2" gold_box_point="2" bp_use="2200" />
+        <dungeon id="4101" reward_idx="3" gold_box_point="3" bp_use="2300" />
+        <dungeon id="4102" reward_idx="4" gold_box_point="4" bp_use="2400" />
+        <dungeon id="4103" reward_idx="2" gold_box_point="2" bp_use="2200" />
+        <dungeon id="4104" reward_idx="3" gold_box_point="3" bp_use="2300" />
+        <dungeon id="4105" reward_idx="4" gold_box_point="4" bp_use="2400" />
+        <dungeon id="4106" reward_idx="4" gold_box_point="4" bp_use="2800" />
+        <dungeon id="4107" reward_idx="2" gold_box_point="2" bp_use="2200" />
+        <dungeon id="4108" reward_idx="3" gold_box_point="3" bp_use="2300" />
+        <dungeon id="4109" reward_idx="4" gold_box_point="4" bp_use="2400" />
+        <dungeon id="4110" reward_idx="5" gold_box_point="5" bp_use="3200" />
+        <dungeon id="4111" reward_idx="1" gold_box_point="1" bp_use="1800" />
+        <dungeon id="4112" reward_idx="1" gold_box_point="1" bp_use="1950" />
+        <dungeon id="4113" reward_idx="2" gold_box_point="2" bp_use="2100" />
+        <dungeon id="4114" reward_idx="3" gold_box_point="3" bp_use="2250" />
+        <dungeon id="4115" reward_idx="4" gold_box_point="4" bp_use="2400" />
+        <dungeon id="4116" reward_idx="5" gold_box_point="5" bp_use="2700" />
+        <dungeon id="4117" reward_idx="9" gold_box_point="5" bp_use="1000" />
+        <dungeon id="4118" reward_idx="9" gold_box_point="5" bp_use="1000" />
+        <dungeon id="4119" reward_idx="9" gold_box_point="5" bp_use="1000" />
+        <dungeon id="4121" reward_idx="2" gold_box_point="2" bp_use="2200" />
+        <dungeon id="4122" reward_idx="3" gold_box_point="3" bp_use="2300" />
+        <dungeon id="4123" reward_idx="4" gold_box_point="4" bp_use="2400" />
+        <dungeon id="4124" reward_idx="9" gold_box_point="5" bp_use="1000" />
+        <dungeon id="4220" reward_idx="6" gold_box_point="7" bp_use="3600" />
+        <dungeon id="4248" reward_idx="3" gold_box_point="3" bp_use="2500" />
+        <dungeon id="4249" reward_idx="3" gold_box_point="3" bp_use="2550" />
+        <dungeon id="4250" reward_idx="4" gold_box_point="4" bp_use="2700" />
+        <dungeon id="4263" reward_idx="9" gold_box_point="11" bp_use="4600" />
+        <dungeon id="4264" reward_idx="7" gold_box_point="9" bp_use="4000" />
+        <dungeon id="4265" reward_idx="6" gold_box_point="8" bp_use="3600" />
+        <dungeon id="4277" reward_idx="6" gold_box_point="6" bp_use="3450" />
+        <dungeon id="4278" reward_idx="6" gold_box_point="6" bp_use="3450" />
+        <dungeon id="4279" reward_idx="6" gold_box_point="6" bp_use="3450" />
+        <dungeon id="4280" reward_idx="6" gold_box_point="6" bp_use="3450" />
+        <dungeon id="4282" reward_idx="6" gold_box_point="6" bp_use="3550" />
+        <dungeon id="4283" reward_idx="10" gold_box_point="12" bp_use="4800" />
+        <dungeon id="4336" reward_idx="7" gold_box_point="9" bp_use="4000" />
+        <dungeon id="4339" reward_idx="7" gold_box_point="9" bp_use="4000" />
+        <dungeon id="4340" reward_idx="8" gold_box_point="10" bp_use="4200" />
+        <dungeon id="4341" reward_idx="8" gold_box_point="10" bp_use="4400" />
+        <dungeon id="4342" reward_idx="12" gold_box_point="15" bp_use="5200" />
+        <dungeon id="4343" reward_idx="6" gold_box_point="7" bp_use="3800" />
+        <dungeon id="4346" reward_idx="6" gold_box_point="7" bp_use="3700" />
+        <dungeon id="4347" reward_idx="11" gold_box_point="14" bp_use="5000" />
+        <dungeon id="4348" reward_idx="6" gold_box_point="8" bp_use="3000" />
+        <dungeon id="4350" reward_idx="10" gold_box_point="11" bp_use="4700" />
+        <dungeon id="4351" reward_idx="6" gold_box_point="7" bp_use="3600" />
+        <dungeon id="4352" reward_idx="10" gold_box_point="12" bp_use="1500" />
+        <dungeon id="4353" reward_idx="10" gold_box_point="11" bp_use="4700" />
+        <dungeon id="4362" reward_idx="10" gold_box_point="11" bp_use="4700" />
+        <dungeon id="4363" reward_idx="6" gold_box_point="7" bp_use="3800" />
+        <dungeon id="4364" reward_idx="2" gold_box_point="2" bp_use="2200" />
+        <dungeon id="4365" reward_idx="3" gold_box_point="3" bp_use="2600" />
+        <dungeon id="4366" reward_idx="12" gold_box_point="16" bp_use="5400" />
+        <dungeon id="4368" reward_idx="10" gold_box_point="11" bp_use="4700" />
+        <dungeon id="4369" reward_idx="10" gold_box_point="12" bp_use="4800" />
+        <dungeon id="4370" reward_idx="1" gold_box_point="1" bp_use="2000" />
+        <dungeon id="4371" reward_idx="13" gold_box_point="17" bp_use="5600" />
+        <dungeon id="4373" reward_idx="11" gold_box_point="15" bp_use="5200" />
+        <dungeon id="4375" reward_idx="11" gold_box_point="15" bp_use="5200" />
+        <dungeon id="4376" reward_idx="5" gold_box_point="6" bp_use="3000" />
+        <dungeon id="4377" reward_idx="12" gold_box_point="16" bp_use="5400" />
+        <dungeon id="4384" reward_idx="14" gold_box_point="20" bp_use="6000" />
+        <dungeon id="4385" reward_idx="12" gold_box_point="16" bp_use="5400" />
+    </dungeons>
+    <upgrades>
+        <upgrade type="2" value="15" gold_box_point="1" bp_use="2000" />
+        <upgrade type="2" value="16" gold_box_point="2" bp_use="2300" />
+        <upgrade type="2" value="17" gold_box_point="3" bp_use="2600" />
+        <upgrade type="2" value="18" gold_box_point="5" bp_use="3000" />
+        <upgrade type="2" value="19" gold_box_point="8" bp_use="3600" />
+        <upgrade type="2" value="20" gold_box_point="15" bp_use="4500" />
+        <upgrade type="3" value="10" gold_box_point="1" bp_use="1800" />
+        <upgrade type="3" value="11" gold_box_point="2" bp_use="2000" />
+        <upgrade type="3" value="12" gold_box_point="3" bp_use="2200" />
+        <upgrade type="3" value="13" gold_box_point="4" bp_use="2400" />
+        <upgrade type="3" value="14" gold_box_point="5" bp_use="2600" />
+        <upgrade type="3" value="15" gold_box_point="7" bp_use="3000" />
+        <upgrade type="3" value="16" gold_box_point="9" bp_use="3400" />
+        <upgrade type="3" value="17" gold_box_point="11" bp_use="3800" />
+        <upgrade type="3" value="18" gold_box_point="14" bp_use="4200" />
+        <upgrade type="3" value="19" gold_box_point="17" bp_use="4700" />
+        <upgrade type="3" value="20" gold_box_point="20" bp_use="5200" />
+        <upgrade type="4" value="7" gold_box_point="2" bp_use="2000" />
+        <upgrade type="4" value="8" gold_box_point="3" bp_use="2200" />
+        <upgrade type="4" value="9" gold_box_point="4" bp_use="2500" />
+        <upgrade type="4" value="10" gold_box_point="5" bp_use="2800" />
+        <upgrade type="4" value="11" gold_box_point="7" bp_use="3200" />
+        <upgrade type="4" value="12" gold_box_point="9" bp_use="3600" />
+        <upgrade type="4" value="13" gold_box_point="12" bp_use="4200" />
+        <upgrade type="4" value="14" gold_box_point="15" bp_use="4800" />
+        <upgrade type="4" value="15" gold_box_point="20" bp_use="5500" />
+        <upgrade type="5" value="1500" gold_box_point="1" bp_use="1500" />
+        <upgrade type="5" value="2000" gold_box_point="1" bp_use="1700" />
+        <upgrade type="5" value="2500" gold_box_point="2" bp_use="1900" />
+        <upgrade type="5" value="3000" gold_box_point="2" bp_use="2100" />
+        <upgrade type="5" value="3500" gold_box_point="3" bp_use="2300" />
+        <upgrade type="5" value="4500" gold_box_point="4" bp_use="2600" />
+        <upgrade type="5" value="5500" gold_box_point="5" bp_use="2900" />
+        <upgrade type="5" value="6500" gold_box_point="6" bp_use="3200" />
+        <upgrade type="5" value="8000" gold_box_point="8" bp_use="3600" />
+        <upgrade type="5" value="9500" gold_box_point="10" bp_use="4000" />
+        <upgrade type="5" value="11500" gold_box_point="12" bp_use="4500" />
+        <upgrade type="5" value="13500" gold_box_point="15" bp_use="5000" />
+        <upgrade type="5" value="15500" gold_box_point="20" bp_use="5500" />
+    </upgrades>
+</guild_treasure>

@@ -1,0 +1,8 @@
+{
+  "profile": "cabalova-historical-provisional",
+  "source": "C:\\REA-Workspace\\archives\\cabalova-extract\\root\\DONOR_CABAL_FULL\\Data\\Stellar.scp",
+  "source_sha256": "5eb27827bfa018ac5242b828d5068762b1434eea7bf9a18bdf463520a7317775",
+  "client_xml_sha256": "d568b0b822708d5d0c71c4768a571ef5a557952701303d4d4ca6b2e3a6a3255c",
+  "output_sha256": "e9cc8e2939eda62567d2b0e256ca9f9c9747520c205004d2e8941c16900a4649",
+  "limitation": "Historical rates; static costs matched. Current Cabal BR RNG parity not established."
+}

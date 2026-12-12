@@ -1,0 +1,29 @@
+# Segredos e credenciais
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+*.md
+!README.md
+id_rsa*
+known_hosts
+docker/test/test-account.txt
+**/test-account*.txt
+
+# Capturas de rede, dumps e logs
+*.pcap
+*.pcapng
+*.dmp
+crashdumps/
+logs/
+docs/bingo-captura-*/
+compat/ep42/*.pcapng
+
+# Backups e temporarios
+*.bak
+scratch/
+__pycache__/
+*.pyc

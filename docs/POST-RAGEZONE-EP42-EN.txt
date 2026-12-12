@@ -1,0 +1,132 @@
+[CENTER][SIZE=6][B]CABAL Online — Episode 42 Emulator (BR x64 Client)[/B][/SIZE]
+[SIZE=4]Full server running on Linux · PostgreSQL · Custom GM Panel[/SIZE][/CENTER]
+
+Hello, RageZone!
+
+I'd like to share the progress of the project I've been working on: a [B]CABAL Online Episode 42[/B] emulator, compatible with the [B]Brazilian x64 client[/B]. The goal is to get as close as possible to the official game, with the current systems really working: official data, correct rules and everything saved to the database.
+
+Below is what is already [B]done and running[/B] on the test server.
+
+[HR][/HR]
+
+[SIZE=5][B]🖥️ Infrastructure[/B][/SIZE]
+[LIST]
+[*]Auth, Master, Chat, Auction and World servers running on [B]Linux[/B] (Docker).
+[*][B]5 channels[/B] running at the same time.
+[*][B]PostgreSQL[/B] database, with every change saved the moment it happens.
+[*]Compatible with the original [B]BR EP42 x64 client[/B].
+[*]Loads the client's own data: [B]598 dungeons[/B], 150 worlds, more than 50k monster spawns and more than 12k dungeon event triggers.
+[*]Test suite with almost 200 automated tests covering the systems.
+[/LIST]
+
+[SIZE=5][B]⚔️ Combat and Progression[/B][/SIZE]
+[LIST]
+[*]PvE combat with stats calculated like the official game (attack, defense, rates, criticals, penetration, amps, etc.).
+[*]Separate [B]PVE[/B] bonuses (against monsters only), as in the current game.
+[*]Party EXP with a bonus based on the number of members.
+[*]AXP and AP (Ability Points) with the 700 cap.
+[*][B]Overlord Mastery[/B]: levels up to 100, mastery tree and point distribution.
+[*][B]Merit[/B]: all insignias, masteries, medals and reset.
+[*][B]Nation[/B] (Capella / Procyon).
+[*][B]Honor Medal[/B]: open slots, roll options, seal and reset groups.
+[*][B]Collection[/B]: missions, item registration, rewards and stat bonuses by progress.
+[*]Buff potions, Resurrection Talisman, Stat Extraction, Holy Water and other consumables.
+[/LIST]
+
+[SIZE=5][B]🪽 Force Wing[/B][/SIZE]
+[LIST]
+[*]Grade up and level up.
+[*]Training by slots and pages, with presets.
+[*]Arrival skill, with the option to go back to the previous roll.
+[*]Wing Attack and Wing Protection.
+[*]Training reset and preset unlock through the in-game service.
+[/LIST]
+
+[SIZE=5][B]✨ Myth Domain (Myth Level)[/B][/SIZE]
+[LIST]
+[*]Official unlock through the quest, after Overlord 100.
+[*]MXP gained only in the dungeons that officially give MXP.
+[*]Learn, restore and unlock zones of the 78 slots.
+[*]Slot rolls with the [B]official rates[/B] for each slot.
+[*]Holy Power, Ranks (Seraphim → Metatron) and [B]Stigma[/B].
+[*]Rebirth, giving the Memory Fragments.
+[*]Amplifier with a limit by myth level.
+[/LIST]
+
+[SIZE=5][B]🔮 Runes (Soul Ability) — complete[/B][/SIZE]
+[LIST]
+[*][B]Essence Runes[/B]: learn, level up and remove. The bonuses go into the stats, including STR/INT/DEX and the EXP, Skill EXP, Party EXP and Alz bonuses.
+[*][B]Blended Runes[/B]: crafting at the NPC with the official recipes and success rate. The rune [B]triggers in combat[/B] with the official chance and applies its attack, target defense reduction and healing effects.
+[*][B]Karma Runes[/B]: unlocked at level 200, bought at Flasha's shop with the Exchange Ticket.
+[*]Karma Ticket Boxes (Green and Purple) working; the Green one drops from chests in level 190+ dungeons.
+[*][B]Slot extenders[/B] for all three tabs, with the official limits (60 / 30 / 48).
+[*]Runes dropping in dungeons and cubes, checked against the client data.
+[/LIST]
+
+[SIZE=5][B]🗡️ Mercenaries[/B][/SIZE]
+[LIST]
+[*]Mercenary collection: card registration, creation, grade promotion and level evolution.
+[*][B]Familiarity[/B]: gained over time, with grades and stat rewards.
+[*]Passive buffs and [B]active party buffs[/B].
+[*]The mercenary takes a party slot, like the official game.
+[*]Seal mercenaries into cards (sealing kit) and register the card back, keeping level and grade.
+[*]Cards and kits drop from Legendary Chests.
+[/LIST]
+
+[SIZE=5][B]🏰 Dungeons[/B][/SIZE]
+[LIST]
+[*]Dungeons with triggers, waves, breakable gates and bosses.
+[*]Party quests with the party item board.
+[*][B]Chaos Arena[/B] (including the renewed version) with the wave panel and Chaos Fragment counter.
+[*]Infinite Trial, Mad Locomotive, Forgotten Temple, Illusion Castle and many others.
+[*]Drop tables per dungeon and per chest (Treasure, Relic, Legacy and Legendary).
+[*]Batch item looting.
+[*]Daily entry counter.
+[*]Hard mode (Dungeon Boost).
+[/LIST]
+
+[SIZE=5][B]💰 Economy, Shops and Services[/B][/SIZE]
+[LIST]
+[*][B]Cash Shop[/B] paid with Gems, with the balance updated instantly.
+[*]Coupon Shop and [B]Gift Box[/B].
+[*][B]Premium Service[/B] and [B]Blessing Beads[/B], with all benefits (EXP, drop, Alz bomb, extra slots, etc.).
+[*][B]GPS[/B] (map teleport).
+[*][B]Warehouse[/B] with pages, Alz and password.
+[*][B]Auction House[/B] (Agent Shop).
+[*][B]Chloe's Request[/B] (Basic Craft): 386 recipes, friendship and extra slots.
+[*]NPC shops priced in items/tokens (e.g. Fragments, Tickets).
+[*]Mileage.
+[*]Mail.
+[/LIST]
+
+[SIZE=5][B]🛠️ GM Panel (Web Editor)[/B][/SIZE]
+A custom web panel to manage the server without touching the database by hand. Every change goes through a review step and is recorded in an audit log.
+[LIST]
+[*]Account and character creation (with each class template).
+[*]Inventory, Equipment and Warehouse: create, edit and move items, organize pages and see tooltips just like in the game.
+[*]Item creation wizard with options, upgrade, extreme and divine.
+[*][B]Progression sheet[/B]: level, Honor, Skill, Overlord, Merit, Force Wing, Anima Mastery, Myth Domain and Runes.
+[*]Bank: Alz, Gems, eCoin, Mileage and other currencies.
+[*]Skills with official names and icons.
+[*]Map position with a world view.
+[*]Premium benefits.
+[*]Cash Shop, events (templates and in-game events) and mail.
+[*]Protection: the panel does not allow saving while the character is online.
+[/LIST]
+
+[HR][/HR]
+
+[SIZE=5][B]🚧 In development[/B][/SIZE]
+[LIST]
+[*][B]Stellar Link[/B] and [B]Stellar Force[/B] (the base Link already works; the expansion is in progress).
+[*]Mercenary summoning in combat (in testing).
+[*]Wardrobe — final adjustments.
+[*]PvP (player vs player combat) and the PvP stats of each system.
+[*]In-game validation of all the systems above.
+[/LIST]
+
+[HR][/HR]
+
+The focus has always been accuracy: official client data, verified rules and no "made-up" systems. There's still a lot ahead, but the foundation is solid and most of the EP42 systems are already running.
+
+Suggestions, questions and feedback are welcome! I'll post updates here as the project moves forward. 🙂

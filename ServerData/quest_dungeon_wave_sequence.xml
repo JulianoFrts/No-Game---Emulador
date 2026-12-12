@@ -1,0 +1,4 @@
+<quest_dungeon_wave_sequence>
+    <imported_data source="regra-nossa-4372-ondas" />
+    <wave QDungeonIdx="4372" Markers="0,17,32,37,53,68,75,91,106,128,136" FinalMob="144" EntryWarp="727" />
+</quest_dungeon_wave_sequence>

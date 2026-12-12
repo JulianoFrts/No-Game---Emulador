@@ -1,0 +1,8 @@
+<drops>
+    <item order="0" TerrainIdx="0" SpeciesIdx="696" ItemKind="759" ItemOpt="3383" DropRate="100" MaxDropCnt="0"/>
+    <item order="1" TerrainIdx="0" SpeciesIdx="697" ItemKind="443" ItemOpt="3386" DropRate="80" MaxDropCnt="0"/>
+    <item order="2" TerrainIdx="0" SpeciesIdx="262" ItemKind="569" ItemOpt="3387" DropRate="100" MaxDropCnt="0"/>
+    <item order="3" TerrainIdx="0" SpeciesIdx="698" ItemKind="566" ItemOpt="3388" DropRate="80" MaxDropCnt="0"/>
+    <item order="4" TerrainIdx="0" SpeciesIdx="702" ItemKind="542" ItemOpt="3393" DropRate="80" MaxDropCnt="0"/>
+    <item order="5" TerrainIdx="0" SpeciesIdx="698" ItemKind="2834" ItemOpt="3478" DropRate="80" MaxDropCnt="0"/>
+</drops>

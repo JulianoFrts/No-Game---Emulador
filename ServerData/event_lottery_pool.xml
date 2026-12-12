@@ -1,0 +1,40 @@
+<event_lottery_pool>
+    <pool id="15730">
+        <item item_id="7597" item_option="7690" duration="0" option_pool="0" rate="1" />
+        <item item_id="1713" item_option="4210035" duration="0" option_pool="0" rate="1" />
+    </pool>
+    <pool id="15731">
+        <item item_id="70368778259361" item_option="1310720000000010" duration="0" option_pool="0" rate="1" />
+        <item item_id="1713" item_option="4210035" duration="0" option_pool="0" rate="1" />
+    </pool>
+    <pool id="15732">
+        <item item_id="70368777738550" item_option="32768003" duration="0" option_pool="0" rate="1" />
+        <item item_id="1713" item_option="4210035" duration="0" option_pool="0" rate="1" />
+    </pool>
+    <pool id="15733">
+        <item item_id="70368777738550" item_option="32768003" duration="0" option_pool="0" rate="1" />
+    </pool>
+    <pool id="15744">
+        <item item_id="33555756" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556069" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556070" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556071" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556072" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556073" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556120" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556526" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556616" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33557018" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33557599" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556077" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556078" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556079" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556080" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556081" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556121" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556527" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33556617" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33557017" item_option="0" duration="0" option_pool="0" rate="1" />
+        <item item_id="33557600" item_option="0" duration="0" option_pool="0" rate="1" />
+    </pool>
+</event_lottery_pool>

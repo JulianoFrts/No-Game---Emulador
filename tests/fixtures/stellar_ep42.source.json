@@ -1,0 +1,6 @@
+{
+  "source": "C:\\REA-Workspace\\reports\\cabal-ep42-network-20261028\\ep42-data-audit\\extracted\\stellar.enc.xml",
+  "sha256": "d568b0b822708d5d0c71c4768a571ef5a557952701303d4d4ca6b2e3a6a3255c",
+  "transformation": "none",
+  "scope": "Decoded static client data, no session/authentication data"
+}
