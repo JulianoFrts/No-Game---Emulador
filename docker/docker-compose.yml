@@ -1,0 +1,137 @@
+# Uso (a partir da pasta docker/):
+#   crie docker/.env com POSTGRES_PASSWORD e CABAL_DB_PASSWORD (nao vai para o git)
+#   docker compose build
+#   docker compose up -d
+#
+# Somente Docker Official Images: postgres, debian (base do Dockerfile) e nginx (gateway).
+#
+# Rede: todos os containers ficam na rede interna "cabal-internal", SEM acesso a internet. O unico container
+# numa rede com saida e o "gateway" (nginx), que publica as portas em 127.0.0.1 e repassa para dentro.
+# (O build das imagens baixa pacotes fora dessas redes, entao continua funcionando.)
+name: cabal-ep42
+
+services:
+  postgres:
+    image: ${POSTGRES_IMAGE:-postgres:19.0-alpine}
+    restart: unless-stopped
+    # O fuso do banco vem do postgresql.conf gravado no volume, nao de TZ: por isso as opcoes aqui.
+    # "timezone" tambem define a virada do dia/semana do tesouro da guilda (date_trunc).
+    # max_connections: cada WorldSvr mantem uma conexao aberta por sistema (cerca de 45). Com 6 canais o padrao (100) acaba e quem
+    # troca de canal entra sem Armario, Link Estelar, Mercenarios etc. ("state unavailable" no log).
+    command: ["postgres", "-c", "timezone=America/Sao_Paulo", "-c", "log_timezone=America/Sao_Paulo", "-c", "max_connections=500"]
+    environment:
+      TZ: America/Sao_Paulo
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no docker/.env}
+    volumes:
+      - pgdata:/var/lib/postgresql   # Postgres 18+: volume na pasta pai (nao em /data)
+    networks: [cabal-internal]
+    # O banco NAO publica porta no host: so os containers da rede interna chegam nele.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  db-init:
+    image: ${POSTGRES_IMAGE:-postgres:19.0-alpine}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      TZ: America/Sao_Paulo
+      PGHOST: postgres
+      PGPORT: 5432
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      CABAL_DB_USER: cabal
+      CABAL_DB_PASSWORD: ${CABAL_DB_PASSWORD:?defina CABAL_DB_PASSWORD no docker/.env}
+      CABAL_DB_SEED: ${CABAL_DB_SEED:-0}
+    volumes:
+      - ../SQL:/sql:ro
+      - ./init-db.sh:/init/init-db.sh:ro
+    entrypoint: ["bash", "-c", "sed 's/\\r$$//' /init/init-db.sh > /tmp/init-db.sh && exec bash /tmp/init-db.sh"]
+    networks: [cabal-internal]
+    restart: "no"
+
+  servers:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        DEBIAN_IMAGE: ${DEBIAN_IMAGE:-debian:bookworm-slim}
+    image: cabal-ep42-servers:local
+    restart: unless-stopped
+    sysctls:
+      # As portas dos servidores estao na faixa que o Linux sorteia para conexoes de saida (32768-60999). Sem a reserva, uma
+      # conexao com o banco pode pegar a porta de um canal antes dele ("Socket binding failed").
+      net.ipv4.ip_local_reserved_ports: "38101-38181"
+    depends_on:
+      db-init:
+        condition: service_completed_successfully
+    environment:
+      TZ: America/Sao_Paulo
+      CABAL_DB_HOST: postgres
+      CABAL_DB_PORT: 5432
+      CABAL_DB_USER: cabal
+      CABAL_DB_PASSWORD: ${CABAL_DB_PASSWORD}
+      # Endereco anunciado ao cliente. Fixo de proposito: servidor somente local, o .env nao pode troca-lo.
+      CABAL_PUBLIC_HOST: "127.0.0.1"
+      CABAL_START_WORLD: ${CABAL_START_WORLD:-auto}
+      CABAL_WORLD_COUNT: ${CABAL_WORLD_COUNT:-11}
+      # Canais 6..11: Missao de Guerra (um por faixa de nivel, so aparecem na lista no horario da guerra)
+      CABAL_WORLD_TYPES: ${CABAL_WORLD_TYPES:-0x0400 0x0000 0x0001 0x0004 0x80010 0x0010 0x0010 0x0010 0x0010 0x0010 0x0010}
+      CABAL_LOG_KEEP: ${CABAL_LOG_KEEP:-20}
+    volumes:
+      # Pasta Data do cliente oficial EP42 (nao vem no repositorio).
+      - ${CABAL_CLIENT_DATA_DIR:-./CabalClient/Data}:/opt/cabal/run/Data:ro
+      # Logs dos servidores em arquivo (servers-<data-hora>.log): pasta logs/ do projeto, ignorada pelo git. Sobrevivem a recriar o container.
+      - ${CABAL_HOST_LOG_DIR:-../logs}:/opt/cabal/run/logs
+    networks:
+      cabal-internal:
+        # Nomes de cada servico/canal na rede interna.
+        aliases: [auth, master, chat, auction, world, world2, world3, world4, world5, world6, world7, world8, world9, world10, world11]
+    # Portas do cliente (38101, 38121-38131, 38170, 38141) publicadas pelo gateway.
+
+  # Unico container com portas publicadas (todas so em 127.0.0.1). Repassa para dentro da rede interna.
+  gateway:
+    image: ${NGINX_IMAGE:-nginx:stable-alpine}
+    restart: unless-stopped
+    environment:
+      TZ: America/Sao_Paulo
+    depends_on:
+      postgres:
+        condition: service_healthy
+      servers:
+        condition: service_started
+    entrypoint: ["nginx", "-g", "daemon off;"]
+    volumes:
+      - ./gateway.conf:/etc/nginx/nginx.conf:ro
+    networks: [edge, cabal-internal]
+    ports:
+      - "127.0.0.1:38101:38101"                 # AuthSvr (cliente)
+      - "127.0.0.1:38121-38131:38121-38131"     # WorldSvr canais 1 a 11 (cliente; 6..11 = Missao de Guerra)
+      - "127.0.0.1:38170:38170"                 # ChatSvr (cliente)
+      - "127.0.0.1:38141:38141"                 # AuctionSvr (cliente)
+    user: "101:101"
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777,noexec,nosuid,nodev
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64m
+    cpus: 0.5
+    pids_limit: 20
+
+networks:
+  # Rede sem saida para a internet: banco, db-init, servidores e gateway.
+  cabal-internal:
+    internal: true
+  # Rede do gateway para publicar as portas no host. Porta publicada sem IP tambem fica so em 127.0.0.1
+  # (sem esta opcao o padrao do Docker seria 0.0.0.0).
+  edge:
+    driver_opts:
+      com.docker.network.bridge.host_binding_ipv4: "127.0.0.1"
+
+volumes:
+  pgdata:

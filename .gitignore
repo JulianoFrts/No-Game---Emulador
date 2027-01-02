@@ -1,0 +1,50 @@
+# Segredos e credenciais
+.git/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+*.md
+!README.md
+id_rsa*
+known_hosts
+docker/test/test-account.txt
+**/test-account*.txt
+
+# Arquivos do cliente oficial do jogo (nao distribuir)
+docker/CabalClient/
+docker/client-data/
+editor/
+tests/
+SQL/PostgreSQL/Seeds/
+
+# Capturas de rede, dumps e logs
+*.bin
+*.pcap
+*.pcapng
+*.dmp
+crashdumps/
+logs/
+docs/bingo-captura-*/
+compat/ep42/*.pcapng
+
+
+# Backups e temporarios
+*.bak
+scratch/
+Arquivos Dec/
+__pycache__/
+*.pyc
+
+# REA (engenharia reversa) e MCP local - artefatos de maquina/ferramenta, nao versionar
+.rea/
+.agents/
+.mcp.json
+*.rea.backup*
+*.py
+
+
+WorldSvr/Data/

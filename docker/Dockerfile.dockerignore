@@ -1,0 +1,18 @@
+# Contexto de build = raiz do repositorio. So entra o que o Dockerfile copia.
+*
+!CMakeLists.txt
+!CoreLib/
+!NetLib/
+!Shared/
+!RuntimeDataLib/
+!RuntimeLib/
+!MasterSvr/
+!AuthSvr/
+!ChatSvr/
+!AuctionSvr/
+!WorldSvr/
+!tests/
+!Config/
+!ServerData/
+!docker/entrypoint.sh
+**/*.bak
